@@ -164,6 +164,7 @@ new AtlasBasic(scope: Construct, id: string, props: AtlasBasicProps)
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.AtlasBasic.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.AtlasBasic.with">with</a></code> | Applies one or more mixins to this construct. |
 
 ---
 
@@ -175,6 +176,27 @@ public toString(): string
 
 Returns a string representation of this construct.
 
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.AtlasBasic.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.AtlasBasic.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+The mixins to apply.
+
+---
+
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
 
 | **Name** | **Description** |
@@ -183,7 +205,7 @@ Returns a string representation of this construct.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.AtlasBasic.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.AtlasBasic.isConstruct"></a>
 
 ```typescript
 import { AtlasBasic } from 'awscdk-resources-mongodbatlas'
@@ -192,6 +214,20 @@ AtlasBasic.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.AtlasBasic.isConstruct.parameter.x"></a>
 
@@ -307,6 +343,7 @@ new AtlasBasicPrivateEndpoint(scope: Construct, id: string, props: AtlasBasicPri
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.AtlasBasicPrivateEndpoint.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.AtlasBasicPrivateEndpoint.with">with</a></code> | Applies one or more mixins to this construct. |
 
 ---
 
@@ -318,6 +355,27 @@ public toString(): string
 
 Returns a string representation of this construct.
 
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.AtlasBasicPrivateEndpoint.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.AtlasBasicPrivateEndpoint.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+The mixins to apply.
+
+---
+
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
 
 | **Name** | **Description** |
@@ -326,7 +384,7 @@ Returns a string representation of this construct.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.AtlasBasicPrivateEndpoint.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.AtlasBasicPrivateEndpoint.isConstruct"></a>
 
 ```typescript
 import { AtlasBasicPrivateEndpoint } from 'awscdk-resources-mongodbatlas'
@@ -335,6 +393,20 @@ AtlasBasicPrivateEndpoint.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.AtlasBasicPrivateEndpoint.isConstruct.parameter.x"></a>
 
@@ -450,6 +522,7 @@ new AtlasEncryptionAtRest(scope: Construct, id: string, props: AtlasEncryptionAt
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.AtlasEncryptionAtRest.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.AtlasEncryptionAtRest.with">with</a></code> | Applies one or more mixins to this construct. |
 
 ---
 
@@ -461,6 +534,27 @@ public toString(): string
 
 Returns a string representation of this construct.
 
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.AtlasEncryptionAtRest.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.AtlasEncryptionAtRest.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+The mixins to apply.
+
+---
+
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
 
 | **Name** | **Description** |
@@ -469,7 +563,7 @@ Returns a string representation of this construct.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.AtlasEncryptionAtRest.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.AtlasEncryptionAtRest.isConstruct"></a>
 
 ```typescript
 import { AtlasEncryptionAtRest } from 'awscdk-resources-mongodbatlas'
@@ -478,6 +572,20 @@ AtlasEncryptionAtRest.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.AtlasEncryptionAtRest.isConstruct.parameter.x"></a>
 
@@ -560,6 +668,7 @@ new AtlasEncryptionAtRestExpress(scope: Construct, id: string, props: AtlasEncry
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.AtlasEncryptionAtRestExpress.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.AtlasEncryptionAtRestExpress.with">with</a></code> | Applies one or more mixins to this construct. |
 
 ---
 
@@ -571,6 +680,27 @@ public toString(): string
 
 Returns a string representation of this construct.
 
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.AtlasEncryptionAtRestExpress.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.AtlasEncryptionAtRestExpress.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+The mixins to apply.
+
+---
+
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
 
 | **Name** | **Description** |
@@ -579,7 +709,7 @@ Returns a string representation of this construct.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.AtlasEncryptionAtRestExpress.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.AtlasEncryptionAtRestExpress.isConstruct"></a>
 
 ```typescript
 import { AtlasEncryptionAtRestExpress } from 'awscdk-resources-mongodbatlas'
@@ -588,6 +718,20 @@ AtlasEncryptionAtRestExpress.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.AtlasEncryptionAtRestExpress.isConstruct.parameter.x"></a>
 
@@ -711,6 +855,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -719,12 +864,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -736,6 +884,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.overrideLogicalId"></a>
 
@@ -769,7 +936,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -777,8 +944,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.addDependency.parameter.target"></a>
 
@@ -793,6 +961,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.addDependsOn.parameter.target"></a>
 
@@ -943,6 +1118,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.applyRemovalPolicy"></a>
 
 ```typescript
@@ -973,6 +1194,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -1031,20 +1264,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -1056,6 +1282,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -1095,7 +1338,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.isConstruct"></a>
 
 ```typescript
 import { CfnAccessListApiKey } from 'awscdk-resources-mongodbatlas'
@@ -1104,6 +1347,20 @@ CfnAccessListApiKey.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.isConstruct.parameter.x"></a>
 
@@ -1159,6 +1416,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.property.attrEntry">attrEntry</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::AccessListAPIKey.Entry`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKey.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnAccessListApiKeyProps">CfnAccessListApiKeyProps</a></code> | Resource props. |
 
@@ -1256,6 +1514,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `attrEntry`<sup>Required</sup> <a name="attrEntry" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey.property.attrEntry"></a>
 
 ```typescript
@@ -1349,6 +1617,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -1357,12 +1626,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -1374,6 +1646,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.overrideLogicalId"></a>
 
@@ -1407,7 +1698,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -1415,8 +1706,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.addDependency.parameter.target"></a>
 
@@ -1431,6 +1723,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.addDependsOn.parameter.target"></a>
 
@@ -1581,6 +1880,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.applyRemovalPolicy"></a>
 
 ```typescript
@@ -1611,6 +1956,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -1669,20 +2026,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -1694,6 +2044,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -1733,7 +2100,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.isConstruct"></a>
 
 ```typescript
 import { CfnAlertConfiguration } from 'awscdk-resources-mongodbatlas'
@@ -1742,6 +2109,20 @@ CfnAlertConfiguration.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.isConstruct.parameter.x"></a>
 
@@ -1797,6 +2178,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.property.attrCreated">attrCreated</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::AlertConfiguration.Created`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.property.attrEnabled">attrEnabled</a></code> | <code>aws-cdk-lib.IResolvable</code> | Attribute `MongoDB::Atlas::AlertConfiguration.Enabled`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAlertConfiguration.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::AlertConfiguration.Id`. |
@@ -1894,6 +2276,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -2026,6 +2418,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -2034,12 +2427,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -2051,6 +2447,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnApiKey.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnApiKey.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnApiKey.overrideLogicalId"></a>
 
@@ -2084,7 +2499,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnApiKey.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnApiKey.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -2092,8 +2507,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnApiKey.addDependency.parameter.target"></a>
 
@@ -2108,6 +2524,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnApiKey.addDependsOn.parameter.target"></a>
 
@@ -2258,6 +2681,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnApiKey.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnApiKey.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnApiKey.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnApiKey.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnApiKey.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnApiKey.applyRemovalPolicy"></a>
 
 ```typescript
@@ -2288,6 +2757,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnApiKey.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnApiKey.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnApiKey.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -2346,20 +2827,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnApiKey.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnApiKey.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnApiKey.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -2371,6 +2845,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnApiKey.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnApiKey.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnApiKey.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -2410,7 +2901,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnApiKey.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnApiKey.isConstruct"></a>
 
 ```typescript
 import { CfnApiKey } from 'awscdk-resources-mongodbatlas'
@@ -2419,6 +2910,20 @@ CfnApiKey.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnApiKey.isConstruct.parameter.x"></a>
 
@@ -2474,6 +2979,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.property.attrAPIUserId">attrAPIUserId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::APIKey.APIUserId`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.property.attrPrivateKey">attrPrivateKey</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::APIKey.PrivateKey`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnApiKey.property.attrPublicKey">attrPublicKey</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::APIKey.PublicKey`. |
@@ -2570,6 +3076,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnApiKey.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -2690,6 +3206,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -2698,12 +3215,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -2715,6 +3235,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnAuditing.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnAuditing.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnAuditing.overrideLogicalId"></a>
 
@@ -2748,7 +3287,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnAuditing.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnAuditing.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -2756,8 +3295,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAuditing.addDependency.parameter.target"></a>
 
@@ -2772,6 +3312,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAuditing.addDependsOn.parameter.target"></a>
 
@@ -2922,6 +3469,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnAuditing.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAuditing.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnAuditing.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnAuditing.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnAuditing.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnAuditing.applyRemovalPolicy"></a>
 
 ```typescript
@@ -2952,6 +3545,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnAuditing.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnAuditing.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnAuditing.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -3010,20 +3615,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnAuditing.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnAuditing.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnAuditing.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -3035,6 +3633,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAuditing.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnAuditing.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnAuditing.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -3074,7 +3689,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnAuditing.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnAuditing.isConstruct"></a>
 
 ```typescript
 import { CfnAuditing } from 'awscdk-resources-mongodbatlas'
@@ -3083,6 +3698,20 @@ CfnAuditing.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnAuditing.isConstruct.parameter.x"></a>
 
@@ -3138,6 +3767,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.property.attrAuditAuthorizationSuccess">attrAuditAuthorizationSuccess</a></code> | <code>aws-cdk-lib.IResolvable</code> | Attribute `MongoDB::Atlas::Auditing.AuditAuthorizationSuccess`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.property.attrAuditFilter">attrAuditFilter</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::Auditing.AuditFilter`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnAuditing.property.attrConfigurationType">attrConfigurationType</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::Auditing.ConfigurationType`. |
@@ -3234,6 +3864,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnAuditing.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -3354,6 +3994,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -3362,12 +4003,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -3379,6 +4023,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.overrideLogicalId"></a>
 
@@ -3412,7 +4075,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -3420,8 +4083,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.addDependency.parameter.target"></a>
 
@@ -3436,6 +4100,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.addDependsOn.parameter.target"></a>
 
@@ -3586,6 +4257,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.applyRemovalPolicy"></a>
 
 ```typescript
@@ -3616,6 +4333,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -3674,20 +4403,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -3699,6 +4421,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -3738,7 +4477,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.isConstruct"></a>
 
 ```typescript
 import { CfnBackupCompliancePolicy } from 'awscdk-resources-mongodbatlas'
@@ -3747,6 +4486,20 @@ CfnBackupCompliancePolicy.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.isConstruct.parameter.x"></a>
 
@@ -3802,6 +4555,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.property.attrState">attrState</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::BackupCompliancePolicy.State`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.property.attrUpdatedDate">attrUpdatedDate</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::BackupCompliancePolicy.UpdatedDate`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.property.attrUpdatedUser">attrUpdatedUser</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::BackupCompliancePolicy.UpdatedUser`. |
@@ -3898,6 +4652,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -4018,6 +4782,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -4026,12 +4791,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -4043,6 +4811,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.overrideLogicalId"></a>
 
@@ -4076,7 +4863,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -4084,8 +4871,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.addDependency.parameter.target"></a>
 
@@ -4100,6 +4888,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.addDependsOn.parameter.target"></a>
 
@@ -4250,6 +5045,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.applyRemovalPolicy"></a>
 
 ```typescript
@@ -4280,6 +5121,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -4338,20 +5191,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -4363,6 +5209,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -4402,7 +5265,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.isConstruct"></a>
 
 ```typescript
 import { CfnCloudBackUpRestoreJobs } from 'awscdk-resources-mongodbatlas'
@@ -4411,6 +5274,20 @@ CfnCloudBackUpRestoreJobs.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.isConstruct.parameter.x"></a>
 
@@ -4466,6 +5343,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.property.attrCancelled">attrCancelled</a></code> | <code>aws-cdk-lib.IResolvable</code> | Attribute `MongoDB::Atlas::CloudBackUpRestoreJobs.Cancelled`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.property.attrDeliveryUrl">attrDeliveryUrl</a></code> | <code>string[]</code> | Attribute `MongoDB::Atlas::CloudBackUpRestoreJobs.DeliveryUrl`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.property.attrExpired">attrExpired</a></code> | <code>aws-cdk-lib.IResolvable</code> | Attribute `MongoDB::Atlas::CloudBackUpRestoreJobs.Expired`. |
@@ -4567,6 +5445,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -4747,6 +5635,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -4755,12 +5644,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -4772,6 +5664,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.overrideLogicalId"></a>
 
@@ -4805,7 +5716,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -4813,8 +5724,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.addDependency.parameter.target"></a>
 
@@ -4829,6 +5741,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.addDependsOn.parameter.target"></a>
 
@@ -4979,6 +5898,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.applyRemovalPolicy"></a>
 
 ```typescript
@@ -5009,6 +5974,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -5067,20 +6044,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -5092,6 +6062,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -5131,7 +6118,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.isConstruct"></a>
 
 ```typescript
 import { CfnCloudBackupSchedule } from 'awscdk-resources-mongodbatlas'
@@ -5140,6 +6127,20 @@ CfnCloudBackupSchedule.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.isConstruct.parameter.x"></a>
 
@@ -5195,6 +6196,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.property.attrClusterId">attrClusterId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::CloudBackupSchedule.ClusterId`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.property.attrNextSnapshot">attrNextSnapshot</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::CloudBackupSchedule.NextSnapshot`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupScheduleProps">CfnCloudBackupScheduleProps</a></code> | Resource props. |
@@ -5290,6 +6292,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -5398,6 +6410,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -5406,12 +6419,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -5423,6 +6439,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.overrideLogicalId"></a>
 
@@ -5456,7 +6491,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -5464,8 +6499,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.addDependency.parameter.target"></a>
 
@@ -5480,6 +6516,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.addDependsOn.parameter.target"></a>
 
@@ -5630,6 +6673,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.applyRemovalPolicy"></a>
 
 ```typescript
@@ -5660,6 +6749,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -5718,20 +6819,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -5743,6 +6837,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -5782,7 +6893,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.isConstruct"></a>
 
 ```typescript
 import { CfnCloudBackupSnapshot } from 'awscdk-resources-mongodbatlas'
@@ -5791,6 +6902,20 @@ CfnCloudBackupSnapshot.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.isConstruct.parameter.x"></a>
 
@@ -5846,6 +6971,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.property.attrCloudProvider">attrCloudProvider</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::CloudBackupSnapshot.CloudProvider`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.property.attrCreatedAt">attrCreatedAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::CloudBackupSnapshot.CreatedAt`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.property.attrExpiresAt">attrExpiresAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::CloudBackupSnapshot.ExpiresAt`. |
@@ -5951,6 +7077,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -6179,6 +7315,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -6187,12 +7324,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -6204,6 +7344,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.overrideLogicalId"></a>
 
@@ -6237,7 +7396,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -6245,8 +7404,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.addDependency.parameter.target"></a>
 
@@ -6261,6 +7421,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.addDependsOn.parameter.target"></a>
 
@@ -6411,6 +7578,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.applyRemovalPolicy"></a>
 
 ```typescript
@@ -6441,6 +7654,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -6499,20 +7724,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -6524,6 +7742,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -6563,7 +7798,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.isConstruct"></a>
 
 ```typescript
 import { CfnCloudBackupSnapshotExportBucket } from 'awscdk-resources-mongodbatlas'
@@ -6572,6 +7807,20 @@ CfnCloudBackupSnapshotExportBucket.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.isConstruct.parameter.x"></a>
 
@@ -6627,6 +7876,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::CloudBackupSnapshotExportBucket.Id`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucketProps">CfnCloudBackupSnapshotExportBucketProps</a></code> | Resource props. |
 
@@ -6724,6 +7974,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `attrId`<sup>Required</sup> <a name="attrId" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.property.attrId"></a>
 
 ```typescript
@@ -6757,6 +8017,1569 @@ Resource props.
 ---
 
 ##### `CFN_RESOURCE_TYPE_NAME`<sup>Required</sup> <a name="CFN_RESOURCE_TYPE_NAME" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.property.CFN_RESOURCE_TYPE_NAME"></a>
+
+```typescript
+public readonly CFN_RESOURCE_TYPE_NAME: string;
+```
+
+- *Type:* string
+
+The CloudFormation resource type name for this resource class.
+
+---
+
+### CfnCloudProviderAccessAuthorization <a name="CfnCloudProviderAccessAuthorization" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization"></a>
+
+A CloudFormation `MongoDB::Atlas::CloudProviderAccessAuthorization`.
+
+#### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.Initializer"></a>
+
+```typescript
+import { CfnCloudProviderAccessAuthorization } from 'awscdk-resources-mongodbatlas'
+
+new CfnCloudProviderAccessAuthorization(scope: Construct, id: string, props: CfnCloudProviderAccessAuthorizationProps)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.Initializer.parameter.scope">scope</a></code> | <code>constructs.Construct</code> | - scope in which this resource is defined. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.Initializer.parameter.id">id</a></code> | <code>string</code> | - scoped id of the resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.Initializer.parameter.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps">CfnCloudProviderAccessAuthorizationProps</a></code> | - resource properties. |
+
+---
+
+##### `scope`<sup>Required</sup> <a name="scope" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.Initializer.parameter.scope"></a>
+
+- *Type:* constructs.Construct
+
+scope in which this resource is defined.
+
+---
+
+##### `id`<sup>Required</sup> <a name="id" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.Initializer.parameter.id"></a>
+
+- *Type:* string
+
+scoped id of the resource.
+
+---
+
+##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.Initializer.parameter.props"></a>
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps">CfnCloudProviderAccessAuthorizationProps</a>
+
+resource properties.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.with">with</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addDependsOn">addDependsOn</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addMetadata">addMetadata</a></code> | Add a value to the CloudFormation Resource Metadata. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
+
+---
+
+##### `toString` <a name="toString" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.toString"></a>
+
+```typescript
+public toString(): string
+```
+
+Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
+
+##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.overrideLogicalId"></a>
+
+```typescript
+public overrideLogicalId(newLogicalId: string): void
+```
+
+Overrides the auto-generated logical ID with a specific ID.
+
+###### `newLogicalId`<sup>Required</sup> <a name="newLogicalId" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.overrideLogicalId.parameter.newLogicalId"></a>
+
+- *Type:* string
+
+The new logical ID to use for this stack element.
+
+---
+
+##### `addDeletionOverride` <a name="addDeletionOverride" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addDeletionOverride"></a>
+
+```typescript
+public addDeletionOverride(path: string): void
+```
+
+Syntactic sugar for `addOverride(path, undefined)`.
+
+###### `path`<sup>Required</sup> <a name="path" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addDeletionOverride.parameter.path"></a>
+
+- *Type:* string
+
+The path of the value to delete.
+
+---
+
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addDependency"></a>
+
+```typescript
+public addDependency(target: CfnResource): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### ~~`addDependsOn`~~ <a name="addDependsOn" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addDependsOn"></a>
+
+```typescript
+public addDependsOn(target: CfnResource): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addDependsOn.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `addMetadata` <a name="addMetadata" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addMetadata"></a>
+
+```typescript
+public addMetadata(key: string, value: any): void
+```
+
+Add a value to the CloudFormation Resource Metadata.
+
+> [https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/metadata-section-structure.html
+
+Note that this is a different set of metadata from CDK node metadata; this
+metadata ends up in the stack template under the resource, whereas CDK
+node metadata ends up in the Cloud Assembly.](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/metadata-section-structure.html
+
+Note that this is a different set of metadata from CDK node metadata; this
+metadata ends up in the stack template under the resource, whereas CDK
+node metadata ends up in the Cloud Assembly.)
+
+###### `key`<sup>Required</sup> <a name="key" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addMetadata.parameter.key"></a>
+
+- *Type:* string
+
+---
+
+###### `value`<sup>Required</sup> <a name="value" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addMetadata.parameter.value"></a>
+
+- *Type:* any
+
+---
+
+##### `addOverride` <a name="addOverride" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addOverride"></a>
+
+```typescript
+public addOverride(path: string, value: any): void
+```
+
+Adds an override to the synthesized CloudFormation resource.
+
+To add a
+property override, either use `addPropertyOverride` or prefix `path` with
+"Properties." (i.e. `Properties.TopicName`).
+
+If the override is nested, separate each nested level using a dot (.) in the path parameter.
+If there is an array as part of the nesting, specify the index in the path.
+
+To include a literal `.` in the property name, prefix with a `\`. In most
+programming languages you will need to write this as `"\\."` because the
+`\` itself will need to be escaped.
+
+For example,
+```typescript
+cfnResource.addOverride('Properties.GlobalSecondaryIndexes.0.Projection.NonKeyAttributes', ['myattribute']);
+cfnResource.addOverride('Properties.GlobalSecondaryIndexes.1.ProjectionType', 'INCLUDE');
+```
+would add the overrides
+```json
+"Properties": {
+  "GlobalSecondaryIndexes": [
+    {
+      "Projection": {
+        "NonKeyAttributes": [ "myattribute" ]
+        ...
+      }
+      ...
+    },
+    {
+      "ProjectionType": "INCLUDE"
+      ...
+    },
+  ]
+  ...
+}
+```
+
+The `value` argument to `addOverride` will not be processed or translated
+in any way. Pass raw JSON values in here with the correct capitalization
+for CloudFormation. If you pass CDK classes or structs, they will be
+rendered with lowercased key names, and CloudFormation will reject the
+template.
+
+###### `path`<sup>Required</sup> <a name="path" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addOverride.parameter.path"></a>
+
+- *Type:* string
+
+The path of the property, you can use dot notation to override values in complex types.
+
+Any intermediate keys
+will be created as needed.
+
+---
+
+###### `value`<sup>Required</sup> <a name="value" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addOverride.parameter.value"></a>
+
+- *Type:* any
+
+The value.
+
+Could be primitive or complex.
+
+---
+
+##### `addPropertyDeletionOverride` <a name="addPropertyDeletionOverride" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addPropertyDeletionOverride"></a>
+
+```typescript
+public addPropertyDeletionOverride(propertyPath: string): void
+```
+
+Adds an override that deletes the value of a property from the resource definition.
+
+###### `propertyPath`<sup>Required</sup> <a name="propertyPath" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addPropertyDeletionOverride.parameter.propertyPath"></a>
+
+- *Type:* string
+
+The path to the property.
+
+---
+
+##### `addPropertyOverride` <a name="addPropertyOverride" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addPropertyOverride"></a>
+
+```typescript
+public addPropertyOverride(propertyPath: string, value: any): void
+```
+
+Adds an override to a resource property.
+
+Syntactic sugar for `addOverride("Properties.<...>", value)`.
+
+###### `propertyPath`<sup>Required</sup> <a name="propertyPath" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addPropertyOverride.parameter.propertyPath"></a>
+
+- *Type:* string
+
+The path of the property.
+
+---
+
+###### `value`<sup>Required</sup> <a name="value" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addPropertyOverride.parameter.value"></a>
+
+- *Type:* any
+
+The value.
+
+---
+
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
+##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.applyRemovalPolicy"></a>
+
+```typescript
+public applyRemovalPolicy(policy?: RemovalPolicy, options?: RemovalPolicyOptions): void
+```
+
+Sets the deletion policy of the resource based on the removal policy specified.
+
+The Removal Policy controls what happens to this resource when it stops
+being managed by CloudFormation, either because you've removed it from the
+CDK application or because you've made a change that requires the resource
+to be replaced.
+
+The resource can be deleted (`RemovalPolicy.DESTROY`), or left in your AWS
+account for data recovery and cleanup later (`RemovalPolicy.RETAIN`). In some
+cases, a snapshot can be taken of the resource prior to deletion
+(`RemovalPolicy.SNAPSHOT`). A list of resources that support this policy
+can be found in the following link:
+
+> [https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-attribute-deletionpolicy.html#aws-attribute-deletionpolicy-options](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-attribute-deletionpolicy.html#aws-attribute-deletionpolicy-options)
+
+###### `policy`<sup>Optional</sup> <a name="policy" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.applyRemovalPolicy.parameter.policy"></a>
+
+- *Type:* aws-cdk-lib.RemovalPolicy
+
+---
+
+###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.applyRemovalPolicy.parameter.options"></a>
+
+- *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
+
+---
+
+##### `getAtt` <a name="getAtt" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.getAtt"></a>
+
+```typescript
+public getAtt(attributeName: string, typeHint?: ResolutionTypeHint): Reference
+```
+
+Returns a token for an runtime attribute of this resource.
+
+Ideally, use generated attribute accessors (e.g. `resource.arn`), but this can be used for future compatibility
+in case there is no generated attribute.
+
+###### `attributeName`<sup>Required</sup> <a name="attributeName" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.getAtt.parameter.attributeName"></a>
+
+- *Type:* string
+
+The name of the attribute.
+
+---
+
+###### `typeHint`<sup>Optional</sup> <a name="typeHint" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.getAtt.parameter.typeHint"></a>
+
+- *Type:* aws-cdk-lib.ResolutionTypeHint
+
+---
+
+##### `getMetadata` <a name="getMetadata" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.getMetadata"></a>
+
+```typescript
+public getMetadata(key: string): any
+```
+
+Retrieve a value value from the CloudFormation Resource Metadata.
+
+> [https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/metadata-section-structure.html
+
+Note that this is a different set of metadata from CDK node metadata; this
+metadata ends up in the stack template under the resource, whereas CDK
+node metadata ends up in the Cloud Assembly.](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/metadata-section-structure.html
+
+Note that this is a different set of metadata from CDK node metadata; this
+metadata ends up in the stack template under the resource, whereas CDK
+node metadata ends up in the Cloud Assembly.)
+
+###### `key`<sup>Required</sup> <a name="key" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.getMetadata.parameter.key"></a>
+
+- *Type:* string
+
+---
+
+##### `obtainDependencies` <a name="obtainDependencies" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.obtainDependencies"></a>
+
+```typescript
+public obtainDependencies(): (Stack | CfnResource)[]
+```
+
+Retrieves an array of resources and stacks this resource depends on.
+
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
+
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.removeDependency"></a>
+
+```typescript
+public removeDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.removeResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `replaceDependency` <a name="replaceDependency" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.replaceDependency"></a>
+
+```typescript
+public replaceDependency(target: CfnResource, newTarget: CfnResource): void
+```
+
+Replaces one dependency with another.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.replaceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+The dependency to replace.
+
+---
+
+###### `newTarget`<sup>Required</sup> <a name="newTarget" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.replaceDependency.parameter.newTarget"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+The new dependency to add.
+
+---
+
+#### Static Functions <a name="Static Functions" id="Static Functions"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.isConstruct">isConstruct</a></code> | Checks if `x` is a construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.isCfnElement">isCfnElement</a></code> | Returns `true` if a construct is a stack element (i.e. part of the synthesized cloudformation template). |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.isCfnResource">isCfnResource</a></code> | Check whether the given object is a CfnResource. |
+
+---
+
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.isConstruct"></a>
+
+```typescript
+import { CfnCloudProviderAccessAuthorization } from 'awscdk-resources-mongodbatlas'
+
+CfnCloudProviderAccessAuthorization.isConstruct(x: any)
+```
+
+Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
+
+###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.isConstruct.parameter.x"></a>
+
+- *Type:* any
+
+Any object.
+
+---
+
+##### `isCfnElement` <a name="isCfnElement" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.isCfnElement"></a>
+
+```typescript
+import { CfnCloudProviderAccessAuthorization } from 'awscdk-resources-mongodbatlas'
+
+CfnCloudProviderAccessAuthorization.isCfnElement(x: any)
+```
+
+Returns `true` if a construct is a stack element (i.e. part of the synthesized cloudformation template).
+
+Uses duck-typing instead of `instanceof` to allow stack elements from different
+versions of this library to be included in the same stack.
+
+###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.isCfnElement.parameter.x"></a>
+
+- *Type:* any
+
+---
+
+##### `isCfnResource` <a name="isCfnResource" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.isCfnResource"></a>
+
+```typescript
+import { CfnCloudProviderAccessAuthorization } from 'awscdk-resources-mongodbatlas'
+
+CfnCloudProviderAccessAuthorization.isCfnResource(x: any)
+```
+
+Check whether the given object is a CfnResource.
+
+###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.isCfnResource.parameter.x"></a>
+
+- *Type:* any
+
+---
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.node">node</a></code> | <code>constructs.Node</code> | The tree node. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.creationStack">creationStack</a></code> | <code>string[]</code> | *No description.* |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.logicalId">logicalId</a></code> | <code>string</code> | The logical ID for this CloudFormation stack element. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.stack">stack</a></code> | <code>aws-cdk-lib.Stack</code> | The stack in which this element is defined. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.attrAuthorizedDate">attrAuthorizedDate</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::CloudProviderAccessAuthorization.AuthorizedDate`. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps">CfnCloudProviderAccessAuthorizationProps</a></code> | Resource props. |
+
+---
+
+##### `node`<sup>Required</sup> <a name="node" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.node"></a>
+
+```typescript
+public readonly node: Node;
+```
+
+- *Type:* constructs.Node
+
+The tree node.
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.creationStack"></a>
+
+```typescript
+public readonly creationStack: string[];
+```
+
+- *Type:* string[]
+
+---
+
+##### `logicalId`<sup>Required</sup> <a name="logicalId" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.logicalId"></a>
+
+```typescript
+public readonly logicalId: string;
+```
+
+- *Type:* string
+
+The logical ID for this CloudFormation stack element.
+
+The logical ID of the element
+is calculated from the path of the resource node in the construct tree.
+
+To override this value, use `overrideLogicalId(newLogicalId)`.
+
+---
+
+##### `stack`<sup>Required</sup> <a name="stack" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.stack"></a>
+
+```typescript
+public readonly stack: Stack;
+```
+
+- *Type:* aws-cdk-lib.Stack
+
+The stack in which this element is defined.
+
+CfnElements must be defined within a stack scope (directly or indirectly).
+
+---
+
+##### `ref`<sup>Required</sup> <a name="ref" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.ref"></a>
+
+```typescript
+public readonly ref: string;
+```
+
+- *Type:* string
+
+Return a string that will be resolved to a CloudFormation `{ Ref }` for this element.
+
+If, by any chance, the intrinsic reference of a resource is not a string, you could
+coerce it to an IResolvable through `Lazy.any({ produce: resource.ref })`.
+
+---
+
+##### `cfnOptions`<sup>Required</sup> <a name="cfnOptions" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.cfnOptions"></a>
+
+```typescript
+public readonly cfnOptions: ICfnResourceOptions;
+```
+
+- *Type:* aws-cdk-lib.ICfnResourceOptions
+
+Options for this resource, such as condition, update policy etc.
+
+---
+
+##### `cfnResourceType`<sup>Required</sup> <a name="cfnResourceType" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.cfnResourceType"></a>
+
+```typescript
+public readonly cfnResourceType: string;
+```
+
+- *Type:* string
+
+AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
+##### `attrAuthorizedDate`<sup>Required</sup> <a name="attrAuthorizedDate" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.attrAuthorizedDate"></a>
+
+```typescript
+public readonly attrAuthorizedDate: string;
+```
+
+- *Type:* string
+
+Attribute `MongoDB::Atlas::CloudProviderAccessAuthorization.AuthorizedDate`.
+
+---
+
+##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.props"></a>
+
+```typescript
+public readonly props: CfnCloudProviderAccessAuthorizationProps;
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps">CfnCloudProviderAccessAuthorizationProps</a>
+
+Resource props.
+
+---
+
+#### Constants <a name="Constants" id="Constants"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.CFN_RESOURCE_TYPE_NAME">CFN_RESOURCE_TYPE_NAME</a></code> | <code>string</code> | The CloudFormation resource type name for this resource class. |
+
+---
+
+##### `CFN_RESOURCE_TYPE_NAME`<sup>Required</sup> <a name="CFN_RESOURCE_TYPE_NAME" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.property.CFN_RESOURCE_TYPE_NAME"></a>
+
+```typescript
+public readonly CFN_RESOURCE_TYPE_NAME: string;
+```
+
+- *Type:* string
+
+The CloudFormation resource type name for this resource class.
+
+---
+
+### CfnCloudProviderAccessSetup <a name="CfnCloudProviderAccessSetup" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup"></a>
+
+A CloudFormation `MongoDB::Atlas::CloudProviderAccessSetup`.
+
+#### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.Initializer"></a>
+
+```typescript
+import { CfnCloudProviderAccessSetup } from 'awscdk-resources-mongodbatlas'
+
+new CfnCloudProviderAccessSetup(scope: Construct, id: string, props: CfnCloudProviderAccessSetupProps)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.Initializer.parameter.scope">scope</a></code> | <code>constructs.Construct</code> | - scope in which this resource is defined. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.Initializer.parameter.id">id</a></code> | <code>string</code> | - scoped id of the resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.Initializer.parameter.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetupProps">CfnCloudProviderAccessSetupProps</a></code> | - resource properties. |
+
+---
+
+##### `scope`<sup>Required</sup> <a name="scope" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.Initializer.parameter.scope"></a>
+
+- *Type:* constructs.Construct
+
+scope in which this resource is defined.
+
+---
+
+##### `id`<sup>Required</sup> <a name="id" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.Initializer.parameter.id"></a>
+
+- *Type:* string
+
+scoped id of the resource.
+
+---
+
+##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.Initializer.parameter.props"></a>
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetupProps">CfnCloudProviderAccessSetupProps</a>
+
+resource properties.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.with">with</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addDependsOn">addDependsOn</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addMetadata">addMetadata</a></code> | Add a value to the CloudFormation Resource Metadata. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
+
+---
+
+##### `toString` <a name="toString" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.toString"></a>
+
+```typescript
+public toString(): string
+```
+
+Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
+
+##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.overrideLogicalId"></a>
+
+```typescript
+public overrideLogicalId(newLogicalId: string): void
+```
+
+Overrides the auto-generated logical ID with a specific ID.
+
+###### `newLogicalId`<sup>Required</sup> <a name="newLogicalId" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.overrideLogicalId.parameter.newLogicalId"></a>
+
+- *Type:* string
+
+The new logical ID to use for this stack element.
+
+---
+
+##### `addDeletionOverride` <a name="addDeletionOverride" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addDeletionOverride"></a>
+
+```typescript
+public addDeletionOverride(path: string): void
+```
+
+Syntactic sugar for `addOverride(path, undefined)`.
+
+###### `path`<sup>Required</sup> <a name="path" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addDeletionOverride.parameter.path"></a>
+
+- *Type:* string
+
+The path of the value to delete.
+
+---
+
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addDependency"></a>
+
+```typescript
+public addDependency(target: CfnResource): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### ~~`addDependsOn`~~ <a name="addDependsOn" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addDependsOn"></a>
+
+```typescript
+public addDependsOn(target: CfnResource): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addDependsOn.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `addMetadata` <a name="addMetadata" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addMetadata"></a>
+
+```typescript
+public addMetadata(key: string, value: any): void
+```
+
+Add a value to the CloudFormation Resource Metadata.
+
+> [https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/metadata-section-structure.html
+
+Note that this is a different set of metadata from CDK node metadata; this
+metadata ends up in the stack template under the resource, whereas CDK
+node metadata ends up in the Cloud Assembly.](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/metadata-section-structure.html
+
+Note that this is a different set of metadata from CDK node metadata; this
+metadata ends up in the stack template under the resource, whereas CDK
+node metadata ends up in the Cloud Assembly.)
+
+###### `key`<sup>Required</sup> <a name="key" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addMetadata.parameter.key"></a>
+
+- *Type:* string
+
+---
+
+###### `value`<sup>Required</sup> <a name="value" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addMetadata.parameter.value"></a>
+
+- *Type:* any
+
+---
+
+##### `addOverride` <a name="addOverride" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addOverride"></a>
+
+```typescript
+public addOverride(path: string, value: any): void
+```
+
+Adds an override to the synthesized CloudFormation resource.
+
+To add a
+property override, either use `addPropertyOverride` or prefix `path` with
+"Properties." (i.e. `Properties.TopicName`).
+
+If the override is nested, separate each nested level using a dot (.) in the path parameter.
+If there is an array as part of the nesting, specify the index in the path.
+
+To include a literal `.` in the property name, prefix with a `\`. In most
+programming languages you will need to write this as `"\\."` because the
+`\` itself will need to be escaped.
+
+For example,
+```typescript
+cfnResource.addOverride('Properties.GlobalSecondaryIndexes.0.Projection.NonKeyAttributes', ['myattribute']);
+cfnResource.addOverride('Properties.GlobalSecondaryIndexes.1.ProjectionType', 'INCLUDE');
+```
+would add the overrides
+```json
+"Properties": {
+  "GlobalSecondaryIndexes": [
+    {
+      "Projection": {
+        "NonKeyAttributes": [ "myattribute" ]
+        ...
+      }
+      ...
+    },
+    {
+      "ProjectionType": "INCLUDE"
+      ...
+    },
+  ]
+  ...
+}
+```
+
+The `value` argument to `addOverride` will not be processed or translated
+in any way. Pass raw JSON values in here with the correct capitalization
+for CloudFormation. If you pass CDK classes or structs, they will be
+rendered with lowercased key names, and CloudFormation will reject the
+template.
+
+###### `path`<sup>Required</sup> <a name="path" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addOverride.parameter.path"></a>
+
+- *Type:* string
+
+The path of the property, you can use dot notation to override values in complex types.
+
+Any intermediate keys
+will be created as needed.
+
+---
+
+###### `value`<sup>Required</sup> <a name="value" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addOverride.parameter.value"></a>
+
+- *Type:* any
+
+The value.
+
+Could be primitive or complex.
+
+---
+
+##### `addPropertyDeletionOverride` <a name="addPropertyDeletionOverride" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addPropertyDeletionOverride"></a>
+
+```typescript
+public addPropertyDeletionOverride(propertyPath: string): void
+```
+
+Adds an override that deletes the value of a property from the resource definition.
+
+###### `propertyPath`<sup>Required</sup> <a name="propertyPath" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addPropertyDeletionOverride.parameter.propertyPath"></a>
+
+- *Type:* string
+
+The path to the property.
+
+---
+
+##### `addPropertyOverride` <a name="addPropertyOverride" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addPropertyOverride"></a>
+
+```typescript
+public addPropertyOverride(propertyPath: string, value: any): void
+```
+
+Adds an override to a resource property.
+
+Syntactic sugar for `addOverride("Properties.<...>", value)`.
+
+###### `propertyPath`<sup>Required</sup> <a name="propertyPath" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addPropertyOverride.parameter.propertyPath"></a>
+
+- *Type:* string
+
+The path of the property.
+
+---
+
+###### `value`<sup>Required</sup> <a name="value" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addPropertyOverride.parameter.value"></a>
+
+- *Type:* any
+
+The value.
+
+---
+
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
+##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.applyRemovalPolicy"></a>
+
+```typescript
+public applyRemovalPolicy(policy?: RemovalPolicy, options?: RemovalPolicyOptions): void
+```
+
+Sets the deletion policy of the resource based on the removal policy specified.
+
+The Removal Policy controls what happens to this resource when it stops
+being managed by CloudFormation, either because you've removed it from the
+CDK application or because you've made a change that requires the resource
+to be replaced.
+
+The resource can be deleted (`RemovalPolicy.DESTROY`), or left in your AWS
+account for data recovery and cleanup later (`RemovalPolicy.RETAIN`). In some
+cases, a snapshot can be taken of the resource prior to deletion
+(`RemovalPolicy.SNAPSHOT`). A list of resources that support this policy
+can be found in the following link:
+
+> [https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-attribute-deletionpolicy.html#aws-attribute-deletionpolicy-options](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-attribute-deletionpolicy.html#aws-attribute-deletionpolicy-options)
+
+###### `policy`<sup>Optional</sup> <a name="policy" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.applyRemovalPolicy.parameter.policy"></a>
+
+- *Type:* aws-cdk-lib.RemovalPolicy
+
+---
+
+###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.applyRemovalPolicy.parameter.options"></a>
+
+- *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
+
+---
+
+##### `getAtt` <a name="getAtt" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.getAtt"></a>
+
+```typescript
+public getAtt(attributeName: string, typeHint?: ResolutionTypeHint): Reference
+```
+
+Returns a token for an runtime attribute of this resource.
+
+Ideally, use generated attribute accessors (e.g. `resource.arn`), but this can be used for future compatibility
+in case there is no generated attribute.
+
+###### `attributeName`<sup>Required</sup> <a name="attributeName" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.getAtt.parameter.attributeName"></a>
+
+- *Type:* string
+
+The name of the attribute.
+
+---
+
+###### `typeHint`<sup>Optional</sup> <a name="typeHint" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.getAtt.parameter.typeHint"></a>
+
+- *Type:* aws-cdk-lib.ResolutionTypeHint
+
+---
+
+##### `getMetadata` <a name="getMetadata" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.getMetadata"></a>
+
+```typescript
+public getMetadata(key: string): any
+```
+
+Retrieve a value value from the CloudFormation Resource Metadata.
+
+> [https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/metadata-section-structure.html
+
+Note that this is a different set of metadata from CDK node metadata; this
+metadata ends up in the stack template under the resource, whereas CDK
+node metadata ends up in the Cloud Assembly.](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/metadata-section-structure.html
+
+Note that this is a different set of metadata from CDK node metadata; this
+metadata ends up in the stack template under the resource, whereas CDK
+node metadata ends up in the Cloud Assembly.)
+
+###### `key`<sup>Required</sup> <a name="key" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.getMetadata.parameter.key"></a>
+
+- *Type:* string
+
+---
+
+##### `obtainDependencies` <a name="obtainDependencies" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.obtainDependencies"></a>
+
+```typescript
+public obtainDependencies(): (Stack | CfnResource)[]
+```
+
+Retrieves an array of resources and stacks this resource depends on.
+
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
+
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.removeDependency"></a>
+
+```typescript
+public removeDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.removeResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `replaceDependency` <a name="replaceDependency" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.replaceDependency"></a>
+
+```typescript
+public replaceDependency(target: CfnResource, newTarget: CfnResource): void
+```
+
+Replaces one dependency with another.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.replaceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+The dependency to replace.
+
+---
+
+###### `newTarget`<sup>Required</sup> <a name="newTarget" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.replaceDependency.parameter.newTarget"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+The new dependency to add.
+
+---
+
+#### Static Functions <a name="Static Functions" id="Static Functions"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.isConstruct">isConstruct</a></code> | Checks if `x` is a construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.isCfnElement">isCfnElement</a></code> | Returns `true` if a construct is a stack element (i.e. part of the synthesized cloudformation template). |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.isCfnResource">isCfnResource</a></code> | Check whether the given object is a CfnResource. |
+
+---
+
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.isConstruct"></a>
+
+```typescript
+import { CfnCloudProviderAccessSetup } from 'awscdk-resources-mongodbatlas'
+
+CfnCloudProviderAccessSetup.isConstruct(x: any)
+```
+
+Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
+
+###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.isConstruct.parameter.x"></a>
+
+- *Type:* any
+
+Any object.
+
+---
+
+##### `isCfnElement` <a name="isCfnElement" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.isCfnElement"></a>
+
+```typescript
+import { CfnCloudProviderAccessSetup } from 'awscdk-resources-mongodbatlas'
+
+CfnCloudProviderAccessSetup.isCfnElement(x: any)
+```
+
+Returns `true` if a construct is a stack element (i.e. part of the synthesized cloudformation template).
+
+Uses duck-typing instead of `instanceof` to allow stack elements from different
+versions of this library to be included in the same stack.
+
+###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.isCfnElement.parameter.x"></a>
+
+- *Type:* any
+
+---
+
+##### `isCfnResource` <a name="isCfnResource" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.isCfnResource"></a>
+
+```typescript
+import { CfnCloudProviderAccessSetup } from 'awscdk-resources-mongodbatlas'
+
+CfnCloudProviderAccessSetup.isCfnResource(x: any)
+```
+
+Check whether the given object is a CfnResource.
+
+###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.isCfnResource.parameter.x"></a>
+
+- *Type:* any
+
+---
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.node">node</a></code> | <code>constructs.Node</code> | The tree node. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.creationStack">creationStack</a></code> | <code>string[]</code> | *No description.* |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.logicalId">logicalId</a></code> | <code>string</code> | The logical ID for this CloudFormation stack element. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.stack">stack</a></code> | <code>aws-cdk-lib.Stack</code> | The stack in which this element is defined. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.attrAtlasAssumedRoleExternalId">attrAtlasAssumedRoleExternalId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::CloudProviderAccessSetup.AtlasAssumedRoleExternalId`. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.attrAtlasAWSAccountArn">attrAtlasAWSAccountArn</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::CloudProviderAccessSetup.AtlasAWSAccountArn`. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.attrCreatedDate">attrCreatedDate</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::CloudProviderAccessSetup.CreatedDate`. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.attrRoleId">attrRoleId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::CloudProviderAccessSetup.RoleId`. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetupProps">CfnCloudProviderAccessSetupProps</a></code> | Resource props. |
+
+---
+
+##### `node`<sup>Required</sup> <a name="node" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.node"></a>
+
+```typescript
+public readonly node: Node;
+```
+
+- *Type:* constructs.Node
+
+The tree node.
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.creationStack"></a>
+
+```typescript
+public readonly creationStack: string[];
+```
+
+- *Type:* string[]
+
+---
+
+##### `logicalId`<sup>Required</sup> <a name="logicalId" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.logicalId"></a>
+
+```typescript
+public readonly logicalId: string;
+```
+
+- *Type:* string
+
+The logical ID for this CloudFormation stack element.
+
+The logical ID of the element
+is calculated from the path of the resource node in the construct tree.
+
+To override this value, use `overrideLogicalId(newLogicalId)`.
+
+---
+
+##### `stack`<sup>Required</sup> <a name="stack" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.stack"></a>
+
+```typescript
+public readonly stack: Stack;
+```
+
+- *Type:* aws-cdk-lib.Stack
+
+The stack in which this element is defined.
+
+CfnElements must be defined within a stack scope (directly or indirectly).
+
+---
+
+##### `ref`<sup>Required</sup> <a name="ref" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.ref"></a>
+
+```typescript
+public readonly ref: string;
+```
+
+- *Type:* string
+
+Return a string that will be resolved to a CloudFormation `{ Ref }` for this element.
+
+If, by any chance, the intrinsic reference of a resource is not a string, you could
+coerce it to an IResolvable through `Lazy.any({ produce: resource.ref })`.
+
+---
+
+##### `cfnOptions`<sup>Required</sup> <a name="cfnOptions" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.cfnOptions"></a>
+
+```typescript
+public readonly cfnOptions: ICfnResourceOptions;
+```
+
+- *Type:* aws-cdk-lib.ICfnResourceOptions
+
+Options for this resource, such as condition, update policy etc.
+
+---
+
+##### `cfnResourceType`<sup>Required</sup> <a name="cfnResourceType" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.cfnResourceType"></a>
+
+```typescript
+public readonly cfnResourceType: string;
+```
+
+- *Type:* string
+
+AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
+##### `attrAtlasAssumedRoleExternalId`<sup>Required</sup> <a name="attrAtlasAssumedRoleExternalId" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.attrAtlasAssumedRoleExternalId"></a>
+
+```typescript
+public readonly attrAtlasAssumedRoleExternalId: string;
+```
+
+- *Type:* string
+
+Attribute `MongoDB::Atlas::CloudProviderAccessSetup.AtlasAssumedRoleExternalId`.
+
+---
+
+##### `attrAtlasAWSAccountArn`<sup>Required</sup> <a name="attrAtlasAWSAccountArn" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.attrAtlasAWSAccountArn"></a>
+
+```typescript
+public readonly attrAtlasAWSAccountArn: string;
+```
+
+- *Type:* string
+
+Attribute `MongoDB::Atlas::CloudProviderAccessSetup.AtlasAWSAccountArn`.
+
+---
+
+##### `attrCreatedDate`<sup>Required</sup> <a name="attrCreatedDate" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.attrCreatedDate"></a>
+
+```typescript
+public readonly attrCreatedDate: string;
+```
+
+- *Type:* string
+
+Attribute `MongoDB::Atlas::CloudProviderAccessSetup.CreatedDate`.
+
+---
+
+##### `attrRoleId`<sup>Required</sup> <a name="attrRoleId" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.attrRoleId"></a>
+
+```typescript
+public readonly attrRoleId: string;
+```
+
+- *Type:* string
+
+Attribute `MongoDB::Atlas::CloudProviderAccessSetup.RoleId`.
+
+---
+
+##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.props"></a>
+
+```typescript
+public readonly props: CfnCloudProviderAccessSetupProps;
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetupProps">CfnCloudProviderAccessSetupProps</a>
+
+Resource props.
+
+---
+
+#### Constants <a name="Constants" id="Constants"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.CFN_RESOURCE_TYPE_NAME">CFN_RESOURCE_TYPE_NAME</a></code> | <code>string</code> | The CloudFormation resource type name for this resource class. |
+
+---
+
+##### `CFN_RESOURCE_TYPE_NAME`<sup>Required</sup> <a name="CFN_RESOURCE_TYPE_NAME" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup.property.CFN_RESOURCE_TYPE_NAME"></a>
 
 ```typescript
 public readonly CFN_RESOURCE_TYPE_NAME: string;
@@ -6817,6 +9640,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -6825,12 +9649,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -6842,6 +9669,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnCluster.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnCluster.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnCluster.overrideLogicalId"></a>
 
@@ -6875,7 +9721,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCluster.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCluster.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -6883,8 +9729,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCluster.addDependency.parameter.target"></a>
 
@@ -6899,6 +9746,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCluster.addDependsOn.parameter.target"></a>
 
@@ -7049,6 +9903,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnCluster.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCluster.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnCluster.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnCluster.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnCluster.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnCluster.applyRemovalPolicy"></a>
 
 ```typescript
@@ -7079,6 +9979,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnCluster.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnCluster.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnCluster.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -7137,20 +10049,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnCluster.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCluster.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCluster.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -7162,6 +10067,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCluster.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnCluster.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCluster.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -7201,7 +10123,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCluster.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCluster.isConstruct"></a>
 
 ```typescript
 import { CfnCluster } from 'awscdk-resources-mongodbatlas'
@@ -7210,6 +10132,20 @@ CfnCluster.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnCluster.isConstruct.parameter.x"></a>
 
@@ -7265,6 +10201,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.property.attrCreatedDate">attrCreatedDate</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::Cluster.CreatedDate`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::Cluster.Id`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCluster.property.attrMongoDBVersion">attrMongoDBVersion</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::Cluster.MongoDBVersion`. |
@@ -7362,6 +10299,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnCluster.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -7494,6 +10441,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -7502,12 +10450,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -7519,6 +10470,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.overrideLogicalId"></a>
 
@@ -7552,7 +10522,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -7560,8 +10530,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.addDependency.parameter.target"></a>
 
@@ -7576,6 +10547,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.addDependsOn.parameter.target"></a>
 
@@ -7726,6 +10704,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.applyRemovalPolicy"></a>
 
 ```typescript
@@ -7756,6 +10780,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -7814,20 +10850,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -7839,6 +10868,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -7878,7 +10924,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.isConstruct"></a>
 
 ```typescript
 import { CfnClusterOutageSimulation } from 'awscdk-resources-mongodbatlas'
@@ -7887,6 +10933,20 @@ CfnClusterOutageSimulation.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.isConstruct.parameter.x"></a>
 
@@ -7942,6 +11002,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.property.attrSimulationId">attrSimulationId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ClusterOutageSimulation.SimulationId`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.property.attrStartRequestDate">attrStartRequestDate</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ClusterOutageSimulation.StartRequestDate`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.property.attrState">attrState</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ClusterOutageSimulation.State`. |
@@ -8038,6 +11099,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -8158,6 +11229,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -8166,12 +11238,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -8183,6 +11258,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.overrideLogicalId"></a>
 
@@ -8216,7 +11310,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -8224,8 +11318,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.addDependency.parameter.target"></a>
 
@@ -8240,6 +11335,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.addDependsOn.parameter.target"></a>
 
@@ -8390,6 +11492,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.applyRemovalPolicy"></a>
 
 ```typescript
@@ -8420,6 +11568,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -8478,20 +11638,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -8503,6 +11656,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -8542,7 +11712,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.isConstruct"></a>
 
 ```typescript
 import { CfnCustomDbRole } from 'awscdk-resources-mongodbatlas'
@@ -8551,6 +11721,20 @@ CfnCustomDbRole.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.isConstruct.parameter.x"></a>
 
@@ -8606,6 +11790,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRole.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDbRoleProps">CfnCustomDbRoleProps</a></code> | Resource props. |
 
 ---
@@ -8702,6 +11887,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.property.props"></a>
 
 ```typescript
@@ -8783,6 +11978,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -8791,12 +11987,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -8808,6 +12007,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.overrideLogicalId"></a>
 
@@ -8841,7 +12059,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -8849,8 +12067,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.addDependency.parameter.target"></a>
 
@@ -8865,6 +12084,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.addDependsOn.parameter.target"></a>
 
@@ -9015,6 +12241,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.applyRemovalPolicy"></a>
 
 ```typescript
@@ -9045,6 +12317,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -9103,20 +12387,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -9128,6 +12405,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -9167,7 +12461,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.isConstruct"></a>
 
 ```typescript
 import { CfnCustomDnsConfigurationClusterAws } from 'awscdk-resources-mongodbatlas'
@@ -9176,6 +12470,20 @@ CfnCustomDnsConfigurationClusterAws.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.isConstruct.parameter.x"></a>
 
@@ -9231,6 +12539,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAwsProps">CfnCustomDnsConfigurationClusterAwsProps</a></code> | Resource props. |
 
 ---
@@ -9327,6 +12636,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.property.props"></a>
 
 ```typescript
@@ -9408,6 +12727,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -9416,12 +12736,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -9433,6 +12756,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.overrideLogicalId"></a>
 
@@ -9466,7 +12808,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -9474,8 +12816,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.addDependency.parameter.target"></a>
 
@@ -9490,6 +12833,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.addDependsOn.parameter.target"></a>
 
@@ -9640,6 +12990,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.applyRemovalPolicy"></a>
 
 ```typescript
@@ -9670,6 +13066,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -9728,20 +13136,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -9753,6 +13154,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -9792,7 +13210,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.isConstruct"></a>
 
 ```typescript
 import { CfnDatabaseUser } from 'awscdk-resources-mongodbatlas'
@@ -9801,6 +13219,20 @@ CfnDatabaseUser.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.isConstruct.parameter.x"></a>
 
@@ -9856,6 +13288,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.property.attrUserCFNIdentifier">attrUserCFNIdentifier</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::DatabaseUser.UserCFNIdentifier`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUser.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnDatabaseUserProps">CfnDatabaseUserProps</a></code> | Resource props. |
 
@@ -9953,6 +13386,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `attrUserCFNIdentifier`<sup>Required</sup> <a name="attrUserCFNIdentifier" id="awscdk-resources-mongodbatlas.CfnDatabaseUser.property.attrUserCFNIdentifier"></a>
 
 ```typescript
@@ -10046,6 +13489,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -10054,12 +13498,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -10071,6 +13518,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.overrideLogicalId"></a>
 
@@ -10104,7 +13570,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -10112,8 +13578,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.addDependency.parameter.target"></a>
 
@@ -10128,6 +13595,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.addDependsOn.parameter.target"></a>
 
@@ -10278,6 +13752,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.applyRemovalPolicy"></a>
 
 ```typescript
@@ -10308,6 +13828,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -10366,20 +13898,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -10391,6 +13916,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -10430,7 +13972,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.isConstruct"></a>
 
 ```typescript
 import { CfnEncryptionAtRest } from 'awscdk-resources-mongodbatlas'
@@ -10439,6 +13981,20 @@ CfnEncryptionAtRest.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.isConstruct.parameter.x"></a>
 
@@ -10494,6 +14050,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::EncryptionAtRest.Id`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRest.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnEncryptionAtRestProps">CfnEncryptionAtRestProps</a></code> | Resource props. |
 
@@ -10591,6 +14148,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `attrId`<sup>Required</sup> <a name="attrId" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.property.attrId"></a>
 
 ```typescript
@@ -10684,6 +14251,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -10692,12 +14260,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -10709,6 +14280,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.overrideLogicalId"></a>
 
@@ -10742,7 +14332,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -10750,8 +14340,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.addDependency.parameter.target"></a>
 
@@ -10766,6 +14357,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.addDependsOn.parameter.target"></a>
 
@@ -10916,6 +14514,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.applyRemovalPolicy"></a>
 
 ```typescript
@@ -10946,6 +14590,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -11004,20 +14660,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -11029,6 +14678,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -11068,7 +14734,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.isConstruct"></a>
 
 ```typescript
 import { CfnFederatedDatabaseInstance } from 'awscdk-resources-mongodbatlas'
@@ -11077,6 +14743,20 @@ CfnFederatedDatabaseInstance.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.isConstruct.parameter.x"></a>
 
@@ -11132,6 +14812,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.property.attrHostNames">attrHostNames</a></code> | <code>string[]</code> | Attribute `MongoDB::Atlas::FederatedDatabaseInstance.HostNames`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.property.attrState">attrState</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::FederatedDatabaseInstance.State`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstanceProps">CfnFederatedDatabaseInstanceProps</a></code> | Resource props. |
@@ -11227,6 +14908,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -11335,6 +15026,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -11343,12 +15035,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -11360,6 +15055,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.overrideLogicalId"></a>
 
@@ -11393,7 +15107,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -11401,8 +15115,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.addDependency.parameter.target"></a>
 
@@ -11417,6 +15132,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.addDependsOn.parameter.target"></a>
 
@@ -11567,6 +15289,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.applyRemovalPolicy"></a>
 
 ```typescript
@@ -11597,6 +15365,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -11655,20 +15435,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -11680,6 +15453,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -11719,7 +15509,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.isConstruct"></a>
 
 ```typescript
 import { CfnFederatedQueryLimit } from 'awscdk-resources-mongodbatlas'
@@ -11728,6 +15518,20 @@ CfnFederatedQueryLimit.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.isConstruct.parameter.x"></a>
 
@@ -11783,6 +15587,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.property.attrCurrentUsage">attrCurrentUsage</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::FederatedQueryLimit.CurrentUsage`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.property.attrDefaultLimit">attrDefaultLimit</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::FederatedQueryLimit.DefaultLimit`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.property.attrLastModifiedDate">attrLastModifiedDate</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::FederatedQueryLimit.LastModifiedDate`. |
@@ -11880,6 +15685,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -12012,6 +15827,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -12020,12 +15836,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -12037,6 +15856,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.overrideLogicalId"></a>
 
@@ -12070,7 +15908,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -12078,8 +15916,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.addDependency.parameter.target"></a>
 
@@ -12094,6 +15933,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.addDependsOn.parameter.target"></a>
 
@@ -12244,6 +16090,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.applyRemovalPolicy"></a>
 
 ```typescript
@@ -12274,6 +16166,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -12332,20 +16236,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -12357,6 +16254,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -12396,7 +16310,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.isConstruct"></a>
 
 ```typescript
 import { CfnFederatedSettingsIdentityProvider } from 'awscdk-resources-mongodbatlas'
@@ -12405,6 +16319,20 @@ CfnFederatedSettingsIdentityProvider.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.isConstruct.parameter.x"></a>
 
@@ -12460,6 +16388,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.property.attrIdpId">attrIdpId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::FederatedSettingsIdentityProvider.IdpId`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.property.attrOktaIdpId">attrOktaIdpId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::FederatedSettingsIdentityProvider.OktaIdpId`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProviderProps">CfnFederatedSettingsIdentityProviderProps</a></code> | Resource props. |
@@ -12555,6 +16484,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -12663,6 +16602,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -12671,12 +16611,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -12688,6 +16631,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.overrideLogicalId"></a>
 
@@ -12721,7 +16683,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -12729,8 +16691,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.addDependency.parameter.target"></a>
 
@@ -12745,6 +16708,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.addDependsOn.parameter.target"></a>
 
@@ -12895,6 +16865,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.applyRemovalPolicy"></a>
 
 ```typescript
@@ -12925,6 +16941,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -12983,20 +17011,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -13008,6 +17029,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -13047,7 +17085,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.isConstruct"></a>
 
 ```typescript
 import { CfnFederatedSettingsOrgRoleMapping } from 'awscdk-resources-mongodbatlas'
@@ -13056,6 +17094,20 @@ CfnFederatedSettingsOrgRoleMapping.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.isConstruct.parameter.x"></a>
 
@@ -13111,6 +17163,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::FederatedSettingsOrgRoleMapping.Id`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMappingProps">CfnFederatedSettingsOrgRoleMappingProps</a></code> | Resource props. |
 
@@ -13208,6 +17261,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `attrId`<sup>Required</sup> <a name="attrId" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.property.attrId"></a>
 
 ```typescript
@@ -13301,6 +17364,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -13309,12 +17373,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -13326,6 +17393,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnFlexCluster.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnFlexCluster.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnFlexCluster.overrideLogicalId"></a>
 
@@ -13359,7 +17445,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnFlexCluster.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnFlexCluster.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -13367,8 +17453,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFlexCluster.addDependency.parameter.target"></a>
 
@@ -13383,6 +17470,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFlexCluster.addDependsOn.parameter.target"></a>
 
@@ -13533,6 +17627,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnFlexCluster.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFlexCluster.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnFlexCluster.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnFlexCluster.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnFlexCluster.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnFlexCluster.applyRemovalPolicy"></a>
 
 ```typescript
@@ -13563,6 +17703,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnFlexCluster.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnFlexCluster.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnFlexCluster.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -13621,20 +17773,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnFlexCluster.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnFlexCluster.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnFlexCluster.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -13646,6 +17791,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFlexCluster.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnFlexCluster.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnFlexCluster.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -13685,7 +17847,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnFlexCluster.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnFlexCluster.isConstruct"></a>
 
 ```typescript
 import { CfnFlexCluster } from 'awscdk-resources-mongodbatlas'
@@ -13694,6 +17856,20 @@ CfnFlexCluster.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnFlexCluster.isConstruct.parameter.x"></a>
 
@@ -13749,6 +17925,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.property.attrClusterType">attrClusterType</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::FlexCluster.ClusterType`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.property.attrCreateDate">attrCreateDate</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::FlexCluster.CreateDate`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnFlexCluster.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::FlexCluster.Id`. |
@@ -13848,6 +18025,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnFlexCluster.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -14004,6 +18191,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -14012,12 +18200,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -14029,6 +18220,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.overrideLogicalId"></a>
 
@@ -14062,7 +18272,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -14070,8 +18280,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.addDependency.parameter.target"></a>
 
@@ -14086,6 +18297,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.addDependsOn.parameter.target"></a>
 
@@ -14236,6 +18454,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.applyRemovalPolicy"></a>
 
 ```typescript
@@ -14266,6 +18530,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -14324,20 +18600,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -14349,6 +18618,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -14388,7 +18674,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.isConstruct"></a>
 
 ```typescript
 import { CfnGlobalClusterConfig } from 'awscdk-resources-mongodbatlas'
@@ -14397,6 +18683,20 @@ CfnGlobalClusterConfig.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.isConstruct.parameter.x"></a>
 
@@ -14452,6 +18752,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.property.attrRemoveAllZoneMapping">attrRemoveAllZoneMapping</a></code> | <code>aws-cdk-lib.IResolvable</code> | Attribute `MongoDB::Atlas::GlobalClusterConfig.RemoveAllZoneMapping`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnGlobalClusterConfigProps">CfnGlobalClusterConfigProps</a></code> | Resource props. |
 
@@ -14549,6 +18850,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `attrRemoveAllZoneMapping`<sup>Required</sup> <a name="attrRemoveAllZoneMapping" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.property.attrRemoveAllZoneMapping"></a>
 
 ```typescript
@@ -14642,6 +18953,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -14650,12 +18962,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -14667,6 +18982,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.overrideLogicalId"></a>
 
@@ -14700,7 +19034,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -14708,8 +19042,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.addDependency.parameter.target"></a>
 
@@ -14724,6 +19059,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.addDependsOn.parameter.target"></a>
 
@@ -14874,6 +19216,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.applyRemovalPolicy"></a>
 
 ```typescript
@@ -14904,6 +19292,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -14962,20 +19362,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -14987,6 +19380,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -15026,7 +19436,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.isConstruct"></a>
 
 ```typescript
 import { CfnLdapConfiguration } from 'awscdk-resources-mongodbatlas'
@@ -15035,6 +19445,20 @@ CfnLdapConfiguration.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.isConstruct.parameter.x"></a>
 
@@ -15090,6 +19514,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfiguration.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapConfigurationProps">CfnLdapConfigurationProps</a></code> | Resource props. |
 
 ---
@@ -15186,6 +19611,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.property.props"></a>
 
 ```typescript
@@ -15267,6 +19702,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -15275,12 +19711,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -15292,6 +19731,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnLdapVerify.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnLdapVerify.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnLdapVerify.overrideLogicalId"></a>
 
@@ -15325,7 +19783,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnLdapVerify.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnLdapVerify.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -15333,8 +19791,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLdapVerify.addDependency.parameter.target"></a>
 
@@ -15349,6 +19808,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLdapVerify.addDependsOn.parameter.target"></a>
 
@@ -15499,6 +19965,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnLdapVerify.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLdapVerify.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnLdapVerify.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnLdapVerify.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnLdapVerify.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnLdapVerify.applyRemovalPolicy"></a>
 
 ```typescript
@@ -15529,6 +20041,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnLdapVerify.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnLdapVerify.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnLdapVerify.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -15587,20 +20111,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnLdapVerify.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnLdapVerify.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnLdapVerify.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -15612,6 +20129,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLdapVerify.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnLdapVerify.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLdapVerify.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -15651,7 +20185,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnLdapVerify.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnLdapVerify.isConstruct"></a>
 
 ```typescript
 import { CfnLdapVerify } from 'awscdk-resources-mongodbatlas'
@@ -15660,6 +20194,20 @@ CfnLdapVerify.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnLdapVerify.isConstruct.parameter.x"></a>
 
@@ -15715,6 +20263,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.property.attrRequestId">attrRequestId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::LDAPVerify.RequestId`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.property.attrStatus">attrStatus</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::LDAPVerify.Status`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerify.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnLdapVerifyProps">CfnLdapVerifyProps</a></code> | Resource props. |
@@ -15810,6 +20359,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnLdapVerify.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -15918,6 +20477,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -15926,12 +20486,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -15943,6 +20506,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnLogIntegration.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnLogIntegration.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnLogIntegration.overrideLogicalId"></a>
 
@@ -15976,7 +20558,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnLogIntegration.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnLogIntegration.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -15984,8 +20566,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLogIntegration.addDependency.parameter.target"></a>
 
@@ -16000,6 +20583,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLogIntegration.addDependsOn.parameter.target"></a>
 
@@ -16150,6 +20740,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnLogIntegration.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLogIntegration.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnLogIntegration.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnLogIntegration.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnLogIntegration.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnLogIntegration.applyRemovalPolicy"></a>
 
 ```typescript
@@ -16180,6 +20816,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnLogIntegration.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnLogIntegration.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnLogIntegration.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -16238,20 +20886,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnLogIntegration.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnLogIntegration.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnLogIntegration.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -16263,6 +20904,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLogIntegration.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnLogIntegration.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnLogIntegration.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -16302,7 +20960,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnLogIntegration.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnLogIntegration.isConstruct"></a>
 
 ```typescript
 import { CfnLogIntegration } from 'awscdk-resources-mongodbatlas'
@@ -16311,6 +20969,20 @@ CfnLogIntegration.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnLogIntegration.isConstruct.parameter.x"></a>
 
@@ -16366,6 +21038,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.property.attrIntegrationId">attrIntegrationId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::LogIntegration.IntegrationId`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegration.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnLogIntegrationProps">CfnLogIntegrationProps</a></code> | Resource props. |
 
@@ -16463,6 +21136,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnLogIntegration.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `attrIntegrationId`<sup>Required</sup> <a name="attrIntegrationId" id="awscdk-resources-mongodbatlas.CfnLogIntegration.property.attrIntegrationId"></a>
 
 ```typescript
@@ -16556,6 +21239,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -16564,12 +21248,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -16581,6 +21268,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.overrideLogicalId"></a>
 
@@ -16614,7 +21320,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -16622,8 +21328,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.addDependency.parameter.target"></a>
 
@@ -16638,6 +21345,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.addDependsOn.parameter.target"></a>
 
@@ -16788,6 +21502,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.applyRemovalPolicy"></a>
 
 ```typescript
@@ -16818,6 +21578,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -16876,20 +21648,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -16901,6 +21666,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -16940,7 +21722,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.isConstruct"></a>
 
 ```typescript
 import { CfnMaintenanceWindow } from 'awscdk-resources-mongodbatlas'
@@ -16949,6 +21731,20 @@ CfnMaintenanceWindow.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.isConstruct.parameter.x"></a>
 
@@ -17004,6 +21800,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.property.attrNumberOfDeferrals">attrNumberOfDeferrals</a></code> | <code>number</code> | Attribute `MongoDB::Atlas::MaintenanceWindow.NumberOfDeferrals`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.property.attrStartASAP">attrStartASAP</a></code> | <code>aws-cdk-lib.IResolvable</code> | Attribute `MongoDB::Atlas::MaintenanceWindow.StartASAP`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMaintenanceWindow.property.attrTimeZoneId">attrTimeZoneId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::MaintenanceWindow.TimeZoneId`. |
@@ -17100,6 +21897,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -17220,6 +22027,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -17228,12 +22036,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -17245,6 +22056,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.overrideLogicalId"></a>
 
@@ -17278,7 +22108,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -17286,8 +22116,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.addDependency.parameter.target"></a>
 
@@ -17302,6 +22133,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.addDependsOn.parameter.target"></a>
 
@@ -17452,6 +22290,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.applyRemovalPolicy"></a>
 
 ```typescript
@@ -17482,6 +22366,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -17540,20 +22436,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -17565,6 +22454,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -17604,7 +22510,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.isConstruct"></a>
 
 ```typescript
 import { CfnMongoDbEmployeeAccessGrant } from 'awscdk-resources-mongodbatlas'
@@ -17613,6 +22519,20 @@ CfnMongoDbEmployeeAccessGrant.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.isConstruct.parameter.x"></a>
 
@@ -17668,6 +22588,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrantProps">CfnMongoDbEmployeeAccessGrantProps</a></code> | Resource props. |
 
 ---
@@ -17764,6 +22685,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.property.props"></a>
 
 ```typescript
@@ -17845,6 +22776,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -17853,12 +22785,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -17870,6 +22805,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.overrideLogicalId"></a>
 
@@ -17903,7 +22857,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -17911,8 +22865,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.addDependency.parameter.target"></a>
 
@@ -17927,6 +22882,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.addDependsOn.parameter.target"></a>
 
@@ -18077,6 +23039,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.applyRemovalPolicy"></a>
 
 ```typescript
@@ -18107,6 +23115,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -18165,20 +23185,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -18190,6 +23203,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -18229,7 +23259,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.isConstruct"></a>
 
 ```typescript
 import { CfnNetworkContainer } from 'awscdk-resources-mongodbatlas'
@@ -18238,6 +23268,20 @@ CfnNetworkContainer.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.isConstruct.parameter.x"></a>
 
@@ -18293,6 +23337,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::NetworkContainer.Id`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainer.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkContainerProps">CfnNetworkContainerProps</a></code> | Resource props. |
 
@@ -18390,6 +23435,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `attrId`<sup>Required</sup> <a name="attrId" id="awscdk-resources-mongodbatlas.CfnNetworkContainer.property.attrId"></a>
 
 ```typescript
@@ -18483,6 +23538,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -18491,12 +23547,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -18508,6 +23567,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.overrideLogicalId"></a>
 
@@ -18541,7 +23619,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -18549,8 +23627,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.addDependency.parameter.target"></a>
 
@@ -18565,6 +23644,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.addDependsOn.parameter.target"></a>
 
@@ -18715,6 +23801,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.applyRemovalPolicy"></a>
 
 ```typescript
@@ -18745,6 +23877,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -18803,20 +23947,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -18828,6 +23965,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -18867,7 +24021,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.isConstruct"></a>
 
 ```typescript
 import { CfnNetworkPeering } from 'awscdk-resources-mongodbatlas'
@@ -18876,6 +24030,20 @@ CfnNetworkPeering.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.isConstruct.parameter.x"></a>
 
@@ -18931,6 +24099,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.property.attrConnectionId">attrConnectionId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::NetworkPeering.ConnectionId`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.property.attrErrorStateName">attrErrorStateName</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::NetworkPeering.ErrorStateName`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnNetworkPeering.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::NetworkPeering.Id`. |
@@ -19028,6 +24197,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnNetworkPeering.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -19160,6 +24339,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -19168,12 +24348,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -19185,6 +24368,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.overrideLogicalId"></a>
 
@@ -19218,7 +24420,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -19226,8 +24428,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.addDependency.parameter.target"></a>
 
@@ -19242,6 +24445,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.addDependsOn.parameter.target"></a>
 
@@ -19392,6 +24602,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.applyRemovalPolicy"></a>
 
 ```typescript
@@ -19422,6 +24678,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -19480,20 +24748,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -19505,6 +24766,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -19544,7 +24822,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.isConstruct"></a>
 
 ```typescript
 import { CfnOnlineArchive } from 'awscdk-resources-mongodbatlas'
@@ -19553,6 +24831,20 @@ CfnOnlineArchive.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.isConstruct.parameter.x"></a>
 
@@ -19608,6 +24900,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.property.attrArchiveId">attrArchiveId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::OnlineArchive.ArchiveId`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.property.attrState">attrState</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::OnlineArchive.State`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOnlineArchive.property.attrTotalCount">attrTotalCount</a></code> | <code>number</code> | Attribute `MongoDB::Atlas::OnlineArchive.TotalCount`. |
@@ -19704,6 +24997,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -19824,6 +25127,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -19832,12 +25136,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -19849,6 +25156,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnOrganization.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnOrganization.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnOrganization.overrideLogicalId"></a>
 
@@ -19882,7 +25208,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnOrganization.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnOrganization.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -19890,8 +25216,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOrganization.addDependency.parameter.target"></a>
 
@@ -19906,6 +25233,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOrganization.addDependsOn.parameter.target"></a>
 
@@ -20056,6 +25390,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnOrganization.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOrganization.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnOrganization.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnOrganization.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnOrganization.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnOrganization.applyRemovalPolicy"></a>
 
 ```typescript
@@ -20086,6 +25466,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnOrganization.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnOrganization.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnOrganization.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -20144,20 +25536,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnOrganization.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnOrganization.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnOrganization.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -20169,6 +25554,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOrganization.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnOrganization.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOrganization.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -20208,7 +25610,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnOrganization.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnOrganization.isConstruct"></a>
 
 ```typescript
 import { CfnOrganization } from 'awscdk-resources-mongodbatlas'
@@ -20217,6 +25619,20 @@ CfnOrganization.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnOrganization.isConstruct.parameter.x"></a>
 
@@ -20272,6 +25688,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.property.attrOrgId">attrOrgId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::Organization.OrgId`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganization.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnOrganizationProps">CfnOrganizationProps</a></code> | Resource props. |
 
@@ -20369,6 +25786,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnOrganization.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `attrOrgId`<sup>Required</sup> <a name="attrOrgId" id="awscdk-resources-mongodbatlas.CfnOrganization.property.attrOrgId"></a>
 
 ```typescript
@@ -20462,6 +25889,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -20470,12 +25898,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -20487,6 +25918,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.overrideLogicalId"></a>
 
@@ -20520,7 +25970,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -20528,8 +25978,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.addDependency.parameter.target"></a>
 
@@ -20544,6 +25995,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.addDependsOn.parameter.target"></a>
 
@@ -20694,6 +26152,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.applyRemovalPolicy"></a>
 
 ```typescript
@@ -20724,6 +26228,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -20782,20 +26298,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -20807,6 +26316,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -20846,7 +26372,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.isConstruct"></a>
 
 ```typescript
 import { CfnOrgInvitation } from 'awscdk-resources-mongodbatlas'
@@ -20855,6 +26381,20 @@ CfnOrgInvitation.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.isConstruct.parameter.x"></a>
 
@@ -20910,6 +26450,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.property.attrCreatedAt">attrCreatedAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::OrgInvitation.CreatedAt`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.property.attrExpiresAt">attrExpiresAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::OrgInvitation.ExpiresAt`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnOrgInvitation.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::OrgInvitation.Id`. |
@@ -21007,6 +26548,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnOrgInvitation.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -21139,6 +26690,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -21147,12 +26699,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -21164,6 +26719,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.overrideLogicalId"></a>
 
@@ -21197,7 +26771,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -21205,8 +26779,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.addDependency.parameter.target"></a>
 
@@ -21221,6 +26796,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.addDependsOn.parameter.target"></a>
 
@@ -21371,6 +26953,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.applyRemovalPolicy"></a>
 
 ```typescript
@@ -21401,6 +27029,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -21459,20 +27099,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -21484,6 +27117,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -21523,7 +27173,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.isConstruct"></a>
 
 ```typescript
 import { CfnPrivateEndpoint } from 'awscdk-resources-mongodbatlas'
@@ -21532,6 +27182,20 @@ CfnPrivateEndpoint.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.isConstruct.parameter.x"></a>
 
@@ -21587,6 +27251,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::PrivateEndpoint.Id`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.property.attrInterfaceEndpoints">attrInterfaceEndpoints</a></code> | <code>string[]</code> | Attribute `MongoDB::Atlas::PrivateEndpoint.InterfaceEndpoints`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpoint.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointProps">CfnPrivateEndpointProps</a></code> | Resource props. |
@@ -21682,6 +27347,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -21790,6 +27465,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -21798,12 +27474,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -21815,6 +27494,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.overrideLogicalId"></a>
 
@@ -21848,7 +27546,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -21856,8 +27554,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.addDependency.parameter.target"></a>
 
@@ -21872,6 +27571,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.addDependsOn.parameter.target"></a>
 
@@ -22022,6 +27728,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.applyRemovalPolicy"></a>
 
 ```typescript
@@ -22052,6 +27804,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -22110,20 +27874,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -22135,6 +27892,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -22174,7 +27948,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.isConstruct"></a>
 
 ```typescript
 import { CfnPrivateEndpointAws } from 'awscdk-resources-mongodbatlas'
@@ -22183,6 +27957,20 @@ CfnPrivateEndpointAws.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.isConstruct.parameter.x"></a>
 
@@ -22238,6 +28026,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.property.attrConnectionStatus">attrConnectionStatus</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::PrivateEndpointAWS.ConnectionStatus`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.property.attrDeleteRequested">attrDeleteRequested</a></code> | <code>aws-cdk-lib.IResolvable</code> | Attribute `MongoDB::Atlas::PrivateEndpointAWS.DeleteRequested`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.property.attrErrorMessage">attrErrorMessage</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::PrivateEndpointAWS.ErrorMessage`. |
@@ -22335,6 +28124,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -22467,6 +28266,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -22475,12 +28275,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -22492,6 +28295,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.overrideLogicalId"></a>
 
@@ -22525,7 +28347,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -22533,8 +28355,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.addDependency.parameter.target"></a>
 
@@ -22549,6 +28372,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.addDependsOn.parameter.target"></a>
 
@@ -22699,6 +28529,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.applyRemovalPolicy"></a>
 
 ```typescript
@@ -22729,6 +28605,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -22787,20 +28675,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -22812,6 +28693,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -22851,7 +28749,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.isConstruct"></a>
 
 ```typescript
 import { CfnPrivateEndPointRegionalMode } from 'awscdk-resources-mongodbatlas'
@@ -22860,6 +28758,20 @@ CfnPrivateEndPointRegionalMode.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.isConstruct.parameter.x"></a>
 
@@ -22915,6 +28827,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalModeProps">CfnPrivateEndPointRegionalModeProps</a></code> | Resource props. |
 
 ---
@@ -23011,6 +28924,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.property.props"></a>
 
 ```typescript
@@ -23092,6 +29015,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -23100,12 +29024,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -23117,6 +29044,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.overrideLogicalId"></a>
 
@@ -23150,7 +29096,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -23158,8 +29104,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.addDependency.parameter.target"></a>
 
@@ -23174,6 +29121,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.addDependsOn.parameter.target"></a>
 
@@ -23324,6 +29278,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.applyRemovalPolicy"></a>
 
 ```typescript
@@ -23354,6 +29354,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -23412,20 +29424,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -23437,6 +29442,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -23476,7 +29498,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.isConstruct"></a>
 
 ```typescript
 import { CfnPrivateEndpointService } from 'awscdk-resources-mongodbatlas'
@@ -23485,6 +29507,20 @@ CfnPrivateEndpointService.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.isConstruct.parameter.x"></a>
 
@@ -23540,6 +29576,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.property.attrEndpointServiceName">attrEndpointServiceName</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::PrivateEndpointService.EndpointServiceName`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.property.attrErrorMessage">attrErrorMessage</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::PrivateEndpointService.ErrorMessage`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivateEndpointService.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::PrivateEndpointService.Id`. |
@@ -23638,6 +29675,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -23782,6 +29829,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -23790,12 +29838,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -23807,6 +29858,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.overrideLogicalId"></a>
 
@@ -23840,7 +29910,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -23848,8 +29918,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.addDependency.parameter.target"></a>
 
@@ -23864,6 +29935,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.addDependsOn.parameter.target"></a>
 
@@ -24014,6 +30092,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.applyRemovalPolicy"></a>
 
 ```typescript
@@ -24044,6 +30168,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -24102,20 +30238,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -24127,6 +30256,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -24166,7 +30312,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.isConstruct"></a>
 
 ```typescript
 import { CfnPrivatelinkEndpointServiceDataFederationOnlineArchive } from 'awscdk-resources-mongodbatlas'
@@ -24175,6 +30321,20 @@ CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.isConstruct.parameter.x"></a>
 
@@ -24230,6 +30390,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchiveProps">CfnPrivatelinkEndpointServiceDataFederationOnlineArchiveProps</a></code> | Resource props. |
 
 ---
@@ -24326,6 +30487,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.property.props"></a>
 
 ```typescript
@@ -24407,6 +30578,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProject.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -24415,12 +30587,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProject.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProject.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProject.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnProject.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnProject.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProject.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProject.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -24432,6 +30607,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnProject.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnProject.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnProject.overrideLogicalId"></a>
 
@@ -24465,7 +30659,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnProject.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnProject.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -24473,8 +30667,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProject.addDependency.parameter.target"></a>
 
@@ -24489,6 +30684,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProject.addDependsOn.parameter.target"></a>
 
@@ -24639,6 +30841,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnProject.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProject.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnProject.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnProject.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnProject.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnProject.applyRemovalPolicy"></a>
 
 ```typescript
@@ -24669,6 +30917,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnProject.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnProject.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnProject.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -24727,20 +30987,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnProject.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnProject.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnProject.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -24752,6 +31005,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProject.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnProject.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProject.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -24791,7 +31061,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnProject.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnProject.isConstruct"></a>
 
 ```typescript
 import { CfnProject } from 'awscdk-resources-mongodbatlas'
@@ -24800,6 +31070,20 @@ CfnProject.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnProject.isConstruct.parameter.x"></a>
 
@@ -24855,6 +31139,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProject.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.property.attrClusterCount">attrClusterCount</a></code> | <code>number</code> | Attribute `MongoDB::Atlas::Project.ClusterCount`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.property.attrCreated">attrCreated</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::Project.Created`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProject.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::Project.Id`. |
@@ -24951,6 +31236,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnProject.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -25071,6 +31366,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -25079,12 +31375,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -25096,6 +31395,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.overrideLogicalId"></a>
 
@@ -25129,7 +31447,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -25137,8 +31455,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.addDependency.parameter.target"></a>
 
@@ -25153,6 +31472,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.addDependsOn.parameter.target"></a>
 
@@ -25303,6 +31629,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.applyRemovalPolicy"></a>
 
 ```typescript
@@ -25333,6 +31705,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -25391,20 +31775,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -25416,6 +31793,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -25455,7 +31849,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.isConstruct"></a>
 
 ```typescript
 import { CfnProjectInvitation } from 'awscdk-resources-mongodbatlas'
@@ -25464,6 +31858,20 @@ CfnProjectInvitation.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.isConstruct.parameter.x"></a>
 
@@ -25519,6 +31927,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.property.attrCreatedAt">attrCreatedAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ProjectInvitation.CreatedAt`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.property.attrExpiresAt">attrExpiresAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ProjectInvitation.ExpiresAt`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectInvitation.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ProjectInvitation.Id`. |
@@ -25616,6 +32025,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnProjectInvitation.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -25748,6 +32167,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -25756,12 +32176,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -25773,6 +32196,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.overrideLogicalId"></a>
 
@@ -25806,7 +32248,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -25814,8 +32256,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.addDependency.parameter.target"></a>
 
@@ -25830,6 +32273,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.addDependsOn.parameter.target"></a>
 
@@ -25980,6 +32430,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.applyRemovalPolicy"></a>
 
 ```typescript
@@ -26010,6 +32506,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -26068,20 +32576,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -26093,6 +32594,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -26132,7 +32650,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.isConstruct"></a>
 
 ```typescript
 import { CfnProjectIpAccessList } from 'awscdk-resources-mongodbatlas'
@@ -26141,6 +32659,20 @@ CfnProjectIpAccessList.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.isConstruct.parameter.x"></a>
 
@@ -26196,6 +32728,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.property.attrTotalCount">attrTotalCount</a></code> | <code>number</code> | Attribute `MongoDB::Atlas::ProjectIpAccessList.TotalCount`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessList.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectIpAccessListProps">CfnProjectIpAccessListProps</a></code> | Resource props. |
 
@@ -26293,6 +32826,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `attrTotalCount`<sup>Required</sup> <a name="attrTotalCount" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.property.attrTotalCount"></a>
 
 ```typescript
@@ -26386,6 +32929,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -26394,12 +32938,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -26411,6 +32958,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.overrideLogicalId"></a>
 
@@ -26444,7 +33010,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -26452,8 +33018,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.addDependency.parameter.target"></a>
 
@@ -26468,6 +33035,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.addDependsOn.parameter.target"></a>
 
@@ -26618,6 +33192,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.applyRemovalPolicy"></a>
 
 ```typescript
@@ -26648,6 +33268,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -26706,20 +33338,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -26731,6 +33356,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -26770,7 +33412,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.isConstruct"></a>
 
 ```typescript
 import { CfnProjectServiceAccount } from 'awscdk-resources-mongodbatlas'
@@ -26779,6 +33421,20 @@ CfnProjectServiceAccount.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.isConstruct.parameter.x"></a>
 
@@ -26834,6 +33490,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.property.attrClientId">attrClientId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ProjectServiceAccount.ClientId`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.property.attrCreatedAt">attrCreatedAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ProjectServiceAccount.CreatedAt`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccount.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountProps">CfnProjectServiceAccountProps</a></code> | Resource props. |
@@ -26929,6 +33586,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -27037,6 +33704,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -27045,12 +33713,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -27062,6 +33733,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.overrideLogicalId"></a>
 
@@ -27095,7 +33785,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -27103,8 +33793,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.addDependency.parameter.target"></a>
 
@@ -27119,6 +33810,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.addDependsOn.parameter.target"></a>
 
@@ -27269,6 +33967,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.applyRemovalPolicy"></a>
 
 ```typescript
@@ -27299,6 +34043,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -27357,20 +34113,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -27382,6 +34131,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -27421,7 +34187,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.isConstruct"></a>
 
 ```typescript
 import { CfnProjectServiceAccountAccessListEntry } from 'awscdk-resources-mongodbatlas'
@@ -27430,6 +34196,20 @@ CfnProjectServiceAccountAccessListEntry.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.isConstruct.parameter.x"></a>
 
@@ -27485,6 +34265,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.property.attrCreatedAt">attrCreatedAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ProjectServiceAccountAccessListEntry.CreatedAt`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.property.attrLastUsedAddress">attrLastUsedAddress</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ProjectServiceAccountAccessListEntry.LastUsedAddress`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.property.attrLastUsedAt">attrLastUsedAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ProjectServiceAccountAccessListEntry.LastUsedAt`. |
@@ -27582,6 +34363,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -27714,6 +34505,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -27722,12 +34514,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -27739,6 +34534,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.overrideLogicalId"></a>
 
@@ -27772,7 +34586,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -27780,8 +34594,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.addDependency.parameter.target"></a>
 
@@ -27796,6 +34611,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.addDependsOn.parameter.target"></a>
 
@@ -27946,6 +34768,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.applyRemovalPolicy"></a>
 
 ```typescript
@@ -27976,6 +34844,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -28034,20 +34914,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -28059,6 +34932,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -28098,7 +34988,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.isConstruct"></a>
 
 ```typescript
 import { CfnProjectServiceAccountSecret } from 'awscdk-resources-mongodbatlas'
@@ -28107,6 +34997,20 @@ CfnProjectServiceAccountSecret.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.isConstruct.parameter.x"></a>
 
@@ -28162,6 +35066,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.property.attrCreatedAt">attrCreatedAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ProjectServiceAccountSecret.CreatedAt`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.property.attrExpiresAt">attrExpiresAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ProjectServiceAccountSecret.ExpiresAt`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.property.attrLastUsedAt">attrLastUsedAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ProjectServiceAccountSecret.LastUsedAt`. |
@@ -28261,6 +35166,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -28417,6 +35332,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -28425,12 +35341,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -28442,6 +35361,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.overrideLogicalId"></a>
 
@@ -28475,7 +35413,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -28483,8 +35421,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.addDependency.parameter.target"></a>
 
@@ -28499,6 +35438,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.addDependsOn.parameter.target"></a>
 
@@ -28649,6 +35595,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.applyRemovalPolicy"></a>
 
 ```typescript
@@ -28679,6 +35671,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -28737,20 +35741,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -28762,6 +35759,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -28801,7 +35815,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.isConstruct"></a>
 
 ```typescript
 import { CfnResourcePolicy } from 'awscdk-resources-mongodbatlas'
@@ -28810,6 +35824,20 @@ CfnResourcePolicy.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.isConstruct.parameter.x"></a>
 
@@ -28865,6 +35893,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.property.attrCreatedDate">attrCreatedDate</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ResourcePolicy.CreatedDate`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ResourcePolicy.Id`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnResourcePolicy.property.attrLastUpdatedDate">attrLastUpdatedDate</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ResourcePolicy.LastUpdatedDate`. |
@@ -28962,6 +35991,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -29094,6 +36133,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -29102,12 +36142,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -29119,6 +36162,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.overrideLogicalId"></a>
 
@@ -29152,7 +36214,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -29160,8 +36222,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.addDependency.parameter.target"></a>
 
@@ -29176,6 +36239,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.addDependsOn.parameter.target"></a>
 
@@ -29326,6 +36396,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.applyRemovalPolicy"></a>
 
 ```typescript
@@ -29356,6 +36472,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -29414,20 +36542,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -29439,6 +36560,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -29478,7 +36616,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.isConstruct"></a>
 
 ```typescript
 import { CfnSearchDeployment } from 'awscdk-resources-mongodbatlas'
@@ -29487,6 +36625,20 @@ CfnSearchDeployment.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.isConstruct.parameter.x"></a>
 
@@ -29542,6 +36694,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.property.attrEncryptionAtRestProvider">attrEncryptionAtRestProvider</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::SearchDeployment.EncryptionAtRestProvider`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::SearchDeployment.Id`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchDeployment.property.attrStateName">attrStateName</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::SearchDeployment.StateName`. |
@@ -29638,6 +36791,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -29758,6 +36921,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -29766,12 +36930,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -29783,6 +36950,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnSearchIndex.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnSearchIndex.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnSearchIndex.overrideLogicalId"></a>
 
@@ -29816,7 +37002,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnSearchIndex.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnSearchIndex.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -29824,8 +37010,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnSearchIndex.addDependency.parameter.target"></a>
 
@@ -29840,6 +37027,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnSearchIndex.addDependsOn.parameter.target"></a>
 
@@ -29990,6 +37184,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnSearchIndex.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnSearchIndex.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnSearchIndex.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnSearchIndex.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnSearchIndex.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnSearchIndex.applyRemovalPolicy"></a>
 
 ```typescript
@@ -30020,6 +37260,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnSearchIndex.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnSearchIndex.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnSearchIndex.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -30078,20 +37330,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnSearchIndex.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnSearchIndex.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnSearchIndex.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -30103,6 +37348,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnSearchIndex.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnSearchIndex.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnSearchIndex.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -30142,7 +37404,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnSearchIndex.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnSearchIndex.isConstruct"></a>
 
 ```typescript
 import { CfnSearchIndex } from 'awscdk-resources-mongodbatlas'
@@ -30151,6 +37413,20 @@ CfnSearchIndex.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnSearchIndex.isConstruct.parameter.x"></a>
 
@@ -30206,6 +37482,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.property.attrIndexId">attrIndexId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::SearchIndex.IndexId`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.property.attrStatus">attrStatus</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::SearchIndex.Status`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndex.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnSearchIndexProps">CfnSearchIndexProps</a></code> | Resource props. |
@@ -30301,6 +37578,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnSearchIndex.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -30409,6 +37696,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -30417,12 +37705,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -30434,6 +37725,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnServiceAccount.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnServiceAccount.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnServiceAccount.overrideLogicalId"></a>
 
@@ -30467,7 +37777,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccount.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccount.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -30475,8 +37785,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccount.addDependency.parameter.target"></a>
 
@@ -30491,6 +37802,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccount.addDependsOn.parameter.target"></a>
 
@@ -30641,6 +37959,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccount.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccount.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnServiceAccount.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnServiceAccount.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnServiceAccount.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnServiceAccount.applyRemovalPolicy"></a>
 
 ```typescript
@@ -30671,6 +38035,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnServiceAccount.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnServiceAccount.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnServiceAccount.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -30729,20 +38105,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnServiceAccount.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccount.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccount.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -30754,6 +38123,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccount.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccount.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccount.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -30793,7 +38179,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnServiceAccount.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnServiceAccount.isConstruct"></a>
 
 ```typescript
 import { CfnServiceAccount } from 'awscdk-resources-mongodbatlas'
@@ -30802,6 +38188,20 @@ CfnServiceAccount.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnServiceAccount.isConstruct.parameter.x"></a>
 
@@ -30857,6 +38257,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.property.attrClientId">attrClientId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ServiceAccount.ClientId`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.property.attrCreatedAt">attrCreatedAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ServiceAccount.CreatedAt`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccount.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProps">CfnServiceAccountProps</a></code> | Resource props. |
@@ -30952,6 +38353,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnServiceAccount.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -31060,6 +38471,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -31068,12 +38480,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -31085,6 +38500,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.overrideLogicalId"></a>
 
@@ -31118,7 +38552,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -31126,8 +38560,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.addDependency.parameter.target"></a>
 
@@ -31142,6 +38577,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.addDependsOn.parameter.target"></a>
 
@@ -31292,6 +38734,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.applyRemovalPolicy"></a>
 
 ```typescript
@@ -31322,6 +38810,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -31380,20 +38880,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -31405,6 +38898,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -31444,7 +38954,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.isConstruct"></a>
 
 ```typescript
 import { CfnServiceAccountAccessListEntry } from 'awscdk-resources-mongodbatlas'
@@ -31453,6 +38963,20 @@ CfnServiceAccountAccessListEntry.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.isConstruct.parameter.x"></a>
 
@@ -31508,6 +39032,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.property.attrCreatedAt">attrCreatedAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ServiceAccountAccessListEntry.CreatedAt`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.property.attrLastUsedAddress">attrLastUsedAddress</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ServiceAccountAccessListEntry.LastUsedAddress`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.property.attrLastUsedAt">attrLastUsedAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ServiceAccountAccessListEntry.LastUsedAt`. |
@@ -31605,6 +39130,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -31737,6 +39272,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -31745,12 +39281,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -31762,6 +39301,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.overrideLogicalId"></a>
 
@@ -31795,7 +39353,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -31803,8 +39361,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.addDependency.parameter.target"></a>
 
@@ -31819,6 +39378,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.addDependsOn.parameter.target"></a>
 
@@ -31969,6 +39535,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.applyRemovalPolicy"></a>
 
 ```typescript
@@ -31999,6 +39611,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -32057,20 +39681,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -32082,6 +39699,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -32121,7 +39755,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.isConstruct"></a>
 
 ```typescript
 import { CfnServiceAccountProjectAssignment } from 'awscdk-resources-mongodbatlas'
@@ -32130,6 +39764,20 @@ CfnServiceAccountProjectAssignment.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.isConstruct.parameter.x"></a>
 
@@ -32185,6 +39833,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignmentProps">CfnServiceAccountProjectAssignmentProps</a></code> | Resource props. |
 
 ---
@@ -32281,6 +39930,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.property.props"></a>
 
 ```typescript
@@ -32362,6 +40021,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -32370,12 +40030,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -32387,6 +40050,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.overrideLogicalId"></a>
 
@@ -32420,7 +40102,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -32428,8 +40110,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.addDependency.parameter.target"></a>
 
@@ -32444,6 +40127,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.addDependsOn.parameter.target"></a>
 
@@ -32594,6 +40284,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.applyRemovalPolicy"></a>
 
 ```typescript
@@ -32624,6 +40360,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -32682,20 +40430,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -32707,6 +40448,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -32746,7 +40504,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.isConstruct"></a>
 
 ```typescript
 import { CfnServiceAccountSecret } from 'awscdk-resources-mongodbatlas'
@@ -32755,6 +40513,20 @@ CfnServiceAccountSecret.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.isConstruct.parameter.x"></a>
 
@@ -32810,6 +40582,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.property.attrCreatedAt">attrCreatedAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ServiceAccountSecret.CreatedAt`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.property.attrExpiresAt">attrExpiresAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ServiceAccountSecret.ExpiresAt`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnServiceAccountSecret.property.attrLastUsedAt">attrLastUsedAt</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::ServiceAccountSecret.LastUsedAt`. |
@@ -32909,6 +40682,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -33065,6 +40848,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -33073,12 +40857,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -33090,6 +40877,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnStreamConnection.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnStreamConnection.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnStreamConnection.overrideLogicalId"></a>
 
@@ -33123,7 +40929,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnStreamConnection.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnStreamConnection.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -33131,8 +40937,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamConnection.addDependency.parameter.target"></a>
 
@@ -33147,6 +40954,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamConnection.addDependsOn.parameter.target"></a>
 
@@ -33297,6 +41111,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnStreamConnection.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamConnection.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnStreamConnection.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnStreamConnection.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnStreamConnection.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnStreamConnection.applyRemovalPolicy"></a>
 
 ```typescript
@@ -33327,6 +41187,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnStreamConnection.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnStreamConnection.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnStreamConnection.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -33385,20 +41257,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnStreamConnection.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnStreamConnection.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnStreamConnection.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -33410,6 +41275,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamConnection.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnStreamConnection.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamConnection.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -33449,7 +41331,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnStreamConnection.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnStreamConnection.isConstruct"></a>
 
 ```typescript
 import { CfnStreamConnection } from 'awscdk-resources-mongodbatlas'
@@ -33458,6 +41340,20 @@ CfnStreamConnection.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnStreamConnection.isConstruct.parameter.x"></a>
 
@@ -33513,6 +41409,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnection.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamConnectionProps">CfnStreamConnectionProps</a></code> | Resource props. |
 
 ---
@@ -33609,6 +41506,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnStreamConnection.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnStreamConnection.property.props"></a>
 
 ```typescript
@@ -33690,6 +41597,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -33698,12 +41606,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -33715,6 +41626,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnStreamInstance.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnStreamInstance.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnStreamInstance.overrideLogicalId"></a>
 
@@ -33748,7 +41678,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnStreamInstance.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnStreamInstance.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -33756,8 +41686,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamInstance.addDependency.parameter.target"></a>
 
@@ -33772,6 +41703,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamInstance.addDependsOn.parameter.target"></a>
 
@@ -33922,6 +41860,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnStreamInstance.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamInstance.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnStreamInstance.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnStreamInstance.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnStreamInstance.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnStreamInstance.applyRemovalPolicy"></a>
 
 ```typescript
@@ -33952,6 +41936,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnStreamInstance.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnStreamInstance.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnStreamInstance.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -34010,20 +42006,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnStreamInstance.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnStreamInstance.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnStreamInstance.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -34035,6 +42024,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamInstance.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnStreamInstance.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamInstance.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -34074,7 +42080,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnStreamInstance.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnStreamInstance.isConstruct"></a>
 
 ```typescript
 import { CfnStreamInstance } from 'awscdk-resources-mongodbatlas'
@@ -34083,6 +42089,20 @@ CfnStreamInstance.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnStreamInstance.isConstruct.parameter.x"></a>
 
@@ -34138,6 +42158,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.property.attrHostnames">attrHostnames</a></code> | <code>string[]</code> | Attribute `MongoDB::Atlas::StreamInstance.Hostnames`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::StreamInstance.Id`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstance.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamInstanceProps">CfnStreamInstanceProps</a></code> | Resource props. |
@@ -34233,6 +42254,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnStreamInstance.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -34341,6 +42372,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -34349,12 +42381,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -34366,6 +42401,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.overrideLogicalId"></a>
 
@@ -34399,7 +42453,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -34407,8 +42461,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.addDependency.parameter.target"></a>
 
@@ -34423,6 +42478,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.addDependsOn.parameter.target"></a>
 
@@ -34573,6 +42635,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.applyRemovalPolicy"></a>
 
 ```typescript
@@ -34603,6 +42711,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -34661,20 +42781,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -34686,6 +42799,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -34725,7 +42855,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.isConstruct"></a>
 
 ```typescript
 import { CfnStreamPrivatelinkEndpoint } from 'awscdk-resources-mongodbatlas'
@@ -34734,6 +42864,20 @@ CfnStreamPrivatelinkEndpoint.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.isConstruct.parameter.x"></a>
 
@@ -34789,6 +42933,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.property.attrErrorMessage">attrErrorMessage</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::StreamPrivatelinkEndpoint.ErrorMessage`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::StreamPrivatelinkEndpoint.Id`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.property.attrInterfaceEndpointId">attrInterfaceEndpointId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::StreamPrivatelinkEndpoint.InterfaceEndpointId`. |
@@ -34888,6 +43033,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -35044,6 +43199,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -35052,12 +43208,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -35069,6 +43228,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.overrideLogicalId"></a>
 
@@ -35102,7 +43280,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -35110,8 +43288,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.addDependency.parameter.target"></a>
 
@@ -35126,6 +43305,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.addDependsOn.parameter.target"></a>
 
@@ -35276,6 +43462,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.applyRemovalPolicy"></a>
 
 ```typescript
@@ -35306,6 +43538,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -35364,20 +43608,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -35389,6 +43626,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -35428,7 +43682,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.isConstruct"></a>
 
 ```typescript
 import { CfnStreamProcessor } from 'awscdk-resources-mongodbatlas'
@@ -35437,6 +43691,20 @@ CfnStreamProcessor.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.isConstruct.parameter.x"></a>
 
@@ -35492,6 +43760,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::StreamProcessor.Id`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.property.attrState">attrState</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::StreamProcessor.State`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamProcessor.property.attrStats">attrStats</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::StreamProcessor.Stats`. |
@@ -35588,6 +43857,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -35708,6 +43987,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -35716,12 +43996,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -35733,6 +44016,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.overrideLogicalId"></a>
 
@@ -35766,7 +44068,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -35774,8 +44076,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.addDependency.parameter.target"></a>
 
@@ -35790,6 +44093,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.addDependsOn.parameter.target"></a>
 
@@ -35940,6 +44250,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.applyRemovalPolicy"></a>
 
 ```typescript
@@ -35970,6 +44326,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -36028,20 +44396,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -36053,6 +44414,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -36092,7 +44470,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.isConstruct"></a>
 
 ```typescript
 import { CfnStreamWorkspace } from 'awscdk-resources-mongodbatlas'
@@ -36101,6 +44479,20 @@ CfnStreamWorkspace.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.isConstruct.parameter.x"></a>
 
@@ -36156,6 +44548,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.property.attrHostnames">attrHostnames</a></code> | <code>string[]</code> | Attribute `MongoDB::Atlas::StreamWorkspace.Hostnames`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::StreamWorkspace.Id`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspace.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnStreamWorkspaceProps">CfnStreamWorkspaceProps</a></code> | Resource props. |
@@ -36251,6 +44644,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -36359,6 +44762,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -36367,12 +44771,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -36384,6 +44791,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnTeams.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnTeams.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnTeams.overrideLogicalId"></a>
 
@@ -36417,7 +44843,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnTeams.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnTeams.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -36425,8 +44851,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnTeams.addDependency.parameter.target"></a>
 
@@ -36441,6 +44868,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnTeams.addDependsOn.parameter.target"></a>
 
@@ -36591,6 +45025,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnTeams.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnTeams.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnTeams.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnTeams.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnTeams.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnTeams.applyRemovalPolicy"></a>
 
 ```typescript
@@ -36621,6 +45101,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnTeams.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnTeams.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnTeams.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -36679,20 +45171,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnTeams.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnTeams.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnTeams.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -36704,6 +45189,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnTeams.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnTeams.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnTeams.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -36743,7 +45245,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnTeams.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnTeams.isConstruct"></a>
 
 ```typescript
 import { CfnTeams } from 'awscdk-resources-mongodbatlas'
@@ -36752,6 +45254,20 @@ CfnTeams.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnTeams.isConstruct.parameter.x"></a>
 
@@ -36807,6 +45323,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.property.attrTeamId">attrTeamId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::Teams.TeamId`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTeams.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnTeamsProps">CfnTeamsProps</a></code> | Resource props. |
 
@@ -36904,6 +45421,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnTeams.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `attrTeamId`<sup>Required</sup> <a name="attrTeamId" id="awscdk-resources-mongodbatlas.CfnTeams.property.attrTeamId"></a>
 
 ```typescript
@@ -36997,6 +45524,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -37005,12 +45533,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -37022,6 +45553,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.overrideLogicalId"></a>
 
@@ -37055,7 +45605,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -37063,8 +45613,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.addDependency.parameter.target"></a>
 
@@ -37079,6 +45630,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.addDependsOn.parameter.target"></a>
 
@@ -37229,6 +45787,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.applyRemovalPolicy"></a>
 
 ```typescript
@@ -37259,6 +45863,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -37317,20 +45933,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -37342,6 +45951,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -37381,7 +46007,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.isConstruct"></a>
 
 ```typescript
 import { CfnThirdPartyIntegration } from 'awscdk-resources-mongodbatlas'
@@ -37390,6 +46016,20 @@ CfnThirdPartyIntegration.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.isConstruct.parameter.x"></a>
 
@@ -37445,6 +46085,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnThirdPartyIntegrationProps">CfnThirdPartyIntegrationProps</a></code> | Resource props. |
 
 ---
@@ -37541,6 +46182,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.property.props"></a>
 
 ```typescript
@@ -37622,6 +46273,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -37630,12 +46282,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -37647,6 +46302,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnTrigger.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnTrigger.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnTrigger.overrideLogicalId"></a>
 
@@ -37680,7 +46354,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnTrigger.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnTrigger.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -37688,8 +46362,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnTrigger.addDependency.parameter.target"></a>
 
@@ -37704,6 +46379,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnTrigger.addDependsOn.parameter.target"></a>
 
@@ -37854,6 +46536,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnTrigger.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnTrigger.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnTrigger.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnTrigger.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnTrigger.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnTrigger.applyRemovalPolicy"></a>
 
 ```typescript
@@ -37884,6 +46612,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnTrigger.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnTrigger.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnTrigger.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -37942,20 +46682,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnTrigger.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnTrigger.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnTrigger.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -37967,6 +46700,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnTrigger.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnTrigger.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnTrigger.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -38006,7 +46756,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnTrigger.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnTrigger.isConstruct"></a>
 
 ```typescript
 import { CfnTrigger } from 'awscdk-resources-mongodbatlas'
@@ -38015,6 +46765,20 @@ CfnTrigger.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnTrigger.isConstruct.parameter.x"></a>
 
@@ -38070,6 +46834,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.property.attrId">attrId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::Trigger.Id`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnTrigger.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnTriggerProps">CfnTriggerProps</a></code> | Resource props. |
 
@@ -38167,6 +46932,16 @@ AWS resource type.
 
 ---
 
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnTrigger.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
 ##### `attrId`<sup>Required</sup> <a name="attrId" id="awscdk-resources-mongodbatlas.CfnTrigger.property.attrId"></a>
 
 ```typescript
@@ -38260,6 +47035,7 @@ resource properties.
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
@@ -38268,12 +47044,15 @@ resource properties.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources this resource depends on. |
-| <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.obtainResourceDependencies">obtainResourceDependencies</a></code> | Get a shallow copy of dependencies between this resource and other resources in the same stack. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
 
 ---
@@ -38285,6 +47064,25 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
 
 ##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.overrideLogicalId"></a>
 
@@ -38318,7 +47116,7 @@ The path of the value to delete.
 
 ---
 
-##### `addDependency` <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.addDependency"></a>
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.addDependency"></a>
 
 ```typescript
 public addDependency(target: CfnResource): void
@@ -38326,8 +47124,9 @@ public addDependency(target: CfnResource): void
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
 
-This can be used for resources across stacks (or nested stack) boundaries
-and the dependency will automatically be transferred to the relevant scope.
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.addDependency.parameter.target"></a>
 
@@ -38342,6 +47141,13 @@ public addDependsOn(target: CfnResource): void
 ```
 
 Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.addDependsOn.parameter.target"></a>
 
@@ -38492,6 +47298,52 @@ The value.
 
 ---
 
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.applyRemovalPolicy"></a>
 
 ```typescript
@@ -38522,6 +47374,18 @@ can be found in the following link:
 ###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.applyRemovalPolicy.parameter.options"></a>
 
 - *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
 
 ---
 
@@ -38580,20 +47444,13 @@ node metadata ends up in the Cloud Assembly.)
 public obtainDependencies(): (Stack | CfnResource)[]
 ```
 
-Retrieves an array of resources this resource depends on.
+Retrieves an array of resources and stacks this resource depends on.
 
-This assembles dependencies on resources across stacks (including nested stacks)
-automatically.
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
 
-##### `obtainResourceDependencies` <a name="obtainResourceDependencies" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.obtainResourceDependencies"></a>
-
-```typescript
-public obtainResourceDependencies(): CfnResource[]
-```
-
-Get a shallow copy of dependencies between this resource and other resources in the same stack.
-
-##### `removeDependency` <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.removeDependency"></a>
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.removeDependency"></a>
 
 ```typescript
 public removeDependency(target: CfnResource): void
@@ -38605,6 +47462,23 @@ This can be used for resources across stacks (including nested stacks)
 and the dependency will automatically be removed from the relevant scope.
 
 ###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.removeResourceDependency.parameter.target"></a>
 
 - *Type:* aws-cdk-lib.CfnResource
 
@@ -38644,7 +47518,7 @@ The new dependency to add.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.isConstruct"></a>
 
 ```typescript
 import { CfnX509AuthenticationDatabaseUser } from 'awscdk-resources-mongodbatlas'
@@ -38653,6 +47527,20 @@ CfnX509AuthenticationDatabaseUser.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.isConstruct.parameter.x"></a>
 
@@ -38708,6 +47596,7 @@ Check whether the given object is a CfnResource.
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.property.attrMonthsUntilExpiration">attrMonthsUntilExpiration</a></code> | <code>number</code> | Attribute `MongoDB::Atlas::X509AuthenticationDatabaseUser.MonthsUntilExpiration`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.property.attrTotalCount">attrTotalCount</a></code> | <code>number</code> | Attribute `MongoDB::Atlas::X509AuthenticationDatabaseUser.TotalCount`. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUserProps">CfnX509AuthenticationDatabaseUserProps</a></code> | Resource props. |
@@ -38803,6 +47692,16 @@ public readonly cfnResourceType: string;
 - *Type:* string
 
 AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
 
 ---
 
@@ -38903,6 +47802,7 @@ new DatadogIntegration(scope: Construct, id: string, props: DatadogIntegrationPr
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.DatadogIntegration.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.DatadogIntegration.with">with</a></code> | Applies one or more mixins to this construct. |
 
 ---
 
@@ -38914,6 +47814,27 @@ public toString(): string
 
 Returns a string representation of this construct.
 
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.DatadogIntegration.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.DatadogIntegration.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+The mixins to apply.
+
+---
+
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
 
 | **Name** | **Description** |
@@ -38922,7 +47843,7 @@ Returns a string representation of this construct.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.DatadogIntegration.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.DatadogIntegration.isConstruct"></a>
 
 ```typescript
 import { DatadogIntegration } from 'awscdk-resources-mongodbatlas'
@@ -38931,6 +47852,20 @@ DatadogIntegration.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.DatadogIntegration.isConstruct.parameter.x"></a>
 
@@ -39013,6 +47948,7 @@ new MicrosoftTeamsIntegration(scope: Construct, id: string, props: MicrosoftTeam
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.MicrosoftTeamsIntegration.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.MicrosoftTeamsIntegration.with">with</a></code> | Applies one or more mixins to this construct. |
 
 ---
 
@@ -39024,6 +47960,27 @@ public toString(): string
 
 Returns a string representation of this construct.
 
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.MicrosoftTeamsIntegration.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.MicrosoftTeamsIntegration.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+The mixins to apply.
+
+---
+
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
 
 | **Name** | **Description** |
@@ -39032,7 +47989,7 @@ Returns a string representation of this construct.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.MicrosoftTeamsIntegration.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.MicrosoftTeamsIntegration.isConstruct"></a>
 
 ```typescript
 import { MicrosoftTeamsIntegration } from 'awscdk-resources-mongodbatlas'
@@ -39041,6 +47998,20 @@ MicrosoftTeamsIntegration.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.MicrosoftTeamsIntegration.isConstruct.parameter.x"></a>
 
@@ -39127,6 +48098,7 @@ new MongoAtlasBootstrap(scope: Construct, id: string, props?: MongoAtlasBootstra
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.MongoAtlasBootstrap.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.MongoAtlasBootstrap.with">with</a></code> | Applies one or more mixins to this construct. |
 
 ---
 
@@ -39138,6 +48110,27 @@ public toString(): string
 
 Returns a string representation of this construct.
 
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.MongoAtlasBootstrap.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.MongoAtlasBootstrap.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+The mixins to apply.
+
+---
+
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
 
 | **Name** | **Description** |
@@ -39146,7 +48139,7 @@ Returns a string representation of this construct.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.MongoAtlasBootstrap.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.MongoAtlasBootstrap.isConstruct"></a>
 
 ```typescript
 import { MongoAtlasBootstrap } from 'awscdk-resources-mongodbatlas'
@@ -39155,6 +48148,20 @@ MongoAtlasBootstrap.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.MongoAtlasBootstrap.isConstruct.parameter.x"></a>
 
@@ -39237,6 +48244,7 @@ new MongoSecretProfile(scope: Construct, id: string, profileName: string)
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.MongoSecretProfile.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.MongoSecretProfile.with">with</a></code> | Applies one or more mixins to this construct. |
 
 ---
 
@@ -39248,6 +48256,27 @@ public toString(): string
 
 Returns a string representation of this construct.
 
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.MongoSecretProfile.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.MongoSecretProfile.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+The mixins to apply.
+
+---
+
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
 
 | **Name** | **Description** |
@@ -39256,7 +48285,7 @@ Returns a string representation of this construct.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.MongoSecretProfile.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.MongoSecretProfile.isConstruct"></a>
 
 ```typescript
 import { MongoSecretProfile } from 'awscdk-resources-mongodbatlas'
@@ -39265,6 +48294,20 @@ MongoSecretProfile.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.MongoSecretProfile.isConstruct.parameter.x"></a>
 
@@ -39336,6 +48379,7 @@ new PagerDutyIntegration(scope: Construct, id: string, props: PagerDutyIntegrati
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#awscdk-resources-mongodbatlas.PagerDutyIntegration.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.PagerDutyIntegration.with">with</a></code> | Applies one or more mixins to this construct. |
 
 ---
 
@@ -39347,6 +48391,27 @@ public toString(): string
 
 Returns a string representation of this construct.
 
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.PagerDutyIntegration.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.PagerDutyIntegration.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+The mixins to apply.
+
+---
+
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
 
 | **Name** | **Description** |
@@ -39355,7 +48420,7 @@ Returns a string representation of this construct.
 
 ---
 
-##### ~~`isConstruct`~~ <a name="isConstruct" id="awscdk-resources-mongodbatlas.PagerDutyIntegration.isConstruct"></a>
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.PagerDutyIntegration.isConstruct"></a>
 
 ```typescript
 import { PagerDutyIntegration } from 'awscdk-resources-mongodbatlas'
@@ -39364,6 +48429,20 @@ PagerDutyIntegration.isConstruct(x: any)
 ```
 
 Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
 
 ###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.PagerDutyIntegration.isConstruct.parameter.x"></a>
 
@@ -43084,6 +52163,164 @@ Number of documents returned in this response.
 
 ---
 
+### CfnCloudProviderAccessAuthorizationProps <a name="CfnCloudProviderAccessAuthorizationProps" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps"></a>
+
+Authorizes an AWS IAM role against a Cloud Provider Access role registration so Atlas can assume it.
+
+Use MongoDB::Atlas::CloudProviderAccessSetup to register the role first, then use this resource to authorize it. Deleting this resource removes the whole Cloud Provider Access role registration, not only the authorization.
+
+#### Initializer <a name="Initializer" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps.Initializer"></a>
+
+```typescript
+import { CfnCloudProviderAccessAuthorizationProps } from 'awscdk-resources-mongodbatlas'
+
+const cfnCloudProviderAccessAuthorizationProps: CfnCloudProviderAccessAuthorizationProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps.property.iamAssumedRoleArn">iamAssumedRoleArn</a></code> | <code>string</code> | Amazon Resource Name (ARN) that identifies the AWS IAM role that MongoDB Cloud assumes when it accesses resources in your AWS account. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps.property.projectId">projectId</a></code> | <code>string</code> | Unique 24-hexadecimal digit string that identifies your project. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps.property.roleId">roleId</a></code> | <code>string</code> | Unique 24-hexadecimal digit string that identifies the Cloud Provider Access role registration to authorize. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps.property.featureUsages">featureUsages</a></code> | <code><a href="#awscdk-resources-mongodbatlas.FeatureUsage">FeatureUsage</a>[]</code> | Atlas features that use the role. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps.property.profile">profile</a></code> | <code>string</code> | The profile is defined in AWS Secret manager. |
+
+---
+
+##### `iamAssumedRoleArn`<sup>Required</sup> <a name="iamAssumedRoleArn" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps.property.iamAssumedRoleArn"></a>
+
+```typescript
+public readonly iamAssumedRoleArn: string;
+```
+
+- *Type:* string
+
+Amazon Resource Name (ARN) that identifies the AWS IAM role that MongoDB Cloud assumes when it accesses resources in your AWS account.
+
+Changing this value re-authorizes the same Cloud Provider Access role in place.
+
+---
+
+##### `projectId`<sup>Required</sup> <a name="projectId" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps.property.projectId"></a>
+
+```typescript
+public readonly projectId: string;
+```
+
+- *Type:* string
+
+Unique 24-hexadecimal digit string that identifies your project.
+
+---
+
+##### `roleId`<sup>Required</sup> <a name="roleId" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps.property.roleId"></a>
+
+```typescript
+public readonly roleId: string;
+```
+
+- *Type:* string
+
+Unique 24-hexadecimal digit string that identifies the Cloud Provider Access role registration to authorize.
+
+This is the RoleId returned by MongoDB::Atlas::CloudProviderAccessSetup.
+
+---
+
+##### `featureUsages`<sup>Optional</sup> <a name="featureUsages" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps.property.featureUsages"></a>
+
+```typescript
+public readonly featureUsages: FeatureUsage[];
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.FeatureUsage">FeatureUsage</a>[]
+
+Atlas features that use the role.
+
+The role cannot be deleted while a feature still uses it.
+
+---
+
+##### `profile`<sup>Optional</sup> <a name="profile" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorizationProps.property.profile"></a>
+
+```typescript
+public readonly profile: string;
+```
+
+- *Type:* string
+
+The profile is defined in AWS Secret manager.
+
+See [Secret Manager Profile setup](../../../examples/profile-secret.yaml).
+
+---
+
+### CfnCloudProviderAccessSetupProps <a name="CfnCloudProviderAccessSetupProps" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetupProps"></a>
+
+Registers the Atlas side of the AWS Cloud Provider Access trust handshake.
+
+It returns the Atlas principal ARN and the per-registration external ID for the customer's AWS::IAM::Role trust policy, and the role id for MongoDB::Atlas::CloudProviderAccessAuthorization and MongoDB::Atlas::EncryptionAtRest.
+
+#### Initializer <a name="Initializer" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetupProps.Initializer"></a>
+
+```typescript
+import { CfnCloudProviderAccessSetupProps } from 'awscdk-resources-mongodbatlas'
+
+const cfnCloudProviderAccessSetupProps: CfnCloudProviderAccessSetupProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetupProps.property.projectId">projectId</a></code> | <code>string</code> | Unique 24-hexadecimal digit string that identifies your project. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetupProps.property.featureUsages">featureUsages</a></code> | <code><a href="#awscdk-resources-mongodbatlas.FeatureUsage">FeatureUsage</a>[]</code> | Atlas features that use the role. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetupProps.property.profile">profile</a></code> | <code>string</code> | The profile is defined in AWS Secret manager. |
+
+---
+
+##### `projectId`<sup>Required</sup> <a name="projectId" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetupProps.property.projectId"></a>
+
+```typescript
+public readonly projectId: string;
+```
+
+- *Type:* string
+
+Unique 24-hexadecimal digit string that identifies your project.
+
+---
+
+##### `featureUsages`<sup>Optional</sup> <a name="featureUsages" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetupProps.property.featureUsages"></a>
+
+```typescript
+public readonly featureUsages: FeatureUsage[];
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.FeatureUsage">FeatureUsage</a>[]
+
+Atlas features that use the role.
+
+The role cannot be deleted while a feature still uses it.
+
+---
+
+##### `profile`<sup>Optional</sup> <a name="profile" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetupProps.property.profile"></a>
+
+```typescript
+public readonly profile: string;
+```
+
+- *Type:* string
+
+The profile is defined in AWS Secret manager.
+
+See [Secret Manager Profile setup](../../../examples/profile-secret.yaml).
+
+---
+
 ### CfnClusterOutageSimulationProps <a name="CfnClusterOutageSimulationProps" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulationProps"></a>
 
 An example resource schema demonstrating some basic constructs and validation rules.
@@ -43194,6 +52431,7 @@ const cfnClusterProps: CfnClusterProps = { ... }
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterProps.property.profile">profile</a></code> | <code>string</code> | Profile used to provide credentials information, (a secret with the cfn/atlas/profile/{Profile}, is required), if not provided default is used. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterProps.property.replicationSpecs">replicationSpecs</a></code> | <code><a href="#awscdk-resources-mongodbatlas.AdvancedReplicationSpec">AdvancedReplicationSpec</a>[]</code> | List of settings that configure your cluster regions. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterProps.property.rootCertType">rootCertType</a></code> | <code>string</code> | Root Certificate Authority that MongoDB Cloud cluster uses. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnClusterProps.property.skipWaitForIdle">skipWaitForIdle</a></code> | <code>boolean</code> | Flag that indicates whether the operation skips waiting for the cluster to reach IDLE before reporting success. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterProps.property.tags">tags</a></code> | <code><a href="#awscdk-resources-mongodbatlas.Tag">Tag</a>[]</code> | List of settings that configure your cluster regions. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterProps.property.terminationProtectionEnabled">terminationProtectionEnabled</a></code> | <code>boolean</code> | Flag that indicates whether termination protection is enabled on the cluster. |
 | <code><a href="#awscdk-resources-mongodbatlas.CfnClusterProps.property.versionReleaseSystem">versionReleaseSystem</a></code> | <code>string</code> | Method by which the cluster maintains the MongoDB versions. |
@@ -43417,6 +52655,20 @@ public readonly rootCertType: string;
 Root Certificate Authority that MongoDB Cloud cluster uses.
 
 MongoDB Cloud supports Internet Security Research Group.
+
+---
+
+##### `skipWaitForIdle`<sup>Optional</sup> <a name="skipWaitForIdle" id="awscdk-resources-mongodbatlas.CfnClusterProps.property.skipWaitForIdle"></a>
+
+```typescript
+public readonly skipWaitForIdle: boolean;
+```
+
+- *Type:* boolean
+
+Flag that indicates whether the operation skips waiting for the cluster to reach IDLE before reporting success.
+
+When true, the operation reports success as soon as Atlas accepts the request, while the cluster is still converging. Set this only if your stack exceeds the CloudFormation operation timeout. Atlas failures after the operation reports success are not reported back to CloudFormation.
 
 ---
 
@@ -51216,6 +60468,98 @@ Value can be daily, weekly, monthly or yearly.
 
 ---
 
+### FeatureId <a name="FeatureId" id="awscdk-resources-mongodbatlas.FeatureId"></a>
+
+Identifying characteristics of the feature that uses the role, when Atlas returns them, for example the S3 bucket name for a push-based log export.
+
+Not set for features that Atlas does not identify, for example ENCRYPTION_AT_REST.
+
+#### Initializer <a name="Initializer" id="awscdk-resources-mongodbatlas.FeatureId.Initializer"></a>
+
+```typescript
+import { FeatureId } from 'awscdk-resources-mongodbatlas'
+
+const featureId: FeatureId = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.FeatureId.property.bucketName">bucketName</a></code> | <code>string</code> | Name of the AWS S3 bucket that the push-based log export writes to. |
+| <code><a href="#awscdk-resources-mongodbatlas.FeatureId.property.projectId">projectId</a></code> | <code>string</code> | Unique 24-hexadecimal digit string that identifies the project. |
+
+---
+
+##### `bucketName`<sup>Optional</sup> <a name="bucketName" id="awscdk-resources-mongodbatlas.FeatureId.property.bucketName"></a>
+
+```typescript
+public readonly bucketName: string;
+```
+
+- *Type:* string
+
+Name of the AWS S3 bucket that the push-based log export writes to.
+
+---
+
+##### `projectId`<sup>Optional</sup> <a name="projectId" id="awscdk-resources-mongodbatlas.FeatureId.property.projectId"></a>
+
+```typescript
+public readonly projectId: string;
+```
+
+- *Type:* string
+
+Unique 24-hexadecimal digit string that identifies the project.
+
+---
+
+### FeatureUsage <a name="FeatureUsage" id="awscdk-resources-mongodbatlas.FeatureUsage"></a>
+
+One Atlas feature that uses the Cloud Provider Access role.
+
+A role that a feature still uses cannot be deleted.
+
+#### Initializer <a name="Initializer" id="awscdk-resources-mongodbatlas.FeatureUsage.Initializer"></a>
+
+```typescript
+import { FeatureUsage } from 'awscdk-resources-mongodbatlas'
+
+const featureUsage: FeatureUsage = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.FeatureUsage.property.featureId">featureId</a></code> | <code><a href="#awscdk-resources-mongodbatlas.FeatureId">FeatureId</a></code> | *No description.* |
+| <code><a href="#awscdk-resources-mongodbatlas.FeatureUsage.property.featureType">featureType</a></code> | <code>string</code> | Human-readable label that describes the Atlas feature that uses the role, for example ENCRYPTION_AT_REST. |
+
+---
+
+##### `featureId`<sup>Optional</sup> <a name="featureId" id="awscdk-resources-mongodbatlas.FeatureUsage.property.featureId"></a>
+
+```typescript
+public readonly featureId: FeatureId;
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.FeatureId">FeatureId</a>
+
+---
+
+##### `featureType`<sup>Optional</sup> <a name="featureType" id="awscdk-resources-mongodbatlas.FeatureUsage.property.featureType"></a>
+
+```typescript
+public readonly featureType: string;
+```
+
+- *Type:* string
+
+Human-readable label that describes the Atlas feature that uses the role, for example ENCRYPTION_AT_REST.
+
+---
+
 ### Filter <a name="Filter" id="awscdk-resources-mongodbatlas.Filter"></a>
 
 #### Initializer <a name="Initializer" id="awscdk-resources-mongodbatlas.Filter.Initializer"></a>
@@ -52872,7 +62216,7 @@ public readonly minimumEnabledTlsProtocol: string;
 
 Minimum Transport Layer Security (TLS) version that the cluster accepts for incoming connections.
 
-Clusters using TLS 1.0 or 1.1 should consider setting TLS 1.2 as the minimum TLS protocol version.
+Valid values are TLS1_2 and TLS1_3.
 
 ---
 
