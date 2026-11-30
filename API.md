@@ -125,6 +125,8 @@ Our support will prioritise issues that contain all the required information tha
 
 ### AtlasBasic <a name="AtlasBasic" id="awscdk-resources-mongodbatlas.AtlasBasic"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.AtlasBasic.Initializer"></a>
 
 ```typescript
@@ -303,6 +305,8 @@ public readonly mProject: CfnProject;
 
 
 ### AtlasBasicPrivateEndpoint <a name="AtlasBasicPrivateEndpoint" id="awscdk-resources-mongodbatlas.AtlasBasicPrivateEndpoint"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.AtlasBasicPrivateEndpoint.Initializer"></a>
 
@@ -483,6 +487,8 @@ public readonly privateEndpointService: CfnPrivateEndpointService;
 
 ### AtlasEncryptionAtRest <a name="AtlasEncryptionAtRest" id="awscdk-resources-mongodbatlas.AtlasEncryptionAtRest"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.AtlasEncryptionAtRest.Initializer"></a>
 
 ```typescript
@@ -628,6 +634,8 @@ public readonly cfnEncryptionAtRest: CfnEncryptionAtRest;
 
 
 ### AtlasEncryptionAtRestExpress <a name="AtlasEncryptionAtRestExpress" id="awscdk-resources-mongodbatlas.AtlasEncryptionAtRestExpress"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.AtlasEncryptionAtRestExpress.Initializer"></a>
 
@@ -807,6 +815,8 @@ public readonly databaseUser: CfnDatabaseUser;
 
 
 ### CfnAccessListApiKey <a name="CfnAccessListApiKey" id="awscdk-resources-mongodbatlas.CfnAccessListApiKey"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::AccessListAPIKey`.
 
@@ -1569,6 +1579,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnAlertConfiguration <a name="CfnAlertConfiguration" id="awscdk-resources-mongodbatlas.CfnAlertConfiguration"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::AlertConfiguration`.
 
@@ -2371,6 +2383,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnApiKey <a name="CfnApiKey" id="awscdk-resources-mongodbatlas.CfnApiKey"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::APIKey`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnApiKey.Initializer"></a>
@@ -3158,6 +3172,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnAuditing <a name="CfnAuditing" id="awscdk-resources-mongodbatlas.CfnAuditing"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::Auditing`.
 
@@ -3947,6 +3963,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnBackupCompliancePolicy <a name="CfnBackupCompliancePolicy" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::BackupCompliancePolicy`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnBackupCompliancePolicy.Initializer"></a>
@@ -4734,6 +4752,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnCloudBackUpRestoreJobs <a name="CfnCloudBackUpRestoreJobs" id="awscdk-resources-mongodbatlas.CfnCloudBackUpRestoreJobs"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::CloudBackUpRestoreJobs`.
 
@@ -5588,6 +5608,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnCloudBackupSchedule <a name="CfnCloudBackupSchedule" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::CloudBackupSchedule`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnCloudBackupSchedule.Initializer"></a>
@@ -6362,6 +6384,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnCloudBackupSnapshot <a name="CfnCloudBackupSnapshot" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshot"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::CloudBackupSnapshot`.
 
@@ -7268,6 +7292,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnCloudBackupSnapshotExportBucket <a name="CfnCloudBackupSnapshotExportBucket" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::CloudBackupSnapshotExportBucket`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnCloudBackupSnapshotExportBucket.Initializer"></a>
@@ -8030,6 +8056,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnCloudProviderAccessAuthorization <a name="CfnCloudProviderAccessAuthorization" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::CloudProviderAccessAuthorization`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessAuthorization.Initializer"></a>
@@ -8791,6 +8819,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnCloudProviderAccessSetup <a name="CfnCloudProviderAccessSetup" id="awscdk-resources-mongodbatlas.CfnCloudProviderAccessSetup"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::CloudProviderAccessSetup`.
 
@@ -9593,6 +9623,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnCluster <a name="CfnCluster" id="awscdk-resources-mongodbatlas.CfnCluster"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::Cluster`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnCluster.Initializer"></a>
@@ -10394,6 +10426,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnClusterOutageSimulation <a name="CfnClusterOutageSimulation" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::ClusterOutageSimulation`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnClusterOutageSimulation.Initializer"></a>
@@ -11182,6 +11216,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnCustomDbRole <a name="CfnCustomDbRole" id="awscdk-resources-mongodbatlas.CfnCustomDbRole"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::CustomDBRole`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnCustomDbRole.Initializer"></a>
@@ -11931,6 +11967,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnCustomDnsConfigurationClusterAws <a name="CfnCustomDnsConfigurationClusterAws" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::CustomDnsConfigurationClusterAws`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnCustomDnsConfigurationClusterAws.Initializer"></a>
@@ -12679,6 +12717,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnDatabaseUser <a name="CfnDatabaseUser" id="awscdk-resources-mongodbatlas.CfnDatabaseUser"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::DatabaseUser`.
 
@@ -13442,6 +13482,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnEncryptionAtRest <a name="CfnEncryptionAtRest" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::EncryptionAtRest`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnEncryptionAtRest.Initializer"></a>
@@ -14203,6 +14245,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnFederatedDatabaseInstance <a name="CfnFederatedDatabaseInstance" id="awscdk-resources-mongodbatlas.CfnFederatedDatabaseInstance"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::FederatedDatabaseInstance`.
 
@@ -14978,6 +15022,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnFederatedQueryLimit <a name="CfnFederatedQueryLimit" id="awscdk-resources-mongodbatlas.CfnFederatedQueryLimit"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::FederatedQueryLimit`.
 
@@ -15780,6 +15826,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnFederatedSettingsIdentityProvider <a name="CfnFederatedSettingsIdentityProvider" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::FederatedSettingsIdentityProvider`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsIdentityProvider.Initializer"></a>
@@ -16555,6 +16603,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnFederatedSettingsOrgRoleMapping <a name="CfnFederatedSettingsOrgRoleMapping" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::FederatedSettingsOrgRoleMapping`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnFederatedSettingsOrgRoleMapping.Initializer"></a>
@@ -17316,6 +17366,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnFlexCluster <a name="CfnFlexCluster" id="awscdk-resources-mongodbatlas.CfnFlexCluster"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::FlexCluster`.
 
@@ -18144,6 +18196,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnGlobalClusterConfig <a name="CfnGlobalClusterConfig" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::GlobalClusterConfig`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnGlobalClusterConfig.Initializer"></a>
@@ -18906,6 +18960,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnLdapConfiguration <a name="CfnLdapConfiguration" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::LDAPConfiguration`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnLdapConfiguration.Initializer"></a>
@@ -19654,6 +19710,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnLdapVerify <a name="CfnLdapVerify" id="awscdk-resources-mongodbatlas.CfnLdapVerify"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::LDAPVerify`.
 
@@ -20430,6 +20488,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnLogIntegration <a name="CfnLogIntegration" id="awscdk-resources-mongodbatlas.CfnLogIntegration"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::LogIntegration`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnLogIntegration.Initializer"></a>
@@ -21191,6 +21251,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnMaintenanceWindow <a name="CfnMaintenanceWindow" id="awscdk-resources-mongodbatlas.CfnMaintenanceWindow"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::MaintenanceWindow`.
 
@@ -21980,6 +22042,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnMongoDbEmployeeAccessGrant <a name="CfnMongoDbEmployeeAccessGrant" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::MongoDbEmployeeAccessGrant`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant.Initializer"></a>
@@ -22728,6 +22792,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnNetworkContainer <a name="CfnNetworkContainer" id="awscdk-resources-mongodbatlas.CfnNetworkContainer"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::NetworkContainer`.
 
@@ -23490,6 +23556,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnNetworkPeering <a name="CfnNetworkPeering" id="awscdk-resources-mongodbatlas.CfnNetworkPeering"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::NetworkPeering`.
 
@@ -24292,6 +24360,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnOnlineArchive <a name="CfnOnlineArchive" id="awscdk-resources-mongodbatlas.CfnOnlineArchive"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::OnlineArchive`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnOnlineArchive.Initializer"></a>
@@ -25080,6 +25150,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnOrganization <a name="CfnOrganization" id="awscdk-resources-mongodbatlas.CfnOrganization"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::Organization`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnOrganization.Initializer"></a>
@@ -25841,6 +25913,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnOrgInvitation <a name="CfnOrgInvitation" id="awscdk-resources-mongodbatlas.CfnOrgInvitation"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::OrgInvitation`.
 
@@ -26643,6 +26717,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnPrivateEndpoint <a name="CfnPrivateEndpoint" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::PrivateEndpoint`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnPrivateEndpoint.Initializer"></a>
@@ -27417,6 +27493,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnPrivateEndpointAws <a name="CfnPrivateEndpointAws" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointAws"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::PrivateEndpointAWS`.
 
@@ -28219,6 +28297,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnPrivateEndPointRegionalMode <a name="CfnPrivateEndPointRegionalMode" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::PrivateEndPointRegionalMode`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnPrivateEndPointRegionalMode.Initializer"></a>
@@ -28967,6 +29047,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnPrivateEndpointService <a name="CfnPrivateEndpointService" id="awscdk-resources-mongodbatlas.CfnPrivateEndpointService"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::PrivateEndpointService`.
 
@@ -29782,6 +29864,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnPrivatelinkEndpointServiceDataFederationOnlineArchive <a name="CfnPrivatelinkEndpointServiceDataFederationOnlineArchive" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::PrivatelinkEndpointServiceDataFederationOnlineArchive`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnPrivatelinkEndpointServiceDataFederationOnlineArchive.Initializer"></a>
@@ -30530,6 +30614,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnProject <a name="CfnProject" id="awscdk-resources-mongodbatlas.CfnProject"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::Project`.
 
@@ -31318,6 +31404,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnProjectInvitation <a name="CfnProjectInvitation" id="awscdk-resources-mongodbatlas.CfnProjectInvitation"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::ProjectInvitation`.
 
@@ -32120,6 +32208,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnProjectIpAccessList <a name="CfnProjectIpAccessList" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::ProjectIpAccessList`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnProjectIpAccessList.Initializer"></a>
@@ -32881,6 +32971,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnProjectServiceAccount <a name="CfnProjectServiceAccount" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccount"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::ProjectServiceAccount`.
 
@@ -33656,6 +33748,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnProjectServiceAccountAccessListEntry <a name="CfnProjectServiceAccountAccessListEntry" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountAccessListEntry"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::ProjectServiceAccountAccessListEntry`.
 
@@ -34457,6 +34551,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnProjectServiceAccountSecret <a name="CfnProjectServiceAccountSecret" id="awscdk-resources-mongodbatlas.CfnProjectServiceAccountSecret"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::ProjectServiceAccountSecret`.
 
@@ -35285,6 +35381,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnResourcePolicy <a name="CfnResourcePolicy" id="awscdk-resources-mongodbatlas.CfnResourcePolicy"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::ResourcePolicy`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnResourcePolicy.Initializer"></a>
@@ -36086,6 +36184,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnSearchDeployment <a name="CfnSearchDeployment" id="awscdk-resources-mongodbatlas.CfnSearchDeployment"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::SearchDeployment`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnSearchDeployment.Initializer"></a>
@@ -36874,6 +36974,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnSearchIndex <a name="CfnSearchIndex" id="awscdk-resources-mongodbatlas.CfnSearchIndex"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::SearchIndex`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnSearchIndex.Initializer"></a>
@@ -37649,6 +37751,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnServiceAccount <a name="CfnServiceAccount" id="awscdk-resources-mongodbatlas.CfnServiceAccount"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::ServiceAccount`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnServiceAccount.Initializer"></a>
@@ -38423,6 +38527,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnServiceAccountAccessListEntry <a name="CfnServiceAccountAccessListEntry" id="awscdk-resources-mongodbatlas.CfnServiceAccountAccessListEntry"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::ServiceAccountAccessListEntry`.
 
@@ -39225,6 +39331,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnServiceAccountProjectAssignment <a name="CfnServiceAccountProjectAssignment" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::ServiceAccountProjectAssignment`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnServiceAccountProjectAssignment.Initializer"></a>
@@ -39973,6 +40081,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnServiceAccountSecret <a name="CfnServiceAccountSecret" id="awscdk-resources-mongodbatlas.CfnServiceAccountSecret"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::ServiceAccountSecret`.
 
@@ -40801,6 +40911,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnStreamConnection <a name="CfnStreamConnection" id="awscdk-resources-mongodbatlas.CfnStreamConnection"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::StreamConnection`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnStreamConnection.Initializer"></a>
@@ -41549,6 +41661,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnStreamInstance <a name="CfnStreamInstance" id="awscdk-resources-mongodbatlas.CfnStreamInstance"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::StreamInstance`.
 
@@ -42324,6 +42438,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnStreamPrivatelinkEndpoint <a name="CfnStreamPrivatelinkEndpoint" id="awscdk-resources-mongodbatlas.CfnStreamPrivatelinkEndpoint"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::StreamPrivatelinkEndpoint`.
 
@@ -43152,6 +43268,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnStreamProcessor <a name="CfnStreamProcessor" id="awscdk-resources-mongodbatlas.CfnStreamProcessor"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::StreamProcessor`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnStreamProcessor.Initializer"></a>
@@ -43940,6 +44058,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnStreamWorkspace <a name="CfnStreamWorkspace" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::StreamWorkspace`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnStreamWorkspace.Initializer"></a>
@@ -44715,6 +44835,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnTeams <a name="CfnTeams" id="awscdk-resources-mongodbatlas.CfnTeams"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::Teams`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnTeams.Initializer"></a>
@@ -45477,6 +45599,8 @@ The CloudFormation resource type name for this resource class.
 
 ### CfnThirdPartyIntegration <a name="CfnThirdPartyIntegration" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A CloudFormation `MongoDB::Atlas::ThirdPartyIntegration`.
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnThirdPartyIntegration.Initializer"></a>
@@ -46225,6 +46349,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnTrigger <a name="CfnTrigger" id="awscdk-resources-mongodbatlas.CfnTrigger"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::Trigger`.
 
@@ -46987,6 +47113,8 @@ The CloudFormation resource type name for this resource class.
 ---
 
 ### CfnX509AuthenticationDatabaseUser <a name="CfnX509AuthenticationDatabaseUser" id="awscdk-resources-mongodbatlas.CfnX509AuthenticationDatabaseUser"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 A CloudFormation `MongoDB::Atlas::X509AuthenticationDatabaseUser`.
 
@@ -47763,6 +47891,8 @@ The CloudFormation resource type name for this resource class.
 
 ### DatadogIntegration <a name="DatadogIntegration" id="awscdk-resources-mongodbatlas.DatadogIntegration"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.DatadogIntegration.Initializer"></a>
 
 ```typescript
@@ -47909,6 +48039,8 @@ public readonly cfnThirdPartyIntegration: CfnThirdPartyIntegration;
 
 ### MicrosoftTeamsIntegration <a name="MicrosoftTeamsIntegration" id="awscdk-resources-mongodbatlas.MicrosoftTeamsIntegration"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.MicrosoftTeamsIntegration.Initializer"></a>
 
 ```typescript
@@ -48054,6 +48186,8 @@ public readonly cfnThirdPartyIntegration: CfnThirdPartyIntegration;
 
 
 ### MongoAtlasBootstrap <a name="MongoAtlasBootstrap" id="awscdk-resources-mongodbatlas.MongoAtlasBootstrap"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 Generate the CFN extension execution role.
 
@@ -48205,6 +48339,8 @@ public readonly role: IRole;
 
 ### MongoSecretProfile <a name="MongoSecretProfile" id="awscdk-resources-mongodbatlas.MongoSecretProfile"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.MongoSecretProfile.Initializer"></a>
 
 ```typescript
@@ -48339,6 +48475,8 @@ The tree node.
 
 
 ### PagerDutyIntegration <a name="PagerDutyIntegration" id="awscdk-resources-mongodbatlas.PagerDutyIntegration"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
 
 #### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.PagerDutyIntegration.Initializer"></a>
 
