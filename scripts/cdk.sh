@@ -42,13 +42,13 @@ resourceNoDashes=${resource//-/}
 mainFileRoot="mongodb-atlas-${resourceNoDashes}"
 temp_dir=$(mktemp -d)
 trap 'rm -rf "$temp_dir"' EXIT # temp dir cleanup when script exits
-resourceHttp="https://raw.githubusercontent.com/mongodb/mongodbatlas-cloudformation-resources/master/cfn-resources/${resource}/${mainFileRoot}.json" 
+resourceHttp="https://raw.githubusercontent.com/mongodb/mongodbatlas-cloudformation-resources/master/cfn-resources/${resource}/${mainFileRoot}.json"
 resourceTemp="${temp_dir}/${mainFileRoot}.json"
 
 echo "Generating L1 CDK resource: ${resource}, resourceNoDashes: ${resourceNoDashes}, resourceHttp: ${resourceHttp}"
 curl  -sSfL -o "${resourceTemp}" "${resourceHttp}"
 resourceType=$(jq -r '.typeName' "${resourceTemp}")
-cdk-import cfn -l typescript -s "${resourceTemp}" -o "src/l1-resources/${resource}" "${resourceType}"
+npx cdk-import cfn -l typescript -s "${resourceTemp}" -o "src/l1-resources/${resource}" "${resourceType}"
 
 # Rename resource file to index.ts file
 dest="src/l1-resources/${resource}/index.ts"
@@ -62,6 +62,9 @@ sed -e 's/map(y => toJson_TagSet(y))/map(x => toJson_TagSet(x))/g' "${dest}" > "
 
 # Fix errors like `Definition for rule '@stylistic/max-len' was not found      @stylistic/max-len` until eslint 9 is supported by projen: https://github.com/projen/projen/issues/3240
 sed -e 's|@stylistic/max-len, ||g' -e 's|, @stylistic/quote-props||g' "${dest}" > "${dest}.tmp" && mv "${dest}.tmp" "${dest}"
+
+# Keep generated output stable with repository formatting conventions.
+npx prettier --write "${dest}"
 
 echo
 echo "L1 CDK resource generated succesfully: ${resource}, CFN type: ${resourceType}"
