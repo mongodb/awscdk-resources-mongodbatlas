@@ -22040,6 +22040,770 @@ The CloudFormation resource type name for this resource class.
 
 ---
 
+### CfnMetricIntegration <a name="CfnMetricIntegration" id="awscdk-resources-mongodbatlas.CfnMetricIntegration"></a>
+
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
+A CloudFormation `MongoDB::Atlas::MetricIntegration`.
+
+#### Initializers <a name="Initializers" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.Initializer"></a>
+
+```typescript
+import { CfnMetricIntegration } from 'awscdk-resources-mongodbatlas'
+
+new CfnMetricIntegration(scope: Construct, id: string, props: CfnMetricIntegrationProps)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.Initializer.parameter.scope">scope</a></code> | <code>constructs.Construct</code> | - scope in which this resource is defined. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.Initializer.parameter.id">id</a></code> | <code>string</code> | - scoped id of the resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.Initializer.parameter.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps">CfnMetricIntegrationProps</a></code> | - resource properties. |
+
+---
+
+##### `scope`<sup>Required</sup> <a name="scope" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.Initializer.parameter.scope"></a>
+
+- *Type:* constructs.Construct
+
+scope in which this resource is defined.
+
+---
+
+##### `id`<sup>Required</sup> <a name="id" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.Initializer.parameter.id"></a>
+
+- *Type:* string
+
+scoped id of the resource.
+
+---
+
+##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.Initializer.parameter.props"></a>
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps">CfnMetricIntegrationProps</a>
+
+resource properties.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.with">with</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.overrideLogicalId">overrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.addDeletionOverride">addDeletionOverride</a></code> | Syntactic sugar for `addOverride(path, undefined)`. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.addDependency">addDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.addDependsOn">addDependsOn</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.addMetadata">addMetadata</a></code> | Add a value to the CloudFormation Resource Metadata. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.addOverride">addOverride</a></code> | Adds an override to the synthesized CloudFormation resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.addPropertyDeletionOverride">addPropertyDeletionOverride</a></code> | Adds an override that deletes the value of a property from the resource definition. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.addPropertyOverride">addPropertyOverride</a></code> | Adds an override to a resource property. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.addResourceDependency">addResourceDependency</a></code> | Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Sets the cross-stack reference strength for this resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.applyRemovalPolicy">applyRemovalPolicy</a></code> | Sets the deletion policy of the resource based on the removal policy specified. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.cfnPropertyName">cfnPropertyName</a></code> | *No description.* |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.getAtt">getAtt</a></code> | Returns a token for an runtime attribute of this resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.getMetadata">getMetadata</a></code> | Retrieve a value value from the CloudFormation Resource Metadata. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.obtainDependencies">obtainDependencies</a></code> | Retrieves an array of resources and stacks this resource depends on. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.removeDependency">removeDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.removeResourceDependency">removeResourceDependency</a></code> | Indicates that this resource no longer depends on another resource. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.replaceDependency">replaceDependency</a></code> | Replaces one dependency with another. |
+
+---
+
+##### `toString` <a name="toString" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.toString"></a>
+
+```typescript
+public toString(): string
+```
+
+Returns a string representation of this construct.
+
+##### `with` <a name="with" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+---
+
+##### `overrideLogicalId` <a name="overrideLogicalId" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.overrideLogicalId"></a>
+
+```typescript
+public overrideLogicalId(newLogicalId: string): void
+```
+
+Overrides the auto-generated logical ID with a specific ID.
+
+###### `newLogicalId`<sup>Required</sup> <a name="newLogicalId" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.overrideLogicalId.parameter.newLogicalId"></a>
+
+- *Type:* string
+
+The new logical ID to use for this stack element.
+
+---
+
+##### `addDeletionOverride` <a name="addDeletionOverride" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addDeletionOverride"></a>
+
+```typescript
+public addDeletionOverride(path: string): void
+```
+
+Syntactic sugar for `addOverride(path, undefined)`.
+
+###### `path`<sup>Required</sup> <a name="path" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addDeletionOverride.parameter.path"></a>
+
+- *Type:* string
+
+The path of the value to delete.
+
+---
+
+##### ~~`addDependency`~~ <a name="addDependency" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addDependency"></a>
+
+```typescript
+public addDependency(target: CfnResource): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This method has been renamed to `addResourceDependency` to more clearly
+set it apart from `construct.node.addDependency`. See the documentation
+of that function for more details.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### ~~`addDependsOn`~~ <a name="addDependsOn" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addDependsOn"></a>
+
+```typescript
+public addDependsOn(target: CfnResource): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method has been renamed to `addResourceDependency`, which makes it
+more clear that this method operates at a different level from the
+construct-level `construct.node.addDependency()` mechanism.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addDependsOn.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `addMetadata` <a name="addMetadata" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addMetadata"></a>
+
+```typescript
+public addMetadata(key: string, value: any): void
+```
+
+Add a value to the CloudFormation Resource Metadata.
+
+> [https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/metadata-section-structure.html
+
+Note that this is a different set of metadata from CDK node metadata; this
+metadata ends up in the stack template under the resource, whereas CDK
+node metadata ends up in the Cloud Assembly.](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/metadata-section-structure.html
+
+Note that this is a different set of metadata from CDK node metadata; this
+metadata ends up in the stack template under the resource, whereas CDK
+node metadata ends up in the Cloud Assembly.)
+
+###### `key`<sup>Required</sup> <a name="key" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addMetadata.parameter.key"></a>
+
+- *Type:* string
+
+---
+
+###### `value`<sup>Required</sup> <a name="value" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addMetadata.parameter.value"></a>
+
+- *Type:* any
+
+---
+
+##### `addOverride` <a name="addOverride" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addOverride"></a>
+
+```typescript
+public addOverride(path: string, value: any): void
+```
+
+Adds an override to the synthesized CloudFormation resource.
+
+To add a
+property override, either use `addPropertyOverride` or prefix `path` with
+"Properties." (i.e. `Properties.TopicName`).
+
+If the override is nested, separate each nested level using a dot (.) in the path parameter.
+If there is an array as part of the nesting, specify the index in the path.
+
+To include a literal `.` in the property name, prefix with a `\`. In most
+programming languages you will need to write this as `"\\."` because the
+`\` itself will need to be escaped.
+
+For example,
+```typescript
+cfnResource.addOverride('Properties.GlobalSecondaryIndexes.0.Projection.NonKeyAttributes', ['myattribute']);
+cfnResource.addOverride('Properties.GlobalSecondaryIndexes.1.ProjectionType', 'INCLUDE');
+```
+would add the overrides
+```json
+"Properties": {
+  "GlobalSecondaryIndexes": [
+    {
+      "Projection": {
+        "NonKeyAttributes": [ "myattribute" ]
+        ...
+      }
+      ...
+    },
+    {
+      "ProjectionType": "INCLUDE"
+      ...
+    },
+  ]
+  ...
+}
+```
+
+The `value` argument to `addOverride` will not be processed or translated
+in any way. Pass raw JSON values in here with the correct capitalization
+for CloudFormation. If you pass CDK classes or structs, they will be
+rendered with lowercased key names, and CloudFormation will reject the
+template.
+
+###### `path`<sup>Required</sup> <a name="path" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addOverride.parameter.path"></a>
+
+- *Type:* string
+
+The path of the property, you can use dot notation to override values in complex types.
+
+Any intermediate keys
+will be created as needed.
+
+---
+
+###### `value`<sup>Required</sup> <a name="value" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addOverride.parameter.value"></a>
+
+- *Type:* any
+
+The value.
+
+Could be primitive or complex.
+
+---
+
+##### `addPropertyDeletionOverride` <a name="addPropertyDeletionOverride" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addPropertyDeletionOverride"></a>
+
+```typescript
+public addPropertyDeletionOverride(propertyPath: string): void
+```
+
+Adds an override that deletes the value of a property from the resource definition.
+
+###### `propertyPath`<sup>Required</sup> <a name="propertyPath" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addPropertyDeletionOverride.parameter.propertyPath"></a>
+
+- *Type:* string
+
+The path to the property.
+
+---
+
+##### `addPropertyOverride` <a name="addPropertyOverride" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addPropertyOverride"></a>
+
+```typescript
+public addPropertyOverride(propertyPath: string, value: any): void
+```
+
+Adds an override to a resource property.
+
+Syntactic sugar for `addOverride("Properties.<...>", value)`.
+
+###### `propertyPath`<sup>Required</sup> <a name="propertyPath" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addPropertyOverride.parameter.propertyPath"></a>
+
+- *Type:* string
+
+The path of the property.
+
+---
+
+###### `value`<sup>Required</sup> <a name="value" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addPropertyOverride.parameter.value"></a>
+
+- *Type:* any
+
+The value.
+
+---
+
+##### `addResourceDependency` <a name="addResourceDependency" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addResourceDependency"></a>
+
+```typescript
+public addResourceDependency(target: CfnResource, reason?: string): void
+```
+
+Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
+
+This can be used for resources across stacks (or nested stack) boundaries
+and the dependency will automatically be transferred to the relevant scope.
+
+This method only adds dependencies between L1 resources. If you are
+looking for a generic construct-to-construct dependency mechanism that works
+for all constructs including L2s, use `construct.node.addDependency` instead.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+###### `reason`<sup>Optional</sup> <a name="reason" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.addResourceDependency.parameter.reason"></a>
+
+- *Type:* string
+
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Sets the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+strength instead of the global default from the consuming stack's context.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
+
+---
+
+##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.applyRemovalPolicy"></a>
+
+```typescript
+public applyRemovalPolicy(policy?: RemovalPolicy, options?: RemovalPolicyOptions): void
+```
+
+Sets the deletion policy of the resource based on the removal policy specified.
+
+The Removal Policy controls what happens to this resource when it stops
+being managed by CloudFormation, either because you've removed it from the
+CDK application or because you've made a change that requires the resource
+to be replaced.
+
+The resource can be deleted (`RemovalPolicy.DESTROY`), or left in your AWS
+account for data recovery and cleanup later (`RemovalPolicy.RETAIN`). In some
+cases, a snapshot can be taken of the resource prior to deletion
+(`RemovalPolicy.SNAPSHOT`). A list of resources that support this policy
+can be found in the following link:
+
+> [https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-attribute-deletionpolicy.html#aws-attribute-deletionpolicy-options](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-attribute-deletionpolicy.html#aws-attribute-deletionpolicy-options)
+
+###### `policy`<sup>Optional</sup> <a name="policy" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.applyRemovalPolicy.parameter.policy"></a>
+
+- *Type:* aws-cdk-lib.RemovalPolicy
+
+---
+
+###### `options`<sup>Optional</sup> <a name="options" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.applyRemovalPolicy.parameter.options"></a>
+
+- *Type:* aws-cdk-lib.RemovalPolicyOptions
+
+---
+
+##### `cfnPropertyName` <a name="cfnPropertyName" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.cfnPropertyName"></a>
+
+```typescript
+public cfnPropertyName(cdkPropertyName: string): string
+```
+
+###### `cdkPropertyName`<sup>Required</sup> <a name="cdkPropertyName" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.cfnPropertyName.parameter.cdkPropertyName"></a>
+
+- *Type:* string
+
+---
+
+##### `getAtt` <a name="getAtt" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.getAtt"></a>
+
+```typescript
+public getAtt(attributeName: string, typeHint?: ResolutionTypeHint): Reference
+```
+
+Returns a token for an runtime attribute of this resource.
+
+Ideally, use generated attribute accessors (e.g. `resource.arn`), but this can be used for future compatibility
+in case there is no generated attribute.
+
+###### `attributeName`<sup>Required</sup> <a name="attributeName" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.getAtt.parameter.attributeName"></a>
+
+- *Type:* string
+
+The name of the attribute.
+
+---
+
+###### `typeHint`<sup>Optional</sup> <a name="typeHint" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.getAtt.parameter.typeHint"></a>
+
+- *Type:* aws-cdk-lib.ResolutionTypeHint
+
+---
+
+##### `getMetadata` <a name="getMetadata" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.getMetadata"></a>
+
+```typescript
+public getMetadata(key: string): any
+```
+
+Retrieve a value value from the CloudFormation Resource Metadata.
+
+> [https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/metadata-section-structure.html
+
+Note that this is a different set of metadata from CDK node metadata; this
+metadata ends up in the stack template under the resource, whereas CDK
+node metadata ends up in the Cloud Assembly.](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/metadata-section-structure.html
+
+Note that this is a different set of metadata from CDK node metadata; this
+metadata ends up in the stack template under the resource, whereas CDK
+node metadata ends up in the Cloud Assembly.)
+
+###### `key`<sup>Required</sup> <a name="key" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.getMetadata.parameter.key"></a>
+
+- *Type:* string
+
+---
+
+##### `obtainDependencies` <a name="obtainDependencies" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.obtainDependencies"></a>
+
+```typescript
+public obtainDependencies(): (Stack | CfnResource)[]
+```
+
+Retrieves an array of resources and stacks this resource depends on.
+
+For resources depended on directly, returns the `CfnResource` object. For
+dependencies on other stacks, returns the `Stack` object. The order of the
+array is not guaranteed.
+
+##### ~~`removeDependency`~~ <a name="removeDependency" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.removeDependency"></a>
+
+```typescript
+public removeDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.removeDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `removeResourceDependency` <a name="removeResourceDependency" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.removeResourceDependency"></a>
+
+```typescript
+public removeResourceDependency(target: CfnResource): void
+```
+
+Indicates that this resource no longer depends on another resource.
+
+This can be used for resources across stacks (including nested stacks)
+and the dependency will automatically be removed from the relevant scope.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.removeResourceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+---
+
+##### `replaceDependency` <a name="replaceDependency" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.replaceDependency"></a>
+
+```typescript
+public replaceDependency(target: CfnResource, newTarget: CfnResource): void
+```
+
+Replaces one dependency with another.
+
+###### `target`<sup>Required</sup> <a name="target" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.replaceDependency.parameter.target"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+The dependency to replace.
+
+---
+
+###### `newTarget`<sup>Required</sup> <a name="newTarget" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.replaceDependency.parameter.newTarget"></a>
+
+- *Type:* aws-cdk-lib.CfnResource
+
+The new dependency to add.
+
+---
+
+#### Static Functions <a name="Static Functions" id="Static Functions"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.isConstruct">isConstruct</a></code> | Checks if `x` is a construct. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.isCfnElement">isCfnElement</a></code> | Returns `true` if a construct is a stack element (i.e. part of the synthesized cloudformation template). |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.isCfnResource">isCfnResource</a></code> | Check whether the given object is a CfnResource. |
+
+---
+
+##### `isConstruct` <a name="isConstruct" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.isConstruct"></a>
+
+```typescript
+import { CfnMetricIntegration } from 'awscdk-resources-mongodbatlas'
+
+CfnMetricIntegration.isConstruct(x: any)
+```
+
+Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
+
+###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.isConstruct.parameter.x"></a>
+
+- *Type:* any
+
+Any object.
+
+---
+
+##### `isCfnElement` <a name="isCfnElement" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.isCfnElement"></a>
+
+```typescript
+import { CfnMetricIntegration } from 'awscdk-resources-mongodbatlas'
+
+CfnMetricIntegration.isCfnElement(x: any)
+```
+
+Returns `true` if a construct is a stack element (i.e. part of the synthesized cloudformation template).
+
+Uses duck-typing instead of `instanceof` to allow stack elements from different
+versions of this library to be included in the same stack.
+
+###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.isCfnElement.parameter.x"></a>
+
+- *Type:* any
+
+---
+
+##### `isCfnResource` <a name="isCfnResource" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.isCfnResource"></a>
+
+```typescript
+import { CfnMetricIntegration } from 'awscdk-resources-mongodbatlas'
+
+CfnMetricIntegration.isCfnResource(x: any)
+```
+
+Check whether the given object is a CfnResource.
+
+###### `x`<sup>Required</sup> <a name="x" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.isCfnResource.parameter.x"></a>
+
+- *Type:* any
+
+---
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.property.node">node</a></code> | <code>constructs.Node</code> | The tree node. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.property.creationStack">creationStack</a></code> | <code>string[]</code> | *No description.* |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.property.logicalId">logicalId</a></code> | <code>string</code> | The logical ID for this CloudFormation stack element. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.property.stack">stack</a></code> | <code>aws-cdk-lib.Stack</code> | The stack in which this element is defined. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.property.ref">ref</a></code> | <code>string</code> | Return a string that will be resolved to a CloudFormation `{ Ref }` for this element. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.property.cfnOptions">cfnOptions</a></code> | <code>aws-cdk-lib.ICfnResourceOptions</code> | Options for this resource, such as condition, update policy etc. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.property.cfnResourceType">cfnResourceType</a></code> | <code>string</code> | AWS resource type. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.property.env">env</a></code> | <code>aws-cdk-lib.interfaces.ResourceEnvironment</code> | *No description.* |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.property.attrMetricIntegrationId">attrMetricIntegrationId</a></code> | <code>string</code> | Attribute `MongoDB::Atlas::MetricIntegration.MetricIntegrationId`. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.property.props">props</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps">CfnMetricIntegrationProps</a></code> | Resource props. |
+
+---
+
+##### `node`<sup>Required</sup> <a name="node" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.property.node"></a>
+
+```typescript
+public readonly node: Node;
+```
+
+- *Type:* constructs.Node
+
+The tree node.
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.property.creationStack"></a>
+
+```typescript
+public readonly creationStack: string[];
+```
+
+- *Type:* string[]
+
+---
+
+##### `logicalId`<sup>Required</sup> <a name="logicalId" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.property.logicalId"></a>
+
+```typescript
+public readonly logicalId: string;
+```
+
+- *Type:* string
+
+The logical ID for this CloudFormation stack element.
+
+The logical ID of the element
+is calculated from the path of the resource node in the construct tree.
+
+To override this value, use `overrideLogicalId(newLogicalId)`.
+
+---
+
+##### `stack`<sup>Required</sup> <a name="stack" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.property.stack"></a>
+
+```typescript
+public readonly stack: Stack;
+```
+
+- *Type:* aws-cdk-lib.Stack
+
+The stack in which this element is defined.
+
+CfnElements must be defined within a stack scope (directly or indirectly).
+
+---
+
+##### `ref`<sup>Required</sup> <a name="ref" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.property.ref"></a>
+
+```typescript
+public readonly ref: string;
+```
+
+- *Type:* string
+
+Return a string that will be resolved to a CloudFormation `{ Ref }` for this element.
+
+If, by any chance, the intrinsic reference of a resource is not a string, you could
+coerce it to an IResolvable through `Lazy.any({ produce: resource.ref })`.
+
+---
+
+##### `cfnOptions`<sup>Required</sup> <a name="cfnOptions" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.property.cfnOptions"></a>
+
+```typescript
+public readonly cfnOptions: ICfnResourceOptions;
+```
+
+- *Type:* aws-cdk-lib.ICfnResourceOptions
+
+Options for this resource, such as condition, update policy etc.
+
+---
+
+##### `cfnResourceType`<sup>Required</sup> <a name="cfnResourceType" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.property.cfnResourceType"></a>
+
+```typescript
+public readonly cfnResourceType: string;
+```
+
+- *Type:* string
+
+AWS resource type.
+
+---
+
+##### `env`<sup>Required</sup> <a name="env" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.property.env"></a>
+
+```typescript
+public readonly env: ResourceEnvironment;
+```
+
+- *Type:* aws-cdk-lib.interfaces.ResourceEnvironment
+
+---
+
+##### `attrMetricIntegrationId`<sup>Required</sup> <a name="attrMetricIntegrationId" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.property.attrMetricIntegrationId"></a>
+
+```typescript
+public readonly attrMetricIntegrationId: string;
+```
+
+- *Type:* string
+
+Attribute `MongoDB::Atlas::MetricIntegration.MetricIntegrationId`.
+
+---
+
+##### `props`<sup>Required</sup> <a name="props" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.property.props"></a>
+
+```typescript
+public readonly props: CfnMetricIntegrationProps;
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps">CfnMetricIntegrationProps</a>
+
+Resource props.
+
+---
+
+#### Constants <a name="Constants" id="Constants"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegration.property.CFN_RESOURCE_TYPE_NAME">CFN_RESOURCE_TYPE_NAME</a></code> | <code>string</code> | The CloudFormation resource type name for this resource class. |
+
+---
+
+##### `CFN_RESOURCE_TYPE_NAME`<sup>Required</sup> <a name="CFN_RESOURCE_TYPE_NAME" id="awscdk-resources-mongodbatlas.CfnMetricIntegration.property.CFN_RESOURCE_TYPE_NAME"></a>
+
+```typescript
+public readonly CFN_RESOURCE_TYPE_NAME: string;
+```
+
+- *Type:* string
+
+The CloudFormation resource type name for this resource class.
+
+---
+
 ### CfnMongoDbEmployeeAccessGrant <a name="CfnMongoDbEmployeeAccessGrant" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrant"></a>
 
 - *Implements:* constructs.IConstruct, constructs.IDependable
@@ -54815,6 +55579,186 @@ Hour of the day when protected hours start (0-23).
 
 ---
 
+### CfnMetricIntegrationProps <a name="CfnMetricIntegrationProps" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationProps"></a>
+
+Configures a push-based OpenTelemetry (OTLP) metrics export integration for MongoDB Atlas.
+
+Atlas exports the metric categories you select to your OTLP endpoint, authenticated either with static HTTP headers or with OAuth 2.0. Requires your Project ID.
+
+#### Initializer <a name="Initializer" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.Initializer"></a>
+
+```typescript
+import { CfnMetricIntegrationProps } from 'awscdk-resources-mongodbatlas'
+
+const cfnMetricIntegrationProps: CfnMetricIntegrationProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.aggregationTemporality">aggregationTemporality</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAggregationTemporality">CfnMetricIntegrationPropsAggregationTemporality</a></code> | The temporality to send to the metric integration. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.authType">authType</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAuthType">CfnMetricIntegrationPropsAuthType</a></code> | Authentication method the integration uses when exporting metrics to the endpoint. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.endpoint">endpoint</a></code> | <code>string</code> | OpenTelemetry collector endpoint URL. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.integrationType">integrationType</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsIntegrationType">CfnMetricIntegrationPropsIntegrationType</a></code> | Type of metric integration. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.metricSelection">metricSelection</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection">CfnMetricIntegrationPropsMetricSelection</a>[]</code> | Array of metric categories to export. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.projectId">projectId</a></code> | <code>string</code> | Unique 24-hexadecimal digit string that identifies your project, also known as `groupId` in the official documentation. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.providerType">providerType</a></code> | <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsProviderType">CfnMetricIntegrationPropsProviderType</a></code> | The provider type for the metric integration. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.headers">headers</a></code> | <code><a href="#awscdk-resources-mongodbatlas.Header">Header</a>[]</code> | Required for AuthType: HEADER. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.headersRedacted">headersRedacted</a></code> | <code><a href="#awscdk-resources-mongodbatlas.RedactedHeader">RedactedHeader</a>[]</code> | HTTP headers for authentication and configuration. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.oauth">oauth</a></code> | <code><a href="#awscdk-resources-mongodbatlas.Oauth">Oauth</a></code> | *No description.* |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.profile">profile</a></code> | <code>string</code> | The profile is defined in AWS Secret manager. |
+
+---
+
+##### `aggregationTemporality`<sup>Required</sup> <a name="aggregationTemporality" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.aggregationTemporality"></a>
+
+```typescript
+public readonly aggregationTemporality: CfnMetricIntegrationPropsAggregationTemporality;
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAggregationTemporality">CfnMetricIntegrationPropsAggregationTemporality</a>
+
+The temporality to send to the metric integration.
+
+When `ProviderType` is `DATADOG`, this value must be `DELTA`.
+
+---
+
+##### `authType`<sup>Required</sup> <a name="authType" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.authType"></a>
+
+```typescript
+public readonly authType: CfnMetricIntegrationPropsAuthType;
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAuthType">CfnMetricIntegrationPropsAuthType</a>
+
+Authentication method the integration uses when exporting metrics to the endpoint.
+
+`HEADER` authenticates with the static HTTP headers provided in the `Headers` field, which must be set when this value is used. `OAUTH2` acquires a bearer token from an OAuth 2.0 token endpoint using the `Oauth` field.
+
+---
+
+##### `endpoint`<sup>Required</sup> <a name="endpoint" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.endpoint"></a>
+
+```typescript
+public readonly endpoint: string;
+```
+
+- *Type:* string
+
+OpenTelemetry collector endpoint URL.
+
+Must use HTTPS.
+
+---
+
+##### `integrationType`<sup>Required</sup> <a name="integrationType" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.integrationType"></a>
+
+```typescript
+public readonly integrationType: CfnMetricIntegrationPropsIntegrationType;
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsIntegrationType">CfnMetricIntegrationPropsIntegrationType</a>
+
+Type of metric integration.
+
+Identifies which protocol will be used for the integration. This value cannot be modified after the integration is created.
+
+---
+
+##### `metricSelection`<sup>Required</sup> <a name="metricSelection" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.metricSelection"></a>
+
+```typescript
+public readonly metricSelection: CfnMetricIntegrationPropsMetricSelection[];
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection">CfnMetricIntegrationPropsMetricSelection</a>[]
+
+Array of metric categories to export.
+
+Determines which types of metrics are sent to the integration.
+
+---
+
+##### `projectId`<sup>Required</sup> <a name="projectId" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.projectId"></a>
+
+```typescript
+public readonly projectId: string;
+```
+
+- *Type:* string
+
+Unique 24-hexadecimal digit string that identifies your project, also known as `groupId` in the official documentation.
+
+---
+
+##### `providerType`<sup>Required</sup> <a name="providerType" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.providerType"></a>
+
+```typescript
+public readonly providerType: CfnMetricIntegrationPropsProviderType;
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsProviderType">CfnMetricIntegrationPropsProviderType</a>
+
+The provider type for the metric integration.
+
+Identifies the third-party service provider.
+
+---
+
+##### `headers`<sup>Optional</sup> <a name="headers" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.headers"></a>
+
+```typescript
+public readonly headers: Header[];
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.Header">Header</a>[]
+
+Required for AuthType: HEADER.
+
+HTTP headers for authentication and configuration. Total size limit 2KB.
+
+---
+
+##### `headersRedacted`<sup>Optional</sup> <a name="headersRedacted" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.headersRedacted"></a>
+
+```typescript
+public readonly headersRedacted: RedactedHeader[];
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.RedactedHeader">RedactedHeader</a>[]
+
+HTTP headers for authentication and configuration.
+
+Values are redacted and never returned in plaintext.
+
+---
+
+##### `oauth`<sup>Optional</sup> <a name="oauth" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.oauth"></a>
+
+```typescript
+public readonly oauth: Oauth;
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.Oauth">Oauth</a>
+
+---
+
+##### `profile`<sup>Optional</sup> <a name="profile" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationProps.property.profile"></a>
+
+```typescript
+public readonly profile: string;
+```
+
+- *Type:* string
+
+The profile is defined in AWS Secret manager.
+
+See [Secret Manager Profile setup](../../../examples/profile-secret.yaml).
+
+---
+
 ### CfnMongoDbEmployeeAccessGrantProps <a name="CfnMongoDbEmployeeAccessGrantProps" id="awscdk-resources-mongodbatlas.CfnMongoDbEmployeeAccessGrantProps"></a>
 
 Grants temporary access to MongoDB employees for a specific cluster.
@@ -60748,6 +61692,51 @@ public readonly type: string;
 
 ---
 
+### Header <a name="Header" id="awscdk-resources-mongodbatlas.Header"></a>
+
+One HTTP header that Atlas sends with each metrics export.
+
+#### Initializer <a name="Initializer" id="awscdk-resources-mongodbatlas.Header.Initializer"></a>
+
+```typescript
+import { Header } from 'awscdk-resources-mongodbatlas'
+
+const header: Header = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.Header.property.name">name</a></code> | <code>string</code> | Header name. |
+| <code><a href="#awscdk-resources-mongodbatlas.Header.property.value">value</a></code> | <code>string</code> | Header value. |
+
+---
+
+##### `name`<sup>Required</sup> <a name="name" id="awscdk-resources-mongodbatlas.Header.property.name"></a>
+
+```typescript
+public readonly name: string;
+```
+
+- *Type:* string
+
+Header name.
+
+---
+
+##### `value`<sup>Required</sup> <a name="value" id="awscdk-resources-mongodbatlas.Header.property.value"></a>
+
+```typescript
+public readonly value: string;
+```
+
+- *Type:* string
+
+Header value.
+
+---
+
 ### InheritedRole <a name="InheritedRole" id="awscdk-resources-mongodbatlas.InheritedRole"></a>
 
 #### Initializer <a name="Initializer" id="awscdk-resources-mongodbatlas.InheritedRole.Initializer"></a>
@@ -61919,6 +62908,120 @@ Your webhook URL.
 
 ---
 
+### Oauth <a name="Oauth" id="awscdk-resources-mongodbatlas.Oauth"></a>
+
+OAuth 2.0 client credentials configuration. Required when AuthType is `OAUTH2`. Secrets are never returned.
+
+#### Initializer <a name="Initializer" id="awscdk-resources-mongodbatlas.Oauth.Initializer"></a>
+
+```typescript
+import { Oauth } from 'awscdk-resources-mongodbatlas'
+
+const oauth: Oauth = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.Oauth.property.clientAuthMethod">clientAuthMethod</a></code> | <code><a href="#awscdk-resources-mongodbatlas.OauthClientAuthMethod">OauthClientAuthMethod</a></code> | How the client authenticates to the token endpoint. |
+| <code><a href="#awscdk-resources-mongodbatlas.Oauth.property.clientId">clientId</a></code> | <code>string</code> | OAuth 2.0 client identifier registered with the token endpoint. |
+| <code><a href="#awscdk-resources-mongodbatlas.Oauth.property.tokenEndpoint">tokenEndpoint</a></code> | <code>string</code> | OAuth 2.0 token endpoint URL. Must use HTTPS. |
+| <code><a href="#awscdk-resources-mongodbatlas.Oauth.property.clientSecret">clientSecret</a></code> | <code>string</code> | Shared client secret. |
+| <code><a href="#awscdk-resources-mongodbatlas.Oauth.property.scopes">scopes</a></code> | <code>string[]</code> | Optional OAuth 2.0 scopes requested on the token, sent as a space delimited `scope` parameter. Applies to both client authentication methods. |
+| <code><a href="#awscdk-resources-mongodbatlas.Oauth.property.signingKeyInfo">signingKeyInfo</a></code> | <code><a href="#awscdk-resources-mongodbatlas.SigningKeyInfo">SigningKeyInfo</a></code> | *No description.* |
+| <code><a href="#awscdk-resources-mongodbatlas.Oauth.property.tokenRequestParams">tokenRequestParams</a></code> | <code>any</code> | Optional provider-specific parameters added to the token request, for example a resource indicator. |
+
+---
+
+##### `clientAuthMethod`<sup>Required</sup> <a name="clientAuthMethod" id="awscdk-resources-mongodbatlas.Oauth.property.clientAuthMethod"></a>
+
+```typescript
+public readonly clientAuthMethod: OauthClientAuthMethod;
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.OauthClientAuthMethod">OauthClientAuthMethod</a>
+
+How the client authenticates to the token endpoint.
+
+`CLIENT_SECRET` sends a shared secret. `PRIVATE_KEY_JWT` signs a client assertion with an Atlas-generated, Atlas-managed key. Register the returned JWKS URL with your identity provider.
+
+---
+
+##### `clientId`<sup>Required</sup> <a name="clientId" id="awscdk-resources-mongodbatlas.Oauth.property.clientId"></a>
+
+```typescript
+public readonly clientId: string;
+```
+
+- *Type:* string
+
+OAuth 2.0 client identifier registered with the token endpoint.
+
+---
+
+##### `tokenEndpoint`<sup>Required</sup> <a name="tokenEndpoint" id="awscdk-resources-mongodbatlas.Oauth.property.tokenEndpoint"></a>
+
+```typescript
+public readonly tokenEndpoint: string;
+```
+
+- *Type:* string
+
+OAuth 2.0 token endpoint URL. Must use HTTPS.
+
+---
+
+##### `clientSecret`<sup>Optional</sup> <a name="clientSecret" id="awscdk-resources-mongodbatlas.Oauth.property.clientSecret"></a>
+
+```typescript
+public readonly clientSecret: string;
+```
+
+- *Type:* string
+
+Shared client secret.
+
+Required when ClientAuthMethod is `CLIENT_SECRET`, and rejected for `PRIVATE_KEY_JWT`. Encrypted at rest and never returned.
+
+---
+
+##### `scopes`<sup>Optional</sup> <a name="scopes" id="awscdk-resources-mongodbatlas.Oauth.property.scopes"></a>
+
+```typescript
+public readonly scopes: string[];
+```
+
+- *Type:* string[]
+
+Optional OAuth 2.0 scopes requested on the token, sent as a space delimited `scope` parameter. Applies to both client authentication methods.
+
+---
+
+##### `signingKeyInfo`<sup>Optional</sup> <a name="signingKeyInfo" id="awscdk-resources-mongodbatlas.Oauth.property.signingKeyInfo"></a>
+
+```typescript
+public readonly signingKeyInfo: SigningKeyInfo;
+```
+
+- *Type:* <a href="#awscdk-resources-mongodbatlas.SigningKeyInfo">SigningKeyInfo</a>
+
+---
+
+##### `tokenRequestParams`<sup>Optional</sup> <a name="tokenRequestParams" id="awscdk-resources-mongodbatlas.Oauth.property.tokenRequestParams"></a>
+
+```typescript
+public readonly tokenRequestParams: any;
+```
+
+- *Type:* any
+
+Optional provider-specific parameters added to the token request, for example a resource indicator.
+
+Applies to both client authentication methods.
+
+---
+
 ### OnDemandPolicyItem <a name="OnDemandPolicyItem" id="awscdk-resources-mongodbatlas.OnDemandPolicyItem"></a>
 
 On-demand backup policy item configuration.
@@ -62919,6 +64022,51 @@ If specified, Atlas Data Federation routes read requests to replica set member o
 
 ---
 
+### RedactedHeader <a name="RedactedHeader" id="awscdk-resources-mongodbatlas.RedactedHeader"></a>
+
+One HTTP header that Atlas stores for the integration, with the value redacted.
+
+#### Initializer <a name="Initializer" id="awscdk-resources-mongodbatlas.RedactedHeader.Initializer"></a>
+
+```typescript
+import { RedactedHeader } from 'awscdk-resources-mongodbatlas'
+
+const redactedHeader: RedactedHeader = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.RedactedHeader.property.name">name</a></code> | <code>string</code> | Header name. |
+| <code><a href="#awscdk-resources-mongodbatlas.RedactedHeader.property.value">value</a></code> | <code>string</code> | Redacted header value. |
+
+---
+
+##### `name`<sup>Optional</sup> <a name="name" id="awscdk-resources-mongodbatlas.RedactedHeader.property.name"></a>
+
+```typescript
+public readonly name: string;
+```
+
+- *Type:* string
+
+Header name.
+
+---
+
+##### `value`<sup>Optional</sup> <a name="value" id="awscdk-resources-mongodbatlas.RedactedHeader.property.value"></a>
+
+```typescript
+public readonly value: string;
+```
+
+- *Type:* string
+
+Redacted header value.
+
+---
+
 ### Resource <a name="Resource" id="awscdk-resources-mongodbatlas.Resource"></a>
 
 List of resources on which you grant the action.
@@ -63630,6 +64778,85 @@ public readonly secret: string;
 The secret value.
 
 Only returned on create.
+
+---
+
+### SigningKeyInfo <a name="SigningKeyInfo" id="awscdk-resources-mongodbatlas.SigningKeyInfo"></a>
+
+Read-only metadata for the Atlas-managed signing key used by `PRIVATE_KEY_JWT`.
+
+Present only for that method. Register the JwksUri with your identity provider. Atlas rotates the underlying key without changing this URL.
+
+#### Initializer <a name="Initializer" id="awscdk-resources-mongodbatlas.SigningKeyInfo.Initializer"></a>
+
+```typescript
+import { SigningKeyInfo } from 'awscdk-resources-mongodbatlas'
+
+const signingKeyInfo: SigningKeyInfo = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.SigningKeyInfo.property.algorithm">algorithm</a></code> | <code>string</code> | Signing algorithm of the Atlas-managed key. |
+| <code><a href="#awscdk-resources-mongodbatlas.SigningKeyInfo.property.createdAt">createdAt</a></code> | <code>Date</code> | When the currently active signing key was created. |
+| <code><a href="#awscdk-resources-mongodbatlas.SigningKeyInfo.property.jwksUri">jwksUri</a></code> | <code>string</code> | Public JWKS URL serving this integration's signing keys. |
+| <code><a href="#awscdk-resources-mongodbatlas.SigningKeyInfo.property.kid">kid</a></code> | <code>string</code> | Key ID stamped on client assertions, the `SHA-1` thumbprint of the key certificate in uppercase hexadecimal. |
+
+---
+
+##### `algorithm`<sup>Optional</sup> <a name="algorithm" id="awscdk-resources-mongodbatlas.SigningKeyInfo.property.algorithm"></a>
+
+```typescript
+public readonly algorithm: string;
+```
+
+- *Type:* string
+
+Signing algorithm of the Atlas-managed key.
+
+---
+
+##### `createdAt`<sup>Optional</sup> <a name="createdAt" id="awscdk-resources-mongodbatlas.SigningKeyInfo.property.createdAt"></a>
+
+```typescript
+public readonly createdAt: Date;
+```
+
+- *Type:* Date
+
+When the currently active signing key was created.
+
+This parameter expresses its value in the ISO 8601 timestamp format in UTC.
+
+---
+
+##### `jwksUri`<sup>Optional</sup> <a name="jwksUri" id="awscdk-resources-mongodbatlas.SigningKeyInfo.property.jwksUri"></a>
+
+```typescript
+public readonly jwksUri: string;
+```
+
+- *Type:* string
+
+Public JWKS URL serving this integration's signing keys.
+
+Fixed for the lifetime of the integration.
+
+---
+
+##### `kid`<sup>Optional</sup> <a name="kid" id="awscdk-resources-mongodbatlas.SigningKeyInfo.property.kid"></a>
+
+```typescript
+public readonly kid: string;
+```
+
+- *Type:* string
+
+Key ID stamped on client assertions, the `SHA-1` thumbprint of the key certificate in uppercase hexadecimal.
+
+Changes when Atlas rotates the key.
 
 ---
 
@@ -65764,6 +66991,195 @@ OIDC.
 ---
 
 
+### CfnMetricIntegrationPropsAggregationTemporality <a name="CfnMetricIntegrationPropsAggregationTemporality" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAggregationTemporality"></a>
+
+The temporality to send to the metric integration.
+
+When `ProviderType` is `DATADOG`, this value must be `DELTA`.
+
+#### Members <a name="Members" id="Members"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAggregationTemporality.DELTA">DELTA</a></code> | DELTA. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAggregationTemporality.CUMULATIVE">CUMULATIVE</a></code> | CUMULATIVE. |
+
+---
+
+##### `DELTA` <a name="DELTA" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAggregationTemporality.DELTA"></a>
+
+DELTA.
+
+---
+
+
+##### `CUMULATIVE` <a name="CUMULATIVE" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAggregationTemporality.CUMULATIVE"></a>
+
+CUMULATIVE.
+
+---
+
+
+### CfnMetricIntegrationPropsAuthType <a name="CfnMetricIntegrationPropsAuthType" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAuthType"></a>
+
+Authentication method the integration uses when exporting metrics to the endpoint.
+
+`HEADER` authenticates with the static HTTP headers provided in the `Headers` field, which must be set when this value is used. `OAUTH2` acquires a bearer token from an OAuth 2.0 token endpoint using the `Oauth` field.
+
+#### Members <a name="Members" id="Members"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAuthType.HEADER">HEADER</a></code> | HEADER. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAuthType.OAUTH2">OAUTH2</a></code> | OAUTH2. |
+
+---
+
+##### `HEADER` <a name="HEADER" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAuthType.HEADER"></a>
+
+HEADER.
+
+---
+
+
+##### `OAUTH2` <a name="OAUTH2" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsAuthType.OAUTH2"></a>
+
+OAUTH2.
+
+---
+
+
+### CfnMetricIntegrationPropsIntegrationType <a name="CfnMetricIntegrationPropsIntegrationType" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsIntegrationType"></a>
+
+Type of metric integration.
+
+Identifies which protocol will be used for the integration. This value cannot be modified after the integration is created.
+
+#### Members <a name="Members" id="Members"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsIntegrationType.OTEL">OTEL</a></code> | OTEL. |
+
+---
+
+##### `OTEL` <a name="OTEL" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsIntegrationType.OTEL"></a>
+
+OTEL.
+
+---
+
+
+### CfnMetricIntegrationPropsMetricSelection <a name="CfnMetricIntegrationPropsMetricSelection" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection"></a>
+
+#### Members <a name="Members" id="Members"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection.ATLAS_STREAM_PROCESSING">ATLAS_STREAM_PROCESSING</a></code> | ATLAS_STREAM_PROCESSING. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection.MONGODB_METRICS">MONGODB_METRICS</a></code> | MONGODB_METRICS. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection.HARDWARE_METRICS">HARDWARE_METRICS</a></code> | HARDWARE_METRICS. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection.DB_STATS">DB_STATS</a></code> | DB_STATS. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection.QUERY_SHAPE_INSIGHTS">QUERY_SHAPE_INSIGHTS</a></code> | QUERY_SHAPE_INSIGHTS. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection.SEARCH_METRICS">SEARCH_METRICS</a></code> | SEARCH_METRICS. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection.SHARDING_METRICS">SHARDING_METRICS</a></code> | SHARDING_METRICS. |
+
+---
+
+##### `ATLAS_STREAM_PROCESSING` <a name="ATLAS_STREAM_PROCESSING" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection.ATLAS_STREAM_PROCESSING"></a>
+
+ATLAS_STREAM_PROCESSING.
+
+---
+
+
+##### `MONGODB_METRICS` <a name="MONGODB_METRICS" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection.MONGODB_METRICS"></a>
+
+MONGODB_METRICS.
+
+---
+
+
+##### `HARDWARE_METRICS` <a name="HARDWARE_METRICS" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection.HARDWARE_METRICS"></a>
+
+HARDWARE_METRICS.
+
+---
+
+
+##### `DB_STATS` <a name="DB_STATS" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection.DB_STATS"></a>
+
+DB_STATS.
+
+---
+
+
+##### `QUERY_SHAPE_INSIGHTS` <a name="QUERY_SHAPE_INSIGHTS" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection.QUERY_SHAPE_INSIGHTS"></a>
+
+QUERY_SHAPE_INSIGHTS.
+
+---
+
+
+##### `SEARCH_METRICS` <a name="SEARCH_METRICS" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection.SEARCH_METRICS"></a>
+
+SEARCH_METRICS.
+
+---
+
+
+##### `SHARDING_METRICS` <a name="SHARDING_METRICS" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsMetricSelection.SHARDING_METRICS"></a>
+
+SHARDING_METRICS.
+
+---
+
+
+### CfnMetricIntegrationPropsProviderType <a name="CfnMetricIntegrationPropsProviderType" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsProviderType"></a>
+
+The provider type for the metric integration.
+
+Identifies the third-party service provider.
+
+#### Members <a name="Members" id="Members"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsProviderType.CUSTOM">CUSTOM</a></code> | CUSTOM. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsProviderType.DATADOG">DATADOG</a></code> | DATADOG. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsProviderType.DYNATRACE">DYNATRACE</a></code> | DYNATRACE. |
+| <code><a href="#awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsProviderType.NEW_RELIC">NEW_RELIC</a></code> | NEW_RELIC. |
+
+---
+
+##### `CUSTOM` <a name="CUSTOM" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsProviderType.CUSTOM"></a>
+
+CUSTOM.
+
+---
+
+
+##### `DATADOG` <a name="DATADOG" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsProviderType.DATADOG"></a>
+
+DATADOG.
+
+---
+
+
+##### `DYNATRACE` <a name="DYNATRACE" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsProviderType.DYNATRACE"></a>
+
+DYNATRACE.
+
+---
+
+
+##### `NEW_RELIC` <a name="NEW_RELIC" id="awscdk-resources-mongodbatlas.CfnMetricIntegrationPropsProviderType.NEW_RELIC"></a>
+
+NEW_RELIC.
+
+---
+
+
 ### CfnOnlineArchivePropsCollectionType <a name="CfnOnlineArchivePropsCollectionType" id="awscdk-resources-mongodbatlas.CfnOnlineArchivePropsCollectionType"></a>
 
 Classification of MongoDB database collection that you want to return.
@@ -66993,6 +68409,35 @@ VICTOR_OPS.
 ##### `WEBHOOK` <a name="WEBHOOK" id="awscdk-resources-mongodbatlas.NotificationViewTypeName.WEBHOOK"></a>
 
 WEBHOOK.
+
+---
+
+
+### OauthClientAuthMethod <a name="OauthClientAuthMethod" id="awscdk-resources-mongodbatlas.OauthClientAuthMethod"></a>
+
+How the client authenticates to the token endpoint.
+
+`CLIENT_SECRET` sends a shared secret. `PRIVATE_KEY_JWT` signs a client assertion with an Atlas-generated, Atlas-managed key. Register the returned JWKS URL with your identity provider.
+
+#### Members <a name="Members" id="Members"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#awscdk-resources-mongodbatlas.OauthClientAuthMethod.CLIENT_SECRET">CLIENT_SECRET</a></code> | CLIENT_SECRET. |
+| <code><a href="#awscdk-resources-mongodbatlas.OauthClientAuthMethod.PRIVATE_KEY_JWT">PRIVATE_KEY_JWT</a></code> | PRIVATE_KEY_JWT. |
+
+---
+
+##### `CLIENT_SECRET` <a name="CLIENT_SECRET" id="awscdk-resources-mongodbatlas.OauthClientAuthMethod.CLIENT_SECRET"></a>
+
+CLIENT_SECRET.
+
+---
+
+
+##### `PRIVATE_KEY_JWT` <a name="PRIVATE_KEY_JWT" id="awscdk-resources-mongodbatlas.OauthClientAuthMethod.PRIVATE_KEY_JWT"></a>
+
+PRIVATE_KEY_JWT.
 
 ---
 

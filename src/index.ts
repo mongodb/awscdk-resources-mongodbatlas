@@ -269,6 +269,25 @@ export type {
   CfnMaintenanceWindowPropsProtectedHours,
 } from "./l1-resources/maintenance-window";
 
+export { CfnMetricIntegration } from "./l1-resources/metric-integration";
+
+export {
+  CfnMetricIntegrationPropsAggregationTemporality,
+  CfnMetricIntegrationPropsAuthType,
+  CfnMetricIntegrationPropsIntegrationType,
+  CfnMetricIntegrationPropsMetricSelection,
+  CfnMetricIntegrationPropsProviderType,
+  OauthClientAuthMethod,
+} from "./l1-resources/metric-integration";
+
+export type {
+  CfnMetricIntegrationProps,
+  Header,
+  Oauth,
+  RedactedHeader,
+  SigningKeyInfo,
+} from "./l1-resources/metric-integration";
+
 export { CfnMongoDbEmployeeAccessGrant } from "./l1-resources/mongodb-employee-access-grant";
 
 export type { CfnMongoDbEmployeeAccessGrantProps } from "./l1-resources/mongodb-employee-access-grant";
