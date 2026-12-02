@@ -29,7 +29,7 @@ export class CdkTestingStack extends cdk.Stack {
 
     const atlasProps = this.getContextProps();
 
-    new CfnMetricIntegration(this, 'MetricIntegration', {
+    const metricIntegration = new CfnMetricIntegration(this, 'MetricIntegration', {
       profile: atlasProps.profile,
       projectId: atlasProps.projId,
       integrationType: CfnMetricIntegrationPropsIntegrationType.OTEL,
@@ -44,6 +44,15 @@ export class CdkTestingStack extends cdk.Stack {
       headers: atlasProps.headers,
       oauth: atlasProps.oauth,
     });
+
+    // PRIVATE_KEY_JWT relies on an Atlas-managed signing key. Register the
+    // returned JWKS URL with your identity provider so it accepts the client
+    // assertions Atlas signs.
+    if (atlasProps.authType === CfnMetricIntegrationPropsAuthType.OAUTH2) {
+      new cdk.CfnOutput(this, 'MetricIntegrationJwksUri', {
+        value: metricIntegration.getAtt('Oauth.SigningKeyInfo.JwksUri').toString(),
+      });
+    }
   }
 
   getContextProps(): AtlasStackProps {
