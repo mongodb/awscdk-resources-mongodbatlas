@@ -9,7 +9,7 @@ The official [MongoDB Atlas](https://www.mongodb.com/) AWS CDK resource for Node
 
 ## Description
 
-Configures a push-based OpenTelemetry (OTLP) metrics export integration for MongoDB Atlas. Atlas exports the metric categories you select in `MetricSelection` to your OTLP `Endpoint`, authenticated either with static HTTP headers (`AuthType: HEADER`) or with OAuth 2.0 client credentials (`AuthType: OAUTH2`). `ProviderType` selects the receiving service: `CUSTOM`, `DATADOG`, `DYNATRACE`, or `NEW_RELIC`. For `OAUTH2` with `PRIVATE_KEY_JWT`, Atlas generates and manages the signing key; read its JWKS URL with `getAtt('Oauth.SigningKeyInfo.JwksUri')` and register it with your identity provider.
+Configures a push-based OpenTelemetry (OTLP) metrics export integration for MongoDB Atlas. Atlas exports the metric categories you select in `MetricSelection` to your OTLP `Endpoint`, authenticated either with static HTTP headers (`AuthType: HEADER`) or with OAuth 2.0 client credentials (`AuthType: OAUTH2`). `ProviderType` selects the receiving service: `CUSTOM`, `DATADOG`, `DYNATRACE`, or `NEW_RELIC`.
 
 ## MongoDB Atlas API Docs
 
