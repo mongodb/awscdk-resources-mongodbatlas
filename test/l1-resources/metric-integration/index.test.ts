@@ -13,7 +13,7 @@
 // limitations under the License.
 
 import { App, CfnOutput, Stack } from "aws-cdk-lib";
-import { Template } from "aws-cdk-lib/assertions";
+import { Match, Template } from "aws-cdk-lib/assertions";
 import {
   CfnMetricIntegration,
   CfnMetricIntegrationPropsAggregationTemporality,
@@ -26,7 +26,7 @@ import {
 
 const RESOURCE_NAME = "MongoDB::Atlas::MetricIntegration";
 const PROFILE = "default";
-const PROJECT_ID = "testProjectId";
+const PROJECT_ID = "64e5a1b2c3d4e5f60718293a";
 
 test("CfnMetricIntegration construct should support HEADER auth with Headers", () => {
   const mockApp = new App();
@@ -135,19 +135,21 @@ test("CfnMetricIntegration construct should support OAUTH2 with PRIVATE_KEY_JWT"
   });
 
   const template = Template.fromStack(stack);
-  const resource = template.toJSON();
 
-  // CDK derives the logical ID from the construct ID, lowercased and without hyphens.
-  const metricIntegration = (resource.Resources as Record<string, any>)
-    .metricintegrationprivatekeystack;
-  expect(metricIntegration.Properties.Oauth).toEqual({
-    ClientAuthMethod: "PRIVATE_KEY_JWT",
-    ClientId: "test-client-id",
-    TokenEndpoint: TOKEN_ENDPOINT,
+  template.hasResourceProperties(RESOURCE_NAME, {
+    IntegrationType: "OTEL",
+    ProviderType: "CUSTOM",
+    AuthType: "OAUTH2",
+    Oauth: Match.objectLike({
+      ClientAuthMethod: "PRIVATE_KEY_JWT",
+      ClientId: "test-client-id",
+      TokenEndpoint: TOKEN_ENDPOINT,
+      ClientSecret: Match.absent(),
+    }),
   });
 });
 
-test("CfnMetricIntegration construct should expose read-only attributes and omit write-only properties from them", () => {
+test("CfnMetricIntegration construct should expose read-only attributes", () => {
   const mockApp = new App();
   const stack = new Stack(mockApp);
   const ENDPOINT = "https://192.0.2.1/v1/metrics";
