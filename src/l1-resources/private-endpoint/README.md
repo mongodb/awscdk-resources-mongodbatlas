@@ -13,7 +13,7 @@ The Private Endpoint creation flow consists of the creation of three related res
 
 ## MongoDB Atlas API Docs
 
-For more information about the API refer to: [API Endpoints](https://www.mongodb.com/docs/atlas/reference/api-resources-spec/#tag/Private-Endpoint-Services)
+For more information about the API refer to: [API Endpoints](https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/group/endpoint-private-endpoint-services)
 
 ## Usage
 
@@ -61,7 +61,7 @@ This library is auto-generated and published to all supported programming langua
 
 * Issues related to this generated library should be [reported here](https://github.com/cdklabs/cdk-cloudformation/issues/new?title=Issue+with+%40cdk-cloudformation%2Fmongodb-atlas-privateendpoint+v1.0.0).
 * Issues related to `MongoDB::Atlas::PrivateEndpoint` should be reported to the [publisher](https://github.com/mongodb/mongodbatlas-cloudformation-resources/issues).
-* Feature requests should be [reported here](https://feedback.mongodb.com/forums/924145-atlas?category_id=392596)
+* Feature requests should be [reported here](https://feedback.mongodb.com/ideas?category=7548141186718564699)
 
 [cdklabs/cdk-cloudformation]: https://github.com/cdklabs/cdk-cloudformation
 

@@ -10,7 +10,7 @@ permissions-backup.acl
 /.prettierignore
 /.prettierrc.json
 /test/
-/tsconfig.dev.json
+/test/tsconfig.json
 !/lib/
 !/lib/**/*.js
 !/lib/**/*.d.ts
@@ -19,15 +19,20 @@ dist
 /.github/
 /.vscode/
 /.idea/
-/.projenrc.js
 tsconfig.tsbuildinfo
 /.eslintrc.json
 !.jsii
 cdk.out
 cdk.context.json
-yarn-error.log
+npm-debug.log*
 *.DS_Store
 examples-bin
+.idea/
+*.secrets
+.vscode
+.windsurf
+CLAUDE.md
+.claude
 /src/
 CONTRIBUTING.md
 TESTING.md
@@ -37,3 +42,4 @@ cdk.json
 /scripts/
 /examples/
 /.gitattributes
+/.projenrc.js

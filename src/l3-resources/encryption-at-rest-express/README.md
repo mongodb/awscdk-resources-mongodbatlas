@@ -9,7 +9,7 @@ The official [MongoDB Atlas](https://www.mongodb.com/) AWS CDK resource for Node
 
 ## Description
 
-The resource lets you create an Atlas Cluster, DB User, add an entry to the IP Access List and sets [Encryption at Rest using Customer Key Management](https://www.mongodb.com/docs/atlas/reference/api-resources-spec/#tag/Encryption-at-Rest-using-Customer-Key-Management) in your MongoDB Atlas Project.
+The resource lets you create an Atlas Cluster, DB User, add an entry to the IP Access List and sets [Encryption at Rest using Customer Key Management](https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/group/endpoint-encryption-at-rest-using-customer-key-management) in your MongoDB Atlas Project.
 
 
 
@@ -73,11 +73,25 @@ aws cloudformation activate-type \
 
 1. This CDK L3 resource allows users to create and edit the Encryption at Rest using Customer Key Management configuration. MongoDB Cloud encrypts all storage by default whether or not you use your own key management.
 
-2. Atlas limits this feature to dedicated cluster tiers of M10 and greater. For more information see: https://www.mongodb.com/docs/atlas/reference/api-resources-spec/#tag/Encryption-at-Rest-using-Customer-Key-Management
+2. Atlas limits this feature to dedicated cluster tiers of M10 and greater. For more information see: https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/group/endpoint-encryption-at-rest-using-customer-key-management
 
 3. This construnctor supports only [AWS Key Management Service](https://www.mongodb.com/docs/atlas/security-aws-kms/#security-aws-kms). 
 
-4. MongoDB does not support creating and configuring a IAM role via CFN and CDK. **Please follow this guide ([Enable Role-Based Access to Your Encryption Key for a Project](https://www.mongodb.com/docs/atlas/security-aws-kms/#enable-customer-managed-keys-with-aws-kms)) before trying to use this constructor as you must provide** `roleId` **and the** `customerMasterKeyId`.
+4. This constructor needs an Atlas Cloud Provider Access role id and a customer master key id. You can register and authorize the role in the same app with the `CfnCloudProviderAccessSetup` and `CfnCloudProviderAccessAuthorization` L1 constructs and a native `AWS::IAM::Role`; see [encryption-at-rest-express.ts](../../../examples/l3-resources/encryption-at-rest-express.ts) and [cloud-provider-access-full-chain.ts](../../../examples/l1-resources/cloud-provider-access-full-chain.ts). You can also follow [Enable Role-Based Access to Your Encryption Key for a Project](https://www.mongodb.com/docs/atlas/security-aws-kms/#enable-customer-managed-keys-with-aws-kms) to create the role outside this stack.
+
+   When the role id comes from `CfnCloudProviderAccessSetup`, this constructor waits for the registration but not for the authorization, and Atlas validates the customer master key against a role that is not authorized yet. Add the dependency:
+
+   ```typescript
+   const encryptionAtRestExpress = new AtlasEncryptionAtRestExpress(this, 'EncryptionAtRestExpress', {
+     projectId: PROJECT_ID,
+     encryptionAtRest: {
+       roleId: cloudProviderAccessSetup.attrRoleId,
+       customerMasterKeyId: CUSTOMER_MASTER_KEY_ARN,
+     },
+   });
+
+   encryptionAtRestExpress.encryptionAtRest.node.addDependency(cloudProviderAccessAuthorization);
+   ```
 
 
 ## Example: [encryption-at-rest.ts](../../../examples/l3-resources/encryption-at-rest-express.ts)
@@ -148,7 +162,6 @@ The constructor will deploy the following resources using default values:
     - provider: AWS
     - region: us-east-1
     - cluster type: replica-set 
-    - mongogb version: 5.0
     - eligible nodes: 3
     - instance size: M30
     - analytics node: 1
@@ -209,7 +222,6 @@ The constructor will deploy the following resources using default values:
     - provider: AWS
     - region: us-east-1
     - cluster type: replica-set 
-    - mongogb version: 5.0
     - eligible nodes: 3
     - instance size: M30
     - analytics node: 1
@@ -290,7 +302,7 @@ You can find more information about activating this type in the [AWS CloudFormat
 
 * Issues related to this CDK Labs generated library should be [reported here](https://github.com/cdklabs/cdk-cloudformation/issues/new?title=Issue+with+%40cdk-cloudformation%2Fmongodb-atlas-cluster+v1.0.0).
 * Issues related to this MongoDB Atlas library should be reported to the [publisher](https://github.com/mongodb/mongodbatlas-cloudformation-resources/issues).
-* Feature requests should be [reported here](https://feedback.mongodb.com/forums/924145-atlas?category_id=392596)
+* Feature requests should be [reported here](https://feedback.mongodb.com/ideas?category=7548141186718564699)
 
 [cdklabs/cdk-cloudformation]: https://github.com/cdklabs/cdk-cloudformation
 

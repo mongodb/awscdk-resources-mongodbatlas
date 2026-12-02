@@ -13,7 +13,7 @@ export interface CfnThirdPartyIntegrationProps {
    *
    * @schema CfnThirdPartyIntegrationProps#ProjectId
    */
-  readonly projectId?: string;
+  readonly projectId: string;
 
   /**
    * The profile is defined in AWS Secret manager. See [Secret Manager Profile setup](../../../examples/profile-secret.yaml).
@@ -27,7 +27,7 @@ export interface CfnThirdPartyIntegrationProps {
    *
    * @schema CfnThirdPartyIntegrationProps#Type
    */
-  readonly type?: CfnThirdPartyIntegrationPropsType;
+  readonly type: CfnThirdPartyIntegrationPropsType;
 
   /**
    * Key that allows MongoDB Cloud to access your Opsgenie/Datadog account.
@@ -121,13 +121,6 @@ export interface CfnThirdPartyIntegrationProps {
   readonly serviceDiscovery?: CfnThirdPartyIntegrationPropsServiceDiscovery;
 
   /**
-   * Security Scheme to apply to HyperText Transfer Protocol (HTTP) traffic between Prometheus and MongoDB Cloud.
-   *
-   * @schema CfnThirdPartyIntegrationProps#Scheme
-   */
-  readonly scheme?: CfnThirdPartyIntegrationPropsScheme;
-
-  /**
    * Flag that indicates whether someone has activated the Prometheus integration.
    *
    * @schema CfnThirdPartyIntegrationProps#Enabled
@@ -147,6 +140,27 @@ export interface CfnThirdPartyIntegrationProps {
    * @schema CfnThirdPartyIntegrationProps#TlsPemPath
    */
   readonly tlsPemPath?: string;
+
+  /**
+   * Flag that indicates whether to include user-defined resource tags when sending metrics and alerts to third-party services.
+   *
+   * @schema CfnThirdPartyIntegrationProps#SendUserProvidedResourceTags
+   */
+  readonly sendUserProvidedResourceTags?: boolean;
+
+  /**
+   * Flag that indicates whether to send collection latency metrics to Datadog, including database names, collection names, and latency metrics on reads, writes, commands, and transactions.
+   *
+   * @schema CfnThirdPartyIntegrationProps#SendCollectionLatencyMetrics
+   */
+  readonly sendCollectionLatencyMetrics?: boolean;
+
+  /**
+   * Flag that indicates whether to send database metrics to Datadog, including database names and metrics on the number of collections, storage size, and index size.
+   *
+   * @schema CfnThirdPartyIntegrationProps#SendDatabaseMetrics
+   */
+  readonly sendDatabaseMetrics?: boolean;
 }
 
 /**
@@ -176,10 +190,12 @@ export function toJson_CfnThirdPartyIntegrationProps(
     UserName: obj.userName,
     Password: obj.password,
     ServiceDiscovery: obj.serviceDiscovery,
-    Scheme: obj.scheme,
     Enabled: obj.enabled,
     ListenAddress: obj.listenAddress,
     TlsPemPath: obj.tlsPemPath,
+    SendUserProvidedResourceTags: obj.sendUserProvidedResourceTags,
+    SendCollectionLatencyMetrics: obj.sendCollectionLatencyMetrics,
+    SendDatabaseMetrics: obj.sendDatabaseMetrics,
   };
   // filter undefined values
   return Object.entries(result).reduce(
@@ -223,18 +239,6 @@ export enum CfnThirdPartyIntegrationPropsServiceDiscovery {
   HTTP = "http",
   /** file */
   FILE = "file",
-}
-
-/**
- * Security Scheme to apply to HyperText Transfer Protocol (HTTP) traffic between Prometheus and MongoDB Cloud.
- *
- * @schema CfnThirdPartyIntegrationPropsScheme
- */
-export enum CfnThirdPartyIntegrationPropsScheme {
-  /** http */
-  HTTP = "http",
-  /** https */
-  HTTPS = "https",
 }
 
 /**

@@ -13,7 +13,7 @@ Returns, adds, edits, and removes custom database user privilege roles.
 
 ## MongoDB Atlas API Docs
 
-For more information about the API refer to: [API Endpoints](https://www.mongodb.com/docs/atlas/reference/api-resources-spec/#tag/Custom-Database-Roles)
+For more information about the API refer to: [API Endpoints](https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/group/endpoint-custom-database-roles)
 
 ## Usage
 
@@ -68,7 +68,7 @@ This library is auto-generated and published to all supported programming langua
 
 * Issues related to this generated library should be [reported here](https://github.com/cdklabs/cdk-cloudformation/issues/new?title=Issue+with+%40cdk-cloudformation%2Fmongodb-atlas-customdbrole+v1.0.0).
 * Issues related to `MongoDB::Atlas::CustomDBRole` should be reported to the [publisher](https://github.com/mongodb/mongodbatlas-cloudformation-resources/issues).
-* Feature requests should be [reported here](https://feedback.mongodb.com/forums/924145-atlas?category_id=392596)
+* Feature requests should be [reported here](https://feedback.mongodb.com/ideas?category=7548141186718564699)
 
 [cdklabs/cdk-cloudformation]: https://github.com/cdklabs/cdk-cloudformation
 

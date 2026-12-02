@@ -13,7 +13,7 @@ Returns and edits the conditions that trigger alerts and how MongoDB Cloud notif
 
 ## MongoDB Atlas API Docs
 
-For more information about the API refer to: [API Endpoints](https://www.mongodb.com/docs/atlas/reference/api-resources-spec/#tag/Alert-Configurations)
+For more information about the API refer to: [API Endpoints](https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/group/endpoint-alert-configurations)
 
 ## Usage
 
@@ -40,28 +40,29 @@ You can find more information about activating this type in the [AWS CloudFormat
 
 ## Example: [alert-configuration.ts](../../../examples/l1-resources/alert-configuration.ts)
 ```ts
-  import { 
-    CfnAlertConfiguration, NotificationViewTypeName, MetricThresholdViewOperator, MetricThresholdViewMode 
-  } from 'awscdk-resources-mongodbatlas';
+import {
+  CfnAlertConfiguration, NotificationViewTypeName, MetricThresholdViewOperator, MetricThresholdViewMode
+} from 'awscdk-resources-mongodbatlas';
 
-  const alert = new CfnAlertConfiguration(this, 'MyAlert', {
-    profile: 'default-cfn-andrea-angiolillo',
-    eventTypeName: 'OUTSIDE_METRIC_THRESHOLD', 
+const alert = new CfnAlertConfiguration(this, 'MyAlert', {
+    profile: atlasProps.profile,
+    projectId: atlasProps.projectId,
+    eventTypeName: 'OUTSIDE_METRIC_THRESHOLD',
     notifications: [{
-      typeName: NotificationViewTypeName.EMAIL,
-      delayMin: 0,
-      emailAddress: "test@test.com",
-      emailEnabled: true,
-      intervalMin: 15
+        typeName: NotificationViewTypeName.EMAIL,
+        delayMin: 0,
+        emailAddress: atlasProps.email,
+        emailEnabled: true,
+        intervalMin: 15,
     }],
     metricThreshold: {
-      metricName:'NORMALIZED_SYSTEM_CPU_USER',
-      operator: MetricThresholdViewOperator.GREATER_THAN,
-      threshold: 5,
-      units: 'RAW',
-      mode: MetricThresholdViewMode.AVERAGE,
-    }
-  }); 
+        metricName: 'NORMALIZED_SYSTEM_CPU_USER',
+        operator: MetricThresholdViewOperator.GREATER_THAN,
+        threshold: 5,
+        units: 'RAW',
+        mode: MetricThresholdViewMode.AVERAGE,
+    },
+});
 ```
 
 
@@ -71,7 +72,7 @@ This library is auto-generated and published to all supported programming langua
 
 * Issues related to this generated library should be [reported here](https://github.com/cdklabs/cdk-cloudformation/issues/new?title=Issue+with+%40cdk-cloudformation%2Fmongodb-atlas-alertconfiguration+v1.0.0).
 * Issues related to `MongoDB::Atlas::AlertConfiguration` should be reported to the [publisher](https://github.com/mongodb/mongodbatlas-cloudformation-resources/issues).
-* Feature requests should be [reported here](https://feedback.mongodb.com/forums/924145-atlas?category_id=392596)
+* Feature requests should be [reported here](https://feedback.mongodb.com/ideas?category=7548141186718564699)
 
 [cdklabs/cdk-cloudformation]: https://github.com/cdklabs/cdk-cloudformation
 

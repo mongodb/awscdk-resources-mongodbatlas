@@ -13,7 +13,7 @@ Creates one private endpoint for the specified cloud service provider. This clou
 
 ## MongoDB Atlas API Docs
 
-For more information about the API refer to: [API Endpoints](https://www.mongodb.com/docs/atlas/reference/api-resources-spec/#tag/Private-Endpoint-Services)
+For more information about the API refer to: [API Endpoints](https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/group/endpoint-private-endpoint-services)
 
 ## Usage
 
@@ -40,14 +40,15 @@ You can find more information about activating this type in the [AWS CloudFormat
 ## Example: [private-endpoint.ts](../../../examples/l1-resources/private-endpoint.ts)
 
 ```ts
-import { CfnPrivateEndpoint } from 'awscdk-resources-mongodbatlas'
+import { CfnPrivateEndpointAws } from 'awscdk-resources-mongodbatlas';
 
 const myPrivateEndpoint = new CfnPrivateEndpointAws(this, 'privateEndpoint', {
-  projectId: atlasProject,
-  endpointServiceId: 'endpointServiceId' /*Id of the PrivateEndpointService*/,
-  profile: 'default',
-  id: ''
-})
+  projectId: atlasProps.projId,
+  endpointServiceId: atlasService.attrId,  // Id of the PrivateEndpointService
+  profile: atlasProps.profile,
+  id: awsVpcEndpoint.ref,                  // VPC endpoint ID (vpce-xxxxxxxx)
+  enforceConnectionSuccess: true,
+});
 ```
 
 ## Feedback
@@ -56,7 +57,7 @@ This library is auto-generated and published to all supported programming langua
 
 - Issues related to this generated library should be [reported here](https://github.com/cdklabs/cdk-cloudformation/issues/new?title=Issue+with+%40cdk-cloudformation%2Fmongodb-atlas-privateendpoint+v1.0.0).
 - Issues related to `MongoDB::Atlas::PrivateEndpointAWS` should be reported to the [publisher](https://github.com/mongodb/mongodbatlas-cloudformation-resources/issues).
-- Feature requests should be [reported here](https://feedback.mongodb.com/forums/924145-atlas?category_id=392596)
+- Feature requests should be [reported here](https://feedback.mongodb.com/ideas?category=7548141186718564699)
 
 [cdklabs/cdk-cloudformation]: https://github.com/cdklabs/cdk-cloudformation
 

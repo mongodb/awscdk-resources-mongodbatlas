@@ -67,6 +67,7 @@ export class AtlasBasicPrivateEndpoint extends Construct {
       this,
       "atlas-private-endpoint-service-".concat(id),
       {
+        profile: props.profile,
         projectId: this.atlasBasic.mProject.attrId,
         region: region.toUpperCase().replace(/-/g, "_"),
         cloudProvider: CfnPrivateEndpointServicePropsCloudProvider.AWS,
@@ -84,19 +85,20 @@ export class AtlasBasicPrivateEndpoint extends Construct {
       }
     );
 
-    this.awsPrivateEndpoint.addDependency(this.privateEndpointService);
+    this.awsPrivateEndpoint.addResourceDependency(this.privateEndpointService);
 
     this.privateEndpointAws = new CfnPrivateEndpointAws(
       this,
       "atlas-private-endpoint-".concat(id),
       {
+        profile: props.profile,
         projectId: this.atlasBasic.mProject.attrId,
         endpointServiceId: this.privateEndpointService.attrId,
         id: this.awsPrivateEndpoint.ref,
       }
     );
 
-    this.privateEndpointAws.addDependency(this.awsPrivateEndpoint);
+    this.privateEndpointAws.addResourceDependency(this.awsPrivateEndpoint);
   }
 }
 

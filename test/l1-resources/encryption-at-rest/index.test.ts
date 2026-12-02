@@ -30,6 +30,41 @@ test("AtlasEncryptionAtRest construct should contain default properties", () => 
   new CfnEncryptionAtRest(stack, "testing-stack", {
     profile: PROFILE,
     projectId: PROJECT_ID,
+    enabledForSearchNodes: true,
+    awsKmsConfig: {
+      roleId: ROLE_ID,
+      customerMasterKeyId: CUSTOMER_MASTER_KEY_ID,
+      enabled: true,
+      region: REGION,
+      valid: true,
+      requirePrivateNetworking: true,
+    },
+  });
+
+  const template = Template.fromStack(stack);
+
+  template.hasResourceProperties(RESOURCE_NAME, {
+    Profile: PROFILE,
+    ProjectId: PROJECT_ID,
+    EnabledForSearchNodes: true,
+    AwsKmsConfig: {
+      RoleID: ROLE_ID,
+      CustomerMasterKeyID: CUSTOMER_MASTER_KEY_ID,
+      Enabled: true,
+      Region: REGION,
+      Valid: true,
+      RequirePrivateNetworking: true,
+    },
+  });
+});
+
+test("AtlasEncryptionAtRest construct should support enabledForSearchNodes", () => {
+  const mockApp = new App();
+  const stack = new Stack(mockApp);
+
+  new CfnEncryptionAtRest(stack, "testing-stack-search-nodes", {
+    projectId: PROJECT_ID,
+    enabledForSearchNodes: true,
     awsKmsConfig: {
       roleId: ROLE_ID,
       customerMasterKeyId: CUSTOMER_MASTER_KEY_ID,
@@ -41,13 +76,38 @@ test("AtlasEncryptionAtRest construct should contain default properties", () => 
   const template = Template.fromStack(stack);
 
   template.hasResourceProperties(RESOURCE_NAME, {
-    Profile: PROFILE,
     ProjectId: PROJECT_ID,
+    EnabledForSearchNodes: true,
+    AwsKmsConfig: {
+      Enabled: true,
+    },
+  });
+});
+
+test("AtlasEncryptionAtRest construct should support requirePrivateNetworking in AwsKmsConfig", () => {
+  const mockApp = new App();
+  const stack = new Stack(mockApp);
+
+  new CfnEncryptionAtRest(stack, "testing-stack-private-net", {
+    projectId: PROJECT_ID,
+    awsKmsConfig: {
+      roleId: ROLE_ID,
+      customerMasterKeyId: CUSTOMER_MASTER_KEY_ID,
+      enabled: true,
+      region: REGION,
+      requirePrivateNetworking: true,
+      valid: true,
+    },
+  });
+
+  const template = Template.fromStack(stack);
+
+  template.hasResourceProperties(RESOURCE_NAME, {
     AwsKmsConfig: {
       RoleID: ROLE_ID,
-      CustomerMasterKeyID: CUSTOMER_MASTER_KEY_ID,
       Enabled: true,
-      Region: REGION,
+      RequirePrivateNetworking: true,
+      Valid: true,
     },
   });
 });

@@ -9,11 +9,11 @@ The official [MongoDB Atlas](https://www.mongodb.com/) AWS CDK resource for Node
 
 ## Description
 
-Returns, adds, edits, and removes third-party service integration configurations. MongoDB Cloud sends alerts to each third-party service that you configure.
+Returns, adds, edits, and removes third-party service integration configurations. MongoDB Cloud sends alerts to each third-party service that you configure. Supported integrations include Datadog, PagerDuty, Opsgenie, Slack, Splunk On-Call (VictorOps), Microsoft Teams, generic Webhooks, and Prometheus.
 
 ## MongoDB Atlas API Docs
 
-For more information about the API refer to: [API Endpoints](https://www.mongodb.com/docs/atlas/reference/api-resources-spec/#tag/Third-Party-Service-Integrations)
+For more information about the API refer to: [API Endpoints](https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/group/endpoint-third-party-service-integrations)
 
 ## Usage
 
@@ -38,16 +38,28 @@ aws cloudformation activate-type \
 You can find more information about activating this type in the [AWS CloudFormation documentation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/registry-public.html).
 
 
-# Example: [third-party-integration.ts](../../../examples/l1-resources/third-party-integration.ts)
+## Example: [third-party-integration.ts](../../../examples/l1-resources/third-party-integration.ts)
 
 ```ts
-import { CfnThirdPartyIntegration,  CfnThirdPartyIntegrationPropsType} from 'awscdk-resources-mongodbatlas';
+import { CfnThirdPartyIntegration, CfnThirdPartyIntegrationPropsType } from 'awscdk-resources-mongodbatlas';
 
-const thirdPartyIntegration = new CfnThirdPartyIntegration(this, 'ThirdPartyIntegration', {
+// Webhook integration
+new CfnThirdPartyIntegration(this, 'WebhookIntegration', {
     projectId: atlasProps.projId,
-    profile:  atlasProps.profile,
+    profile: atlasProps.profile,
     type: CfnThirdPartyIntegrationPropsType.WEBHOOK,
     url: atlasProps.url,
+});
+
+// Datadog integration
+new CfnThirdPartyIntegration(this, 'DatadogIntegration', {
+    projectId: atlasProps.projId,
+    profile: atlasProps.profile,
+    type: CfnThirdPartyIntegrationPropsType.DATADOG,
+    apiKey: atlasProps.datadogApiKey,
+    region: atlasProps.datadogRegion,
+    sendCollectionLatencyMetrics: true,
+    sendDatabaseMetrics: true,
 });
 
 ```
@@ -58,7 +70,7 @@ This library is auto-generated and published to all supported programming langua
 
 * Issues related to this generated library should be [reported here](https://github.com/cdklabs/cdk-cloudformation/issues/new?title=Issue+with+%40cdk-cloudformation%2Fmongodb-atlas-thirdpartyintegration+v1.0.0).
 * Issues related to `MongoDB::Atlas::ThirdPartyIntegration` should be reported to the [publisher](https://github.com/mongodb/mongodbatlas-cloudformation-resources/issues).
-* Feature requests should be [reported here](https://feedback.mongodb.com/forums/924145-atlas?category_id=392596)
+* Feature requests should be [reported here](https://feedback.mongodb.com/ideas?category=7548141186718564699)
 
 [cdklabs/cdk-cloudformation]: https://github.com/cdklabs/cdk-cloudformation
 

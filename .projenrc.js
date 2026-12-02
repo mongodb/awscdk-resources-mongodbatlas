@@ -51,10 +51,14 @@ const project = new awscdk.AwsCdkConstructLibrary({
   authorAddress: "https://www.mongodb.com/",
   description:
     "MongoDB Atlas CDK Construct Library for AWS CloudFormation Resources",
-  cdkVersion: "2.200.1",
+  // 2.278.0+ depends on minimatch ^11.0.9; older aws-cdk-lib releases pin
+  // minimatch 10.2.5 (GHSA-g3hv-75wg-m249 / CVE-2026-118764, patched in 11.0.1).
+  cdkVersion: "2.278.0",
+  constructsVersion: "10.5.0",
   defaultReleaseBranch: "main",
   name: "awscdk-resources-mongodbatlas",
   repositoryUrl: "https://github.com/mongodb/awscdk-resources-mongodbatlas.git",
+  packageManager: javascript.NodePackageManager.NPM,
   keywords: [
     "cdk",
     "aws-cdk",
@@ -109,9 +113,15 @@ new JsonFile(project, "cdk.json", {
 const common_exclude = [
   "cdk.out",
   "cdk.context.json",
-  "yarn-error.log",
+  "npm-debug.log*",
   "*.DS_Store",
   "examples-bin",
+  ".idea/",
+  "*.secrets",
+  ".vscode",
+  ".windsurf",
+  "CLAUDE.md",
+  ".claude",
 ];
 project.gitignore.exclude(...common_exclude);
 project.npmignore.exclude(
@@ -125,8 +135,33 @@ project.npmignore.exclude(
   "/scripts/",
   "/examples/"
 );
+// typescript-eslint's parserOptions.projectService can't type-check .projenrc.js
+// since it isn't included in any tsconfig; register it as a loose default-project file.
+project.eslint.allowDefaultProjectFiles(".projenrc.js");
+
+// aws-cdk-lib 2.262.0+ auto-registers a built-in CloudFormation template validator that runs
+// inside every app.synth(), which Template.fromStack() calls. Turning it off keeps unit tests
+// fast; real synthesis still validates. The <rootDir>/ prefix is required: Jest resolves
+// setupFiles relative to the package root, not the project root. Needs aws-cdk-lib >= 2.262.1,
+// since 2.262.0 ignored CDK_VALIDATION.
+project.jest.addSetupFile("<rootDir>/test/jest.setup.js");
+
 project.tasks.tryFind("docgen").updateStep(0, {
   exec: "jsii-docgen -o API.md -r",
   say: "Generating API.md, using -r to include readme content",
 });
+// Force js-yaml to 4.x to fix GHSA-5p4m-2wfm-xmqj, GHSA-52cp-r559-cp3m, CVE-2026-53550
+// (GHSA-h67p-54hq-rp68), and GHSA-2883-xcg3-v3hh (fixed in 4.3.2).
+// @istanbuljs/load-nyc-config pins ^3.13.1 and has no 4.x release yet, so an override is the
+// only way to move it off the old 3.x line; ^4.3.2 keeps the whole tree on the patched 4.x line
+// (other consumers ask for ^4.1.1, none want 5.x). Once load-nyc-config updates its own range
+// this override can be deleted.
+project.package.addField("overrides", { "js-yaml": "^4.3.2" });
+// stream-json stays at 1.9.1 (GHSA-528h-pc64-c93x, DoS in the pick/ignore/filter/replace path
+// filters, fixed in 3.5.0). jsii-rosetta needs the CommonJS entry points (stream-json/Assembler,
+// /Disassembler, /Stringer); 3.x is ESM-only, so an override to ^3.6.0 breaks it, and a nested
+// override to the still-CJS 2.1.2 breaks stream-chain's ^1.6.1 requirement. jsii-rosetta moved
+// to ^3.6.0 in its unreleased 6.0.16-dev line. The vulnerable filters are never imported by
+// jsii-rosetta, so the advisory is not reachable from this repository's build.
+
 project.synth();
