@@ -9,16 +9,7 @@ The official [MongoDB Atlas](https://www.mongodb.com/) AWS CDK resource for Node
 
 ## Description
 
-Configures a push-based OpenTelemetry (OTLP) metrics export integration for MongoDB Atlas. Atlas exports the metric categories you select in `MetricSelection` to your OTLP `Endpoint`, authenticated either with static HTTP headers (`AuthType: HEADER`) or with OAuth 2.0 client credentials (`AuthType: OAUTH2`). `ProviderType` selects the receiving service: `CUSTOM`, `DATADOG`, `DYNATRACE`, or `NEW_RELIC`. After creation, the read-only `MetricIntegrationId` attribute is available via `Fn::GetAtt`.
-
-Things to keep in mind when you use this construct:
-
-- `Headers` and `Oauth.ClientSecret` are write-only. CloudFormation submits them on create and update, but never returns them. If you need the header names, read the read-only `HeadersRedacted` property, whose values are redacted.
-- `Fn::GetAtt` resolves only read-only paths: `MetricIntegrationId` and the `Oauth.SigningKeyInfo` leaves (`Algorithm`, `CreatedAt`, `JwksUri`, `Kid`). The generated construct exposes `attrMetricIntegrationId` as a typed attribute; for the nested paths use `getAtt`, as shown in the example below. `HeadersRedacted` is read-only but a list, so `Fn::GetAtt` cannot carry it into a template output; read it from the Atlas API instead.
-- Atlas sends test metrics to the `Endpoint` when you create a `HEADER` integration, so the endpoint must be reachable and the header value must be a real credential. `OAUTH2` integrations accept unreachable endpoints, so you can create them with RFC 5737 addresses such as `https://192.0.2.1/v1/metrics`.
-- When you update a `HEADER` integration, keep `Headers` set. Atlas rejects an update that drops them. When you update an `OAUTH2` integration, omitting `Oauth.ClientSecret` keeps the stored secret.
-- When `ProviderType` is `DATADOG`, `AggregationTemporality` must be `DELTA`.
-- `IntegrationType` cannot change after creation. CloudFormation rejects the change at property validation.
+Configures a push-based OpenTelemetry (OTLP) metrics export integration for MongoDB Atlas. Atlas exports the metric categories you select in `MetricSelection` to your OTLP `Endpoint`, authenticated either with static HTTP headers (`AuthType: HEADER`) or with OAuth 2.0 client credentials (`AuthType: OAUTH2`). `ProviderType` selects the receiving service: `CUSTOM`, `DATADOG`, `DYNATRACE`, or `NEW_RELIC`.
 
 ## MongoDB Atlas API Docs
 
@@ -120,9 +111,9 @@ new CfnOutput(this, 'JwksUri', {
 
 This library is auto-generated and published to all supported programming languages by the [cdklabs/cdk-cloudformation] project based on the API schema published for `MongoDB::Atlas::MetricIntegration`.
 
-- Issues related to this generated library should be [reported here](https://github.com/cdklabs/cdk-cloudformation/issues/new?title=Issue+with+%40cdk-cloudformation%2Fmongodb-atlas-metricintegration+v1.0.0).
-- Issues related to `MongoDB::Atlas::MetricIntegration` should be reported to the [publisher](https://github.com/mongodb/mongodbatlas-cloudformation-resources/issues).
-- Feature requests should be [reported here](https://feedback.mongodb.com/ideas?category=7548141186718564699)
+* Issues related to this generated library should be [reported here](https://github.com/cdklabs/cdk-cloudformation/issues/new?title=Issue+with+%40cdk-cloudformation%2Fmongodb-atlas-metricintegration+v1.0.0).
+* Issues related to `MongoDB::Atlas::MetricIntegration` should be reported to the [publisher](https://github.com/mongodb/mongodbatlas-cloudformation-resources/issues).
+* Feature requests should be [reported here](https://feedback.mongodb.com/ideas?category=7548141186718564699)
 
 [cdklabs/cdk-cloudformation]: https://github.com/cdklabs/cdk-cloudformation
 
