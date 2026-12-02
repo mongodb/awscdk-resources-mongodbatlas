@@ -79,20 +79,28 @@ const metricIntegration = new CfnMetricIntegration(this, 'MetricIntegration', {
 OAUTH2 authentication with an Atlas-managed private key, reading the read-only attributes:
 
 ```ts
-import { CfnMetricIntegration } from 'awscdk-resources-mongodbatlas';
+import {
+  CfnMetricIntegration,
+  CfnMetricIntegrationPropsAggregationTemporality,
+  CfnMetricIntegrationPropsAuthType,
+  CfnMetricIntegrationPropsIntegrationType,
+  CfnMetricIntegrationPropsMetricSelection,
+  CfnMetricIntegrationPropsProviderType,
+  OauthClientAuthMethod,
+} from 'awscdk-resources-mongodbatlas';
 import { CfnOutput } from 'aws-cdk-lib';
 
 const metricIntegration = new CfnMetricIntegration(this, 'MetricIntegration', {
     profile: atlasProps.profile,
     projectId: atlasProps.projectId,
-    integrationType: 'OTEL',
-    providerType: 'CUSTOM',
-    authType: 'OAUTH2',
+    integrationType: CfnMetricIntegrationPropsIntegrationType.OTEL,
+    providerType: CfnMetricIntegrationPropsProviderType.CUSTOM,
+    authType: CfnMetricIntegrationPropsAuthType.OAUTH2,
     endpoint: 'https://192.0.2.1/v1/metrics',
-    aggregationTemporality: 'CUMULATIVE',
-    metricSelection: ['MONGODB_METRICS'],
+    aggregationTemporality: CfnMetricIntegrationPropsAggregationTemporality.CUMULATIVE,
+    metricSelection: [CfnMetricIntegrationPropsMetricSelection.MONGODB_METRICS],
     oauth: {
-        clientAuthMethod: 'PRIVATE_KEY_JWT',
+        clientAuthMethod: OauthClientAuthMethod.PRIVATE_KEY_JWT,
         clientId: atlasProps.oauthClientId,
         tokenEndpoint: 'https://192.0.2.2/oauth2/token',
     },
