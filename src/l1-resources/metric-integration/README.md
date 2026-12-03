@@ -37,73 +37,31 @@ aws cloudformation activate-type \
 
 You can find more information about activating this type in the [AWS CloudFormation documentation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/registry-public.html).
 
-## Example
-
-HEADER authentication, exporting to Datadog:
+## Example: [metric-integration.ts](../../../examples/l1-resources/metric-integration.ts)
 
 ```ts
 import {
   CfnMetricIntegration,
   CfnMetricIntegrationPropsAggregationTemporality,
-  CfnMetricIntegrationPropsAuthType,
   CfnMetricIntegrationPropsIntegrationType,
   CfnMetricIntegrationPropsMetricSelection,
   CfnMetricIntegrationPropsProviderType,
 } from 'awscdk-resources-mongodbatlas';
 
 const metricIntegration = new CfnMetricIntegration(this, 'MetricIntegration', {
-    profile: atlasProps.profile,
-    projectId: atlasProps.projectId,
-    integrationType: CfnMetricIntegrationPropsIntegrationType.OTEL,
-    providerType: CfnMetricIntegrationPropsProviderType.DATADOG,
-    authType: CfnMetricIntegrationPropsAuthType.HEADER,
-    endpoint: 'https://otlp.datadoghq.com/v1/metrics',
-    aggregationTemporality: CfnMetricIntegrationPropsAggregationTemporality.DELTA,
-    metricSelection: [
-        CfnMetricIntegrationPropsMetricSelection.MONGODB_METRICS,
-        CfnMetricIntegrationPropsMetricSelection.HARDWARE_METRICS,
-    ],
-    headers: [{ name: 'dd-api-key', value: atlasProps.datadogApiKey }],
-});
-```
-
-OAUTH2 authentication with an Atlas-managed private key, reading the read-only attributes:
-
-```ts
-import {
-  CfnMetricIntegration,
-  CfnMetricIntegrationPropsAggregationTemporality,
-  CfnMetricIntegrationPropsAuthType,
-  CfnMetricIntegrationPropsIntegrationType,
-  CfnMetricIntegrationPropsMetricSelection,
-  CfnMetricIntegrationPropsProviderType,
-  OauthClientAuthMethod,
-} from 'awscdk-resources-mongodbatlas';
-import { CfnOutput } from 'aws-cdk-lib';
-
-const metricIntegration = new CfnMetricIntegration(this, 'MetricIntegration', {
-    profile: atlasProps.profile,
-    projectId: atlasProps.projectId,
-    integrationType: CfnMetricIntegrationPropsIntegrationType.OTEL,
-    providerType: CfnMetricIntegrationPropsProviderType.CUSTOM,
-    authType: CfnMetricIntegrationPropsAuthType.OAUTH2,
-    endpoint: 'https://192.0.2.1/v1/metrics',
-    aggregationTemporality: CfnMetricIntegrationPropsAggregationTemporality.CUMULATIVE,
-    metricSelection: [CfnMetricIntegrationPropsMetricSelection.MONGODB_METRICS],
-    oauth: {
-        clientAuthMethod: OauthClientAuthMethod.PRIVATE_KEY_JWT,
-        clientId: atlasProps.oauthClientId,
-        tokenEndpoint: 'https://192.0.2.2/oauth2/token',
-    },
-});
-
-new CfnOutput(this, 'MetricIntegrationId', {
-    value: metricIntegration.attrMetricIntegrationId,
-});
-
-// The nested read-only paths have no typed attribute, so use getAtt.
-new CfnOutput(this, 'JwksUri', {
-    value: metricIntegration.getAtt('Oauth.SigningKeyInfo.JwksUri').toString(),
+  profile: atlasProps.profile,
+  projectId: atlasProps.projId,
+  integrationType: CfnMetricIntegrationPropsIntegrationType.OTEL,
+  providerType: CfnMetricIntegrationPropsProviderType.CUSTOM,
+  authType: atlasProps.authType,
+  endpoint: atlasProps.endpoint,
+  aggregationTemporality: CfnMetricIntegrationPropsAggregationTemporality.DELTA,
+  metricSelection: [
+    CfnMetricIntegrationPropsMetricSelection.MONGODB_METRICS,
+    CfnMetricIntegrationPropsMetricSelection.HARDWARE_METRICS,
+  ],
+  headers: atlasProps.headers,
+  oauth: atlasProps.oauth,
 });
 ```
 
