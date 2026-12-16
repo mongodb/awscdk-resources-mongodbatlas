@@ -53,7 +53,8 @@ const project = new awscdk.AwsCdkConstructLibrary({
     "MongoDB Atlas CDK Construct Library for AWS CloudFormation Resources",
   // 2.278.0+ depends on minimatch ^11.0.9; older aws-cdk-lib releases pin
   // minimatch 10.2.5 (GHSA-g3hv-75wg-m249 / CVE-2026-118764, patched in 11.0.1).
-  cdkVersion: "2.278.0",
+  // 2.279.0 bundles minimatch 11.0.12 (GHSA-3924-r96c-gp9w, patched in 11.0.10).
+  cdkVersion: "2.279.0",
   constructsVersion: "10.5.0",
   defaultReleaseBranch: "main",
   name: "awscdk-resources-mongodbatlas",
